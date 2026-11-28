@@ -1,14 +1,14 @@
 {
  "latest": {
-  "fingerprint": "22d129baf9f2",
+  "fingerprint": "f6ae6806138b",
   "as_of": {
    "letras": "2026-11-13",
-   "bonds": "2026-11-10"
+   "bonds": "2026-11-24"
   },
   "checked_by": "AI check (Claude)",
-  "checked_at": "2026-11-22",
+  "checked_at": "2026-11-28",
   "checked_against": "the Tesoro's page",
-  "note": "All 78 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 66 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (85,031.5 and 1,444,059.0 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 8 Nov, two Letras and four bonds (one inflation-linked) grew with new issues."
+  "note": "All 79 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 67 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (85,031.5 and 1,450,645.8 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 22 Nov: a new Obligación (3.75%, due 30 Jul 2034, 2,818.5 million) and two bonds grew with new issues."
  },
  "history": [
   {
@@ -54,6 +54,17 @@
    "checked_at": "2026-11-22",
    "checked_against": "the Tesoro's page",
    "note": "All 78 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 66 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (85,031.5 and 1,444,059.0 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 8 Nov, two Letras and four bonds (one inflation-linked) grew with new issues."
+  },
+  {
+   "fingerprint": "f6ae6806138b",
+   "as_of": {
+    "letras": "2026-11-13",
+    "bonds": "2026-11-24"
+   },
+   "checked_by": "AI check (Claude)",
+   "checked_at": "2026-11-28",
+   "checked_against": "the Tesoro's page",
+   "note": "All 79 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 67 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (85,031.5 and 1,450,645.8 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 22 Nov: a new Obligación (3.75%, due 30 Jul 2034, 2,818.5 million) and two bonds grew with new issues."
   }
  ]
 }
