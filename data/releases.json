@@ -652,87 +652,87 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "29 Nov 2026",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "29 Nov 2026",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "29 Nov 2026",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "estr": {
-   "date": "2026-11-26",
-   "raw": 2.445,
-   "display": "2.445%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 2.443,
+   "display": "2.443%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-11-26",
-   "raw": 2.852675045,
+   "date": "2026-11-27",
+   "raw": 2.846007322,
    "display": "2.85%",
-   "period": "26 Nov 2026",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-11-26",
-   "raw": 3.038352917,
-   "display": "3.04%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.02065141,
+   "display": "3.02%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-11-26",
-   "raw": 3.119322,
-   "display": "3.12%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.097571437,
+   "display": "3.10%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-11-26",
-   "raw": 3.138807162,
-   "display": "3.14%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.116904569,
+   "display": "3.12%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
-   "date": "2026-11-26",
-   "raw": 3.037604333,
-   "display": "3.04%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.025727945,
+   "display": "3.03%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_fwd_3y": {
-   "date": "2026-11-26",
-   "raw": 3.004533527,
+   "date": "2026-11-27",
+   "raw": 3.000022959,
    "display": "3.00%",
-   "period": "26 Nov 2026",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "euribor_3m": {
-   "date": "2026-11-26",
-   "raw": 2.811,
-   "display": "2.811%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 2.791,
+   "display": "2.791%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "euribor_12m": {
-   "date": "2026-11-26",
-   "raw": 3.328,
-   "display": "3.328%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.341,
+   "display": "3.341%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "es_12m_bill": {
@@ -743,129 +743,129 @@
    "flash": false
   },
   "es_3y": {
-   "date": "2026-11-25",
-   "raw": 3.313,
-   "display": "3.31%",
-   "period": "25 Nov 2026",
+   "date": "2026-11-26",
+   "raw": 3.284,
+   "display": "3.28%",
+   "period": "26 Nov 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-11-25",
-   "raw": 3.401,
+   "date": "2026-11-26",
+   "raw": 3.403,
    "display": "3.40%",
-   "period": "25 Nov 2026",
+   "period": "26 Nov 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-11-25",
-   "raw": 3.846,
+   "date": "2026-11-26",
+   "raw": 3.854,
    "display": "3.85%",
-   "period": "25 Nov 2026",
+   "period": "26 Nov 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-11-25",
-   "raw": 4.118,
-   "display": "4.12%",
-   "period": "25 Nov 2026",
+   "date": "2026-11-26",
+   "raw": 4.155,
+   "display": "4.16%",
+   "period": "26 Nov 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-11-25",
-   "raw": 4.384,
-   "display": "4.38%",
-   "period": "25 Nov 2026",
+   "date": "2026-11-26",
+   "raw": 4.396,
+   "display": "4.40%",
+   "period": "26 Nov 2026",
    "flash": false
   },
   "de_10y": {
-   "date": "2026-11-27",
-   "raw": 3.36,
-   "display": "3.36%",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 3.34,
+   "display": "3.34%",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-11-26",
-   "raw": 2.966910562,
-   "display": "2.97%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 2.954002595,
+   "display": "2.95%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-11-26",
-   "raw": 3.02371209,
-   "display": "3.02%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.011075026,
+   "display": "3.01%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-11-26",
-   "raw": 3.052844542,
-   "display": "3.05%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.044764062,
+   "display": "3.04%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-11-26",
-   "raw": 3.305334311,
+   "date": "2026-11-27",
+   "raw": 3.305088666,
    "display": "3.31%",
-   "period": "26 Nov 2026",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-11-26",
-   "raw": 3.507841612,
+   "date": "2026-11-27",
+   "raw": 3.51443667,
    "display": "3.51%",
-   "period": "26 Nov 2026",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-11-26",
-   "raw": 3.596310255,
-   "display": "3.60%",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3.615621978,
+   "display": "3.62%",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-11-26",
-   "raw": 60.4,
-   "display": "60 bp",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 57.7,
+   "display": "58 bp",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-11-26",
-   "raw": 19058.0,
-   "display": "19,058",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 19387.0,
+   "display": "19,387",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-11-27",
-   "raw": 1.0957,
-   "display": "1.0957",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 1.0894,
+   "display": "1.0894",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-11-27",
-   "raw": 0.83504,
-   "display": "0.8350",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 0.8349,
+   "display": "0.8349",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-11-27",
-   "raw": 0.9157,
-   "display": "0.9157",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 0.9153,
+   "display": "0.9153",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-11-27",
-   "raw": 174.81,
-   "display": "174.81",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 173.91,
+   "display": "173.91",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "brent_usd": {
@@ -968,8 +968,8 @@
   },
   "gdp_growth_fr": {
    "date": "2026-07-01",
-   "raw": -0.1,
-   "display": "−0.1%",
+   "raw": -0.2,
+   "display": "−0.2%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-11-25",
-   "raw": 0.01224363998,
+   "date": "2026-11-27",
+   "raw": 0.01190879527,
    "display": "0.012",
-   "period": "25 Nov 2026",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-11-25",
-   "raw": 0.03806786871,
-   "display": "0.038",
-   "period": "25 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 0.03953805246,
+   "display": "0.040",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -6148,8 +6148,8 @@
   },
   "gdp_level_fr": {
    "date": "2026-07-01",
-   "raw": 114.566,
-   "display": "−0.1% y/y",
+   "raw": 114.381,
+   "display": "−0.2% y/y",
    "period": "Q3 2026",
    "flash": false
   },
@@ -7450,14 +7450,14 @@
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9095447,
-   "display": "128.9",
+   "raw": 128.9756357,
+   "display": "129.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
    "date": "2026-07-01",
-   "raw": 103.3975885,
+   "raw": 103.4327161,
    "display": "103.4",
    "period": "Q3 2026",
    "flash": false
@@ -7471,22 +7471,22 @@
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986391,
+   "raw": 88.97986428,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
    "date": "2026-04-01",
-   "raw": 140.617543,
+   "raw": 140.6177294,
    "display": "140.6",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 144.7124029,
-   "display": "144.7",
+   "raw": 143.9320103,
+   "display": "143.9",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,22 +7505,22 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-04-01",
-   "raw": 109.858709,
-   "display": "109.9",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 109.3033951,
+   "display": "109.3",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 138.4272085,
-   "display": "138.4",
+   "raw": 138.5498879,
+   "display": "138.5",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28060187,
+   "raw": 88.28055275,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
@@ -8969,72 +8969,72 @@
   },
   "state_debt_outstanding": {
    "date": "2026-11-30",
-   "raw": 1535.6773,
-   "display": "€1,535.7 bn",
+   "raw": 1536.2397,
+   "display": "€1,536.2 bn",
    "period": "30 Nov 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
    "date": "2026-11-30",
-   "raw": 2.367892917,
+   "raw": 2.367360796,
    "display": "2.37%",
    "period": "30 Nov 2026",
    "flash": false
   },
   "state_debt_avg_life": {
    "date": "2026-11-30",
-   "raw": 7.675762953,
+   "raw": 7.675133618,
    "display": "7.68 years",
    "period": "30 Nov 2026",
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-11-26",
-   "raw": 1885.0,
-   "display": "1,885.00",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 1919.0,
+   "display": "1,919.00",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-11-26",
-   "raw": 1500.3,
-   "display": "1,500.3",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 1545.1,
+   "display": "1,545.1",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-11-26",
-   "raw": 3256.7,
-   "display": "3,256.7",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 3284.2,
+   "display": "3,284.2",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-11-26",
-   "raw": 7486.7,
-   "display": "7,486.7",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 7495.0,
+   "display": "7,495.0",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-11-26",
-   "raw": 2539.5,
-   "display": "2,539.5",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 2586.8,
+   "display": "2,586.8",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-11-26",
-   "raw": 1956.7,
-   "display": "1,956.7",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 1970.7,
+   "display": "1,970.7",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-11-26",
-   "raw": 687.7,
-   "display": "687.7",
-   "period": "26 Nov 2026",
+   "date": "2026-11-27",
+   "raw": 696.5,
+   "display": "696.5",
+   "period": "27 Nov 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -9094,17 +9094,17 @@
    "flash": false
   },
   "ms_broad_money": {
-   "date": "2026-09-01",
-   "raw": 1963.024,
-   "display": "€1,963.0 bn",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1958.389,
+   "display": "€1,958.4 bn",
+   "period": "Oct 2026",
    "flash": false
   },
   "ms_currency": {
-   "date": "2026-09-01",
-   "raw": 173.79,
-   "display": "€173.8 bn",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 174.025,
+   "display": "€174.0 bn",
+   "period": "Oct 2026",
    "flash": false
   },
   "ms_transferable": {
@@ -9158,16 +9158,16 @@
   },
   "ms_oin": {
    "date": "2026-09-01",
-   "raw": 91.084558,
+   "raw": 91.086558,
    "display": "€91.1 bn",
    "period": "Sep 2026",
    "flash": false
   },
   "ms_broad_money_long": {
-   "date": "2026-09-01",
-   "raw": 1964.705,
-   "display": "€1,964.7 bn",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1958.38,
+   "display": "€1,958.4 bn",
+   "period": "Oct 2026",
    "flash": false
   },
   "credit_flow_nfc": {
@@ -9528,17 +9528,17 @@
    "flash": false
   },
   "lp_hour_fr": {
-   "date": "2026-04-01",
-   "raw": 98.813,
-   "display": "98.8",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 98.651,
+   "display": "98.7",
+   "period": "Q3 2026",
    "flash": false
   },
   "ulc_hour_fr": {
-   "date": "2026-04-01",
-   "raw": 114.487,
-   "display": "114.5",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 115.375,
+   "display": "115.4",
+   "period": "Q3 2026",
    "flash": false
   },
   "lp_hour_it": {
@@ -14736,8 +14736,92 @@
    "page": "housing.html",
    "text": "House price to rent ratio, Netherlands: 155.8 in Q2 2026, after 157.4 in Q4 2025.",
    "at": "2026-11-29T23:31:03+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "madrid_financials",
+   "page": "financial.html",
+   "text": "Madrid exchange: financial services and real estate: +3.0% since the last update, to 1,545.1.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_broad_money",
+   "page": "financial.html",
+   "text": "Broad money (monetary survey): €1,958.4 bn in Oct 2026, after €1,963.0 bn in Sep 2026.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_currency",
+   "page": "financial.html",
+   "text": "Currency in circulation (monetary survey): €174.0 bn in Oct 2026, after €173.8 bn in Sep 2026.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_broad_money_long",
+   "page": "financial.html",
+   "text": "Broad money, Spain's contribution to euro-area M3: €1,958.4 bn in Oct 2026, after €1,964.7 bn in Sep 2026.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_growth_fr",
+   "page": "international.html",
+   "text": "Real GDP growth, France for Q3 2026 revised to −0.2%, from −0.1%.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_level_fr",
+   "page": "international.html",
+   "text": "Real GDP, France for Q3 2026 revised to −0.2% y/y, from −0.1% y/y.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 129.0, from 128.9.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 143.9, from 144.7.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_us",
+   "page": "housing.html",
+   "text": "House price to income ratio, United States: 109.3 in Q3 2026, after 109.9 in Q2 2026.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 138.5, from 138.4.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lp_hour_fr",
+   "page": "gdp.html",
+   "text": "Real labour productivity per hour worked, France: 98.7 in Q3 2026, after 98.8 in Q2 2026.",
+   "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ulc_hour_fr",
+   "page": "gdp.html",
+   "text": "Nominal unit labour cost (hours), France: 115.4 in Q3 2026, after 114.5 in Q2 2026.",
+   "at": "2026-11-30T22:38:01+00:00"
   }
  ],
- "updated_at": "2026-11-29T23:31:03+00:00",
+ "updated_at": "2026-11-30T22:38:01+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
