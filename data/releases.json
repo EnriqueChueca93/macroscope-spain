@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-11-30",
-   "raw": 222.0642708,
-   "display": "222 €/MWh",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 227.0798958,
+   "display": "227 €/MWh",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -652,31 +652,31 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "estr": {
-   "date": "2026-11-27",
-   "raw": 2.443,
-   "display": "2.443%",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 2.445,
+   "display": "2.445%",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
@@ -1681,10 +1681,10 @@
    "flash": false
   },
   "euro_stoxx50": {
-   "date": "2026-10-01",
-   "raw": 6170.733182,
-   "display": "6,171",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 6177.395095,
+   "display": "6,177",
+   "period": "Nov 2026",
    "flash": false
   },
   "ciss_es": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "raw": 1536.2397,
    "display": "€1,536.2 bn",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "raw": 2.367360796,
    "display": "2.37%",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-11-30",
-   "raw": 7.675133618,
-   "display": "7.68 years",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 7.672395767,
+   "display": "7.67 years",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -14820,8 +14820,22 @@
    "page": "gdp.html",
    "text": "Nominal unit labour cost (hours), France: 115.4 in Q3 2026, after 114.5 in Q2 2026.",
    "at": "2026-11-30T22:38:01+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): +2.3% since the last update, to 227 €/MWh.",
+   "at": "2026-12-01T08:07:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "euro_stoxx50",
+   "page": "financial.html",
+   "text": "Euro Stoxx 50: 6,177 in Nov 2026, after 6,171 in Oct 2026.",
+   "at": "2026-12-01T08:07:16+00:00"
   }
  ],
- "updated_at": "2026-11-30T22:38:01+00:00",
+ "updated_at": "2026-12-01T08:07:16+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
