@@ -183,10 +183,10 @@
    "flash": false
   },
   "afiliados": {
-   "date": "2026-10-01",
-   "raw": 22624.16476,
-   "display": "+101.4k m/m SA",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 22613.12871,
+   "display": "+67.2k m/m SA",
+   "period": "Nov 2026",
    "flash": false
   },
   "unemployment_epa": {
@@ -204,17 +204,17 @@
    "flash": false
   },
   "unemployment_monthly": {
-   "date": "2026-09-01",
+   "date": "2026-10-01",
    "raw": 10.3,
    "display": "10.3%",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemployment": {
-   "date": "2026-09-01",
-   "raw": 22.8,
-   "display": "22.8%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 23.3,
+   "display": "23.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "paro_registrado": {
@@ -491,17 +491,17 @@
    "flash": false
   },
   "tourist_arrivals": {
-   "date": "2026-09-01",
-   "raw": 10.13965,
-   "display": "4.3% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 9.471118,
+   "display": "2.3% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "tourist_spending": {
-   "date": "2026-09-01",
-   "raw": 14488.06,
-   "display": "8.1% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 13143.75,
+   "display": "2.7% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "hotel_nights_foreign": {
@@ -673,66 +673,66 @@
    "flash": false
   },
   "estr": {
-   "date": "2026-11-30",
-   "raw": 2.445,
-   "display": "2.445%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 2.444,
+   "display": "2.444%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-11-30",
-   "raw": 2.848715544,
-   "display": "2.85%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 2.867762498,
+   "display": "2.87%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-11-30",
-   "raw": 3.03065965,
-   "display": "3.03%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.077456978,
+   "display": "3.08%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-11-30",
-   "raw": 3.110596929,
-   "display": "3.11%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.170906723,
+   "display": "3.17%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-11-30",
-   "raw": 3.130388628,
-   "display": "3.13%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.195407905,
+   "display": "3.20%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
-   "date": "2026-11-30",
-   "raw": 3.032701246,
-   "display": "3.03%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.084420337,
+   "display": "3.08%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3y": {
-   "date": "2026-11-30",
-   "raw": 3.001404566,
-   "display": "3.00%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.037339849,
+   "display": "3.04%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "euribor_3m": {
-   "date": "2026-11-30",
-   "raw": 2.789,
-   "display": "2.789%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 2.783,
+   "display": "2.783%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "euribor_12m": {
-   "date": "2026-11-30",
-   "raw": 3.331,
-   "display": "3.331%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.324,
+   "display": "3.324%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "es_12m_bill": {
@@ -743,101 +743,101 @@
    "flash": false
   },
   "es_3y": {
-   "date": "2026-11-27",
-   "raw": 3.286,
-   "display": "3.29%",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 3.282,
+   "display": "3.28%",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-11-27",
-   "raw": 3.39,
-   "display": "3.39%",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 3.406,
+   "display": "3.41%",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-11-27",
-   "raw": 3.855,
-   "display": "3.85%",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 3.829,
+   "display": "3.83%",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-11-27",
-   "raw": 4.149,
-   "display": "4.15%",
-   "period": "27 Nov 2026",
+   "date": "2026-11-30",
+   "raw": 4.131,
+   "display": "4.13%",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-11-27",
-   "raw": 4.402,
+   "date": "2026-11-30",
+   "raw": 4.4,
    "display": "4.40%",
-   "period": "27 Nov 2026",
+   "period": "30 Nov 2026",
    "flash": false
   },
   "de_10y": {
-   "date": "2026-12-01",
-   "raw": 3.36,
-   "display": "3.36%",
-   "period": "1 Dec 2026",
+   "date": "2026-12-02",
+   "raw": 3.41,
+   "display": "3.41%",
+   "period": "2 Dec 2026",
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-11-30",
-   "raw": 2.961088529,
-   "display": "2.96%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 2.998191676,
+   "display": "3.00%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-11-30",
-   "raw": 3.018268118,
-   "display": "3.02%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.065102923,
+   "display": "3.07%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-11-30",
-   "raw": 3.048996994,
-   "display": "3.05%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.089235773,
+   "display": "3.09%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-11-30",
-   "raw": 3.309014235,
-   "display": "3.31%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.345438236,
+   "display": "3.35%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-11-30",
-   "raw": 3.521282366,
-   "display": "3.52%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.557382626,
+   "display": "3.56%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-11-30",
-   "raw": 3.631036225,
-   "display": "3.63%",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3.659996633,
+   "display": "3.66%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-11-30",
-   "raw": 53.7,
-   "display": "54 bp",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 53.2,
+   "display": "53 bp",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-11-30",
-   "raw": 19394.0,
-   "display": "19,394",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 19469.0,
+   "display": "19,469",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "eurusd": {
@@ -890,17 +890,17 @@
    "flash": false
   },
   "mortgage_rate": {
-   "date": "2026-09-01",
-   "raw": 2.99,
-   "display": "2.99%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3.0,
+   "display": "3.00%",
+   "period": "Oct 2026",
    "flash": false
   },
   "new_mortgage_lending": {
-   "date": "2026-09-01",
-   "raw": 6392.0,
-   "display": "−0.7% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 6736.0,
+   "display": "−4.8% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "housing_loans_growth": {
@@ -1044,31 +1044,31 @@
    "flash": false
   },
   "unemployment_de": {
-   "date": "2026-09-01",
+   "date": "2026-10-01",
    "raw": 4.1,
    "display": "4.1%",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "flash": false
   },
   "unemployment_fr": {
-   "date": "2026-09-01",
-   "raw": 8.5,
-   "display": "8.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 8.3,
+   "display": "8.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "unemployment_it": {
-   "date": "2026-09-01",
-   "raw": 6.3,
-   "display": "6.3%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 6.5,
+   "display": "6.5%",
+   "period": "Oct 2026",
    "flash": false
   },
   "unemployment_pt": {
-   "date": "2026-09-01",
-   "raw": 5.6,
-   "display": "5.6%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 5.7,
+   "display": "5.7%",
+   "period": "Oct 2026",
    "flash": false
   },
   "bond10_fr": {
@@ -1121,10 +1121,10 @@
    "flash": false
   },
   "unemployment_ea": {
-   "date": "2026-09-01",
-   "raw": 6.5,
-   "display": "6.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 6.6,
+   "display": "6.6%",
+   "period": "Oct 2026",
    "flash": false
   },
   "us_gdp_growth": {
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-11-30",
-   "raw": 0.006306906532,
+   "date": "2026-12-01",
+   "raw": 0.005514633264,
    "display": "0.006",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-11-30",
-   "raw": 0.03410583151,
+   "date": "2026-12-01",
+   "raw": 0.03445181658,
    "display": "0.034",
-   "period": "30 Nov 2026",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -1744,10 +1744,10 @@
    "flash": false
   },
   "cpi_ca": {
-   "date": "2026-09-01",
-   "raw": 3.092783,
+   "date": "2026-10-01",
+   "raw": 3.085299,
    "display": "3.1%",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "flash": false
   },
   "core_cpi_uk": {
@@ -1779,10 +1779,10 @@
    "flash": false
   },
   "bond10_ca": {
-   "date": "2026-10-01",
-   "raw": 3.874762,
-   "display": "3.87%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3.724211,
+   "display": "3.72%",
+   "period": "Nov 2026",
    "flash": false
   },
   "policy_rate_uk": {
@@ -3158,17 +3158,17 @@
    "flash": false
   },
   "nfc_loan_rate": {
-   "date": "2026-09-01",
-   "raw": 3.7,
-   "display": "3.7%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3.83,
+   "display": "3.8%",
+   "period": "Oct 2026",
    "flash": false
   },
   "deposit_rate_households": {
-   "date": "2026-09-01",
-   "raw": 2.29,
-   "display": "2.3%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2.39,
+   "display": "2.4%",
+   "period": "Oct 2026",
    "flash": false
   },
   "household_liabilities_gdp": {
@@ -3697,101 +3697,101 @@
    "flash": false
   },
   "reg_sector_total": {
-   "date": "2026-10-01",
-   "raw": 22624.16476,
-   "display": "+784.6k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 22613.12871,
+   "display": "+787.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_sector_total_sa": {
-   "date": "2026-10-01",
-   "raw": 22571.10511,
-   "display": "+90.3k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 22619.2112,
+   "display": "+48.1k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_agriculture": {
-   "date": "2026-10-01",
-   "raw": 1034.456048,
-   "display": "+28.5k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1053.558429,
+   "display": "+38.8k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_agriculture_sa": {
-   "date": "2026-10-01",
-   "raw": 1051.289248,
-   "display": "+6.2k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1058.466661,
+   "display": "+7.2k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_industry": {
-   "date": "2026-10-01",
-   "raw": 2516.686571,
-   "display": "+60.0k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2521.910714,
+   "display": "+59.7k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_industry_sa": {
-   "date": "2026-10-01",
-   "raw": 2515.211039,
-   "display": "+5.6k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2518.411635,
+   "display": "+3.2k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_construction": {
-   "date": "2026-10-01",
-   "raw": 1519.188333,
-   "display": "+105.7k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1534.109238,
+   "display": "+109.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_construction_sa": {
-   "date": "2026-10-01",
-   "raw": 1517.663026,
-   "display": "+12.2k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1526.381474,
+   "display": "+8.7k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_services": {
-   "date": "2026-10-01",
-   "raw": 17553.83381,
-   "display": "+590.5k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 17503.55033,
+   "display": "+579.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_services_sa": {
-   "date": "2026-10-01",
-   "raw": 17483.97274,
-   "display": "+70.7k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 17511.03668,
+   "display": "+27.1k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_employees": {
-   "date": "2026-10-01",
-   "raw": 19110.99729,
-   "display": "+705.8k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 19092.11014,
+   "display": "+703.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_employees_sa": {
-   "date": "2026-10-01",
-   "raw": 19059.72837,
-   "display": "+82.0k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 19099.35086,
+   "display": "+39.6k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_self_employed": {
-   "date": "2026-10-01",
-   "raw": 3513.167476,
-   "display": "+78.7k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3521.018571,
+   "display": "+84.5k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "reg_self_employed_sa": {
-   "date": "2026-10-01",
-   "raw": 3509.037316,
-   "display": "+13.1k m/m",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3519.080653,
+   "display": "+10.0k m/m",
+   "period": "Nov 2026",
    "flash": false
   },
   "paro_no_previous_job": {
@@ -3921,269 +3921,269 @@
    "flash": false
   },
   "ind_total": {
-   "date": "2026-10-01",
-   "raw": 21511.79881,
-   "display": "+710.3k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 21475.23329,
+   "display": "+697.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_goods": {
-   "date": "2026-10-01",
-   "raw": 4384.314238,
-   "display": "+172.2k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 4403.707524,
+   "display": "+176.1k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_services": {
-   "date": "2026-10-01",
-   "raw": 17127.48457,
-   "display": "+538.1k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 17071.52576,
+   "display": "+521.3k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_agriculture": {
-   "date": "2026-10-01",
-   "raw": 350.1177143,
-   "display": "+6.5k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 349.3247619,
+   "display": "+6.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_mining": {
-   "date": "2026-10-01",
-   "raw": 21.72085714,
+   "date": "2026-11-01",
+   "raw": 21.71595238,
    "display": "+0.5k y/y",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_manufacturing": {
-   "date": "2026-10-01",
-   "raw": 2266.945619,
-   "display": "+48.8k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2272.683238,
+   "display": "+48.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_food": {
-   "date": "2026-10-01",
-   "raw": 510.5447143,
-   "display": "+13.9k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 512.0492857,
+   "display": "+14.3k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_textiles": {
-   "date": "2026-10-01",
-   "raw": 123.7077143,
-   "display": "+0.3k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 124.2624762,
+   "display": "0.0k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_wood_paper": {
-   "date": "2026-10-01",
-   "raw": 183.2435714,
-   "display": "+2.4k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 183.7778571,
+   "display": "+2.5k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_chemicals": {
-   "date": "2026-10-01",
-   "raw": 194.4296667,
+   "date": "2026-11-01",
+   "raw": 195.1049048,
    "display": "+5.3k y/y",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_plastics": {
-   "date": "2026-10-01",
-   "raw": 204.7549048,
-   "display": "+2.3k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 204.8370476,
+   "display": "+2.0k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_metals": {
-   "date": "2026-10-01",
-   "raw": 362.2427619,
-   "display": "+3.2k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 361.4955238,
+   "display": "+1.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_machinery": {
-   "date": "2026-10-01",
-   "raw": 233.0551905,
-   "display": "+8.1k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 234.0938571,
+   "display": "+8.3k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_vehicles": {
-   "date": "2026-10-01",
-   "raw": 217.2991429,
-   "display": "+6.8k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 217.7549048,
+   "display": "+7.0k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_other_manufacturing": {
-   "date": "2026-10-01",
-   "raw": 237.6679524,
-   "display": "+6.4k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 239.307381,
+   "display": "+7.2k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_utilities": {
-   "date": "2026-10-01",
-   "raw": 226.9742381,
-   "display": "+10.9k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 226.4905714,
+   "display": "+11.0k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_construction": {
-   "date": "2026-10-01",
-   "raw": 1518.55581,
-   "display": "+105.6k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1533.493,
+   "display": "+109.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_trade": {
-   "date": "2026-10-01",
-   "raw": 3218.70881,
-   "display": "+70.0k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3242.343952,
+   "display": "+72.0k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_transport": {
-   "date": "2026-10-01",
-   "raw": 1202.112714,
-   "display": "+41.6k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1209.553952,
+   "display": "+46.7k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_hospitality": {
-   "date": "2026-10-01",
-   "raw": 2005.928238,
-   "display": "+92.7k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1876.825476,
+   "display": "+82.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_accommodation": {
-   "date": "2026-10-01",
-   "raw": 462.0025238,
-   "display": "+25.6k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 374.017,
+   "display": "+19.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_food_services": {
-   "date": "2026-10-01",
-   "raw": 1543.925714,
-   "display": "+67.1k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1502.808476,
+   "display": "+62.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_information": {
-   "date": "2026-10-01",
-   "raw": 799.3009524,
-   "display": "+25.4k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 801.701381,
+   "display": "+21.5k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_computing": {
-   "date": "2026-10-01",
-   "raw": 583.6761905,
-   "display": "+22.3k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 585.5948571,
+   "display": "+19.2k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_finance": {
-   "date": "2026-10-01",
-   "raw": 405.8607619,
-   "display": "+10.7k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 407.7527143,
+   "display": "+11.2k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_real_estate": {
-   "date": "2026-10-01",
-   "raw": 253.4513333,
-   "display": "+14.7k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 253.5609524,
+   "display": "+14.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_professional": {
-   "date": "2026-10-01",
-   "raw": 1350.169857,
-   "display": "+26.9k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1355.279048,
+   "display": "+25.4k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_administrative": {
-   "date": "2026-10-01",
-   "raw": 1685.663048,
-   "display": "+36.7k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1687.588476,
+   "display": "+33.2k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_public_admin": {
-   "date": "2026-10-01",
-   "raw": 1231.974143,
-   "display": "+32.1k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1235.099571,
+   "display": "+30.2k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_education": {
-   "date": "2026-10-01",
-   "raw": 1456.577286,
-   "display": "+48.0k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1486.523571,
+   "display": "+47.2k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_health_social": {
-   "date": "2026-10-01",
-   "raw": 2218.198905,
-   "display": "+92.9k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2217.221429,
+   "display": "+90.3k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_health": {
-   "date": "2026-10-01",
-   "raw": 1384.488524,
-   "display": "+47.0k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1378.689762,
+   "display": "+44.8k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_social": {
-   "date": "2026-10-01",
-   "raw": 833.710381,
-   "display": "+45.9k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 838.5316667,
+   "display": "+45.5k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_arts": {
-   "date": "2026-10-01",
-   "raw": 445.098619,
-   "display": "+25.2k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 443.6968095,
+   "display": "+23.9k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_other_services": {
-   "date": "2026-10-01",
-   "raw": 815.4399524,
-   "display": "+22.2k y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 815.6404762,
+   "display": "+23.3k y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_households": {
-   "date": "2026-10-01",
-   "raw": 35.55195238,
+   "date": "2026-11-01",
+   "raw": 35.29780952,
    "display": "−1.1k y/y",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_div95": {
-   "date": "2026-10-01",
-   "raw": 280.1391905,
-   "display": "280.1k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 280.8749524,
+   "display": "280.9k",
+   "period": "Nov 2026",
    "flash": false
   },
   "ind_div68": {
-   "date": "2026-10-01",
-   "raw": 253.4513333,
-   "display": "253.5k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 253.5609524,
+   "display": "253.6k",
+   "period": "Nov 2026",
    "flash": false
   },
   "lfs_act_all": {
@@ -5713,94 +5713,94 @@
    "flash": false
   },
   "export_prices_all": {
-   "date": "2026-09-01",
-   "raw": 124.9,
-   "display": "7.2% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 126.1,
+   "display": "7.8% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "export_prices_ex_energy": {
-   "date": "2026-09-01",
-   "raw": 118.5,
-   "display": "3.0% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 118.8,
+   "display": "3.2% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "export_prices_intermediate": {
-   "date": "2026-09-01",
-   "raw": 121.8,
-   "display": "7.4% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 122.5,
+   "display": "7.6% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "export_prices_capital": {
-   "date": "2026-09-01",
-   "raw": 114.0,
-   "display": "0.9% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 114.2,
+   "display": "1.2% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "export_prices_consumer": {
-   "date": "2026-09-01",
-   "raw": 119.4,
+   "date": "2026-10-01",
+   "raw": 119.2,
    "display": "−0.8% y/y",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "flash": false
   },
   "export_prices_energy": {
-   "date": "2026-09-01",
-   "raw": 184.7,
-   "display": "80.5% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 198.6,
+   "display": "81.4% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "import_prices_all": {
-   "date": "2026-09-01",
-   "raw": 127.9,
-   "display": "9.3% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 131.5,
+   "display": "12.3% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "import_prices_ex_energy": {
-   "date": "2026-09-01",
-   "raw": 116.3,
-   "display": "3.4% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 117.5,
+   "display": "4.1% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "import_prices_intermediate": {
-   "date": "2026-09-01",
-   "raw": 121.2,
-   "display": "7.6% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 122.4,
+   "display": "8.2% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "import_prices_capital": {
-   "date": "2026-09-01",
-   "raw": 116.7,
-   "display": "1.2% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 117.2,
+   "display": "1.5% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "import_prices_consumer": {
-   "date": "2026-09-01",
-   "raw": 110.7,
-   "display": "0.6% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 112.5,
+   "display": "2.0% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "import_prices_energy": {
-   "date": "2026-09-01",
-   "raw": 169.8,
-   "display": "34.1% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 184.3,
+   "display": "47.2% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "terms_of_trade_industrial": {
-   "date": "2026-09-01",
-   "raw": 97.654418,
-   "display": "97.7",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 95.893536,
+   "display": "95.9",
+   "period": "Oct 2026",
    "flash": false
   },
   "deflator_exports": {
@@ -6119,10 +6119,10 @@
    "flash": false
   },
   "unemployment_pl": {
-   "date": "2026-09-01",
-   "raw": 3.4,
-   "display": "3.4%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3.6,
+   "display": "3.6%",
+   "period": "Oct 2026",
    "flash": false
   },
   "bond10_pl": {
@@ -6190,15 +6190,15 @@
   },
   "gdp_level_us": {
    "date": "2026-07-01",
-   "raw": 25934.5164,
-   "display": "2.1% y/y",
+   "raw": 25991.5509,
+   "display": "2.3% y/y",
    "period": "Q3 2026",
    "flash": false
   },
   "gdp_level_ca": {
    "date": "2026-07-01",
-   "raw": 2641.273,
-   "display": "1.0% y/y",
+   "raw": 2657.9123,
+   "display": "1.6% y/y",
    "period": "Q3 2026",
    "flash": false
   },
@@ -6245,31 +6245,31 @@
    "flash": false
   },
   "youth_unemp_uk": {
-   "date": "2026-07-01",
-   "raw": 15.6,
-   "display": "15.6%",
-   "period": "Jul 2026",
+   "date": "2026-08-01",
+   "raw": 15.1,
+   "display": "15.1%",
+   "period": "Aug 2026",
    "flash": false
   },
   "youth_unemp_us": {
-   "date": "2026-09-01",
-   "raw": 9.9,
-   "display": "9.9%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 9.3,
+   "display": "9.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_ca": {
-   "date": "2026-09-01",
-   "raw": 13.0,
-   "display": "13.0%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 13.7,
+   "display": "13.7%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_ea": {
-   "date": "2026-09-01",
-   "raw": 15.4,
-   "display": "15.4%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 15.7,
+   "display": "15.7%",
+   "period": "Oct 2026",
    "flash": false
   },
   "emp_rate_es": {
@@ -6315,10 +6315,10 @@
    "flash": false
   },
   "emp_rate_uk": {
-   "date": "2026-04-01",
-   "raw": 75.1,
-   "display": "75.1%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 75.4,
+   "display": "75.4%",
+   "period": "Q3 2026",
    "flash": false
   },
   "emp_rate_us": {
@@ -7246,10 +7246,10 @@
    "flash": false
   },
   "unemployment_jp": {
-   "date": "2026-09-01",
+   "date": "2026-10-01",
    "raw": 2.4,
    "display": "2.4%",
-   "period": "Sep 2026",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_nl": {
@@ -7260,10 +7260,10 @@
    "flash": false
   },
   "youth_unemp_jp": {
-   "date": "2026-09-01",
-   "raw": 3.5,
-   "display": "3.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3.2,
+   "display": "3.2%",
+   "period": "Oct 2026",
    "flash": false
   },
   "emp_rate_nl": {
@@ -7275,7 +7275,7 @@
   },
   "emp_rate_jp": {
    "date": "2026-07-01",
-   "raw": 80.50503,
+   "raw": 80.51623,
    "display": "80.5%",
    "period": "Q3 2026",
    "flash": false
@@ -7450,43 +7450,43 @@
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9756357,
-   "display": "129.0",
+   "raw": 128.9095447,
+   "display": "128.9",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
-   "date": "2026-07-01",
-   "raw": 103.7915117,
-   "display": "103.8",
-   "period": "Q3 2026",
+   "date": "2026-04-01",
+   "raw": 104.9325961,
+   "display": "104.9",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_de": {
    "date": "2026-04-01",
-   "raw": 84.67323943,
+   "raw": 84.67372629,
    "display": "84.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986428,
+   "raw": 88.97986391,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
-   "date": "2026-04-01",
-   "raw": 140.6177294,
-   "display": "140.6",
-   "period": "Q2 2026",
+   "date": "2025-10-01",
+   "raw": 141.406982,
+   "display": "141.4",
+   "period": "Q4 2025",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 143.9320103,
-   "display": "143.9",
+   "raw": 144.7124029,
+   "display": "144.7",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,22 +7505,22 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-07-01",
-   "raw": 109.3033951,
-   "display": "109.3",
-   "period": "Q3 2026",
+   "date": "2026-04-01",
+   "raw": 109.7514297,
+   "display": "109.8",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 137.728834,
-   "display": "137.7",
+   "raw": 138.3562509,
+   "display": "138.4",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28055275,
+   "raw": 88.28122733,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
@@ -8989,52 +8989,52 @@
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-11-30",
-   "raw": 1920.0,
-   "display": "1,920.00",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 1928.0,
+   "display": "1,928.00",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-11-30",
-   "raw": 1538.4,
-   "display": "1,538.4",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 1549.0,
+   "display": "1,549.0",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-11-30",
-   "raw": 3325.2,
-   "display": "3,325.2",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 3319.5,
+   "display": "3,319.5",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-11-30",
-   "raw": 7424.8,
-   "display": "7,424.8",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 7403.4,
+   "display": "7,403.4",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-11-30",
-   "raw": 2601.0,
-   "display": "2,601.0",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 2643.9,
+   "display": "2,643.9",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-11-30",
-   "raw": 1973.6,
-   "display": "1,973.6",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 1989.7,
+   "display": "1,989.7",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-11-30",
-   "raw": 696.0,
-   "display": "696.0",
-   "period": "30 Nov 2026",
+   "date": "2026-12-01",
+   "raw": 694.9,
+   "display": "694.9",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -9185,10 +9185,10 @@
    "flash": false
   },
   "deposit_rate_overnight": {
-   "date": "2026-09-01",
-   "raw": 0.16,
-   "display": "0.16%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 0.17,
+   "display": "0.17%",
+   "period": "Oct 2026",
    "flash": false
   },
   "bis_credit_gdp": {
@@ -15177,8 +15177,673 @@
    "page": "ecb.html",
    "text": "TARGET balance, Banco de España: −€418,796 mn in Oct 2026, after −€453,798 mn in Sep 2026.",
    "at": "2026-12-02T07:01:44+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "afiliados",
+   "page": "labour.html",
+   "text": "Social Security registrations: +67.2k m/m SA in Nov 2026, after +101.4k m/m SA in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_monthly",
+   "page": "labour.html",
+   "text": "Unemployment rate, monthly (SA): 10.3% in Oct 2026, after 10.3% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemployment",
+   "page": "labour.html",
+   "text": "Youth unemployment rate (<25, SA): 23.3% in Oct 2026, after 22.8% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "tourist_arrivals",
+   "page": "activity.html",
+   "text": "International tourist arrivals: 2.3% y/y in Oct 2026, after 4.3% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "tourist_spending",
+   "page": "activity.html",
+   "text": "International tourist spending: 2.7% y/y in Oct 2026, after 8.1% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "deposit_rate_overnight",
+   "page": "financial.html",
+   "text": "Household overnight deposits, interest rate: 0.17% in Oct 2026, after 0.16% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "mortgage_rate",
+   "page": "housing.html",
+   "text": "New mortgage rate: 3.00% in Oct 2026, after 2.99% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "new_mortgage_lending",
+   "page": "housing.html",
+   "text": "New mortgage lending (banks): −4.8% y/y in Oct 2026, after −0.7% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_de",
+   "page": "international.html",
+   "text": "Unemployment rate, Germany: 4.1% in Oct 2026, after 4.1% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_fr",
+   "page": "international.html",
+   "text": "Unemployment rate, France: 8.3% in Oct 2026, after 8.5% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_it",
+   "page": "international.html",
+   "text": "Unemployment rate, Italy: 6.5% in Oct 2026, after 6.3% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_pt",
+   "page": "international.html",
+   "text": "Unemployment rate, Portugal: 5.7% in Oct 2026, after 5.6% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_pl",
+   "page": "international.html",
+   "text": "Unemployment rate, Poland: 3.6% in Oct 2026, after 3.4% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_ea",
+   "page": "international.html",
+   "text": "Unemployment rate, euro area: 6.6% in Oct 2026, after 6.5% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "cpi_ca",
+   "page": "international.html",
+   "text": "CPI inflation, Canada: 3.1% in Oct 2026, after 3.1% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_jp",
+   "page": "international.html",
+   "text": "Unemployment rate, Japan: 2.4% in Oct 2026, after 2.4% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "bond10_ca",
+   "page": "international.html",
+   "text": "10-year yield, Canada (monthly avg.): 3.72% in Nov 2026, after 3.87% in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_level_us",
+   "page": "international.html",
+   "text": "Real GDP, United States for Q3 2026 revised to 2.3% y/y, from 2.1% y/y.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_level_ca",
+   "page": "international.html",
+   "text": "Real GDP, Canada for Q3 2026 revised to 1.6% y/y, from 1.0% y/y.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_uk",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), United Kingdom: 15.1% in Aug 2026, after 15.6% in Jul 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_us",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), United States: 9.3% in Oct 2026, after 9.9% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_ca",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Canada: 13.7% in Oct 2026, after 13.0% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_jp",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Japan: 3.2% in Oct 2026, after 3.5% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_ea",
+   "page": "international.html",
+   "text": "Youth unemployment rate (under 25), euro area: 15.7% in Oct 2026, after 15.4% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "emp_rate_uk",
+   "page": "international.html",
+   "text": "Employment rate (15-64), United Kingdom: 75.4% in Q3 2026, after 75.1% in Q2 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 128.9, from 129.0.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 144.7, from 143.9.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 138.4, from 137.7.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "nfc_loan_rate",
+   "page": "ecb.html",
+   "text": "New loans to non-financial corporations, interest rate: 3.8% in Oct 2026, after 3.7% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "deposit_rate_households",
+   "page": "ecb.html",
+   "text": "New household time deposits, interest rate: 2.4% in Oct 2026, after 2.3% in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_sector_total",
+   "page": "labour.html",
+   "text": "Registrations, total: +787.9k y/y in Nov 2026, after +784.6k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_sector_total_sa",
+   "page": "labour.html",
+   "text": "Registrations, total (SA): +48.1k m/m in Nov 2026, after +90.3k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_agriculture",
+   "page": "labour.html",
+   "text": "Registrations, agriculture: +38.8k y/y in Nov 2026, after +28.5k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_agriculture_sa",
+   "page": "labour.html",
+   "text": "Registrations, agriculture (SA): +7.2k m/m in Nov 2026, after +6.2k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_industry",
+   "page": "labour.html",
+   "text": "Registrations, industry: +59.7k y/y in Nov 2026, after +60.0k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_industry_sa",
+   "page": "labour.html",
+   "text": "Registrations, industry (SA): +3.2k m/m in Nov 2026, after +5.6k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_construction",
+   "page": "labour.html",
+   "text": "Registrations, construction: +109.4k y/y in Nov 2026, after +105.7k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_construction_sa",
+   "page": "labour.html",
+   "text": "Registrations, construction (SA): +8.7k m/m in Nov 2026, after +12.2k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_services",
+   "page": "labour.html",
+   "text": "Registrations, services: +579.9k y/y in Nov 2026, after +590.5k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_services_sa",
+   "page": "labour.html",
+   "text": "Registrations, services (SA): +27.1k m/m in Nov 2026, after +70.7k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_employees",
+   "page": "labour.html",
+   "text": "Registrations, employees: +703.4k y/y in Nov 2026, after +705.8k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_employees_sa",
+   "page": "labour.html",
+   "text": "Registrations, employees (SA): +39.6k m/m in Nov 2026, after +82.0k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_self_employed",
+   "page": "labour.html",
+   "text": "Registrations, self-employed: +84.5k y/y in Nov 2026, after +78.7k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "reg_self_employed_sa",
+   "page": "labour.html",
+   "text": "Registrations, self-employed (SA): +10.0k m/m in Nov 2026, after +13.1k m/m in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_total",
+   "page": "labour.html",
+   "text": "Registrations, all industries: +697.4k y/y in Nov 2026, after +710.3k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_goods",
+   "page": "labour.html",
+   "text": "Registrations, goods-producing: +176.1k y/y in Nov 2026, after +172.2k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_services",
+   "page": "labour.html",
+   "text": "Registrations, service-providing: +521.3k y/y in Nov 2026, after +538.1k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_agriculture",
+   "page": "labour.html",
+   "text": "Registrations, agriculture, forestry and fishing: +6.9k y/y in Nov 2026, after +6.5k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_mining",
+   "page": "labour.html",
+   "text": "Registrations, mining and quarrying: +0.5k y/y in Nov 2026, after +0.5k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_manufacturing",
+   "page": "labour.html",
+   "text": "Registrations, manufacturing: +48.4k y/y in Nov 2026, after +48.8k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_food",
+   "page": "labour.html",
+   "text": "Registrations, food, beverages and tobacco: +14.3k y/y in Nov 2026, after +13.9k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_textiles",
+   "page": "labour.html",
+   "text": "Registrations, textiles, clothing and leather: 0.0k y/y in Nov 2026, after +0.3k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_wood_paper",
+   "page": "labour.html",
+   "text": "Registrations, wood, paper and printing: +2.5k y/y in Nov 2026, after +2.4k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_chemicals",
+   "page": "labour.html",
+   "text": "Registrations, petroleum, chemicals and pharmaceuticals: +5.3k y/y in Nov 2026, after +5.3k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_plastics",
+   "page": "labour.html",
+   "text": "Registrations, rubber, plastics and other mineral products: +2.0k y/y in Nov 2026, after +2.3k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_metals",
+   "page": "labour.html",
+   "text": "Registrations, metals and metal products: +1.9k y/y in Nov 2026, after +3.2k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_machinery",
+   "page": "labour.html",
+   "text": "Registrations, electronics, electrical equipment and machinery: +8.3k y/y in Nov 2026, after +8.1k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_vehicles",
+   "page": "labour.html",
+   "text": "Registrations, motor vehicles and other transport equipment: +7.0k y/y in Nov 2026, after +6.8k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_other_manufacturing",
+   "page": "labour.html",
+   "text": "Registrations, furniture, other manufacturing and repair: +7.2k y/y in Nov 2026, after +6.4k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_utilities",
+   "page": "labour.html",
+   "text": "Registrations, energy, water and waste: +11.0k y/y in Nov 2026, after +10.9k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_construction",
+   "page": "labour.html",
+   "text": "Registrations, construction: +109.4k y/y in Nov 2026, after +105.6k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_trade",
+   "page": "labour.html",
+   "text": "Registrations, wholesale and retail trade: +72.0k y/y in Nov 2026, after +70.0k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_transport",
+   "page": "labour.html",
+   "text": "Registrations, transport and storage: +46.7k y/y in Nov 2026, after +41.6k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_hospitality",
+   "page": "labour.html",
+   "text": "Registrations, accommodation and food services: +82.9k y/y in Nov 2026, after +92.7k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_accommodation",
+   "page": "labour.html",
+   "text": "Registrations, accommodation: +19.9k y/y in Nov 2026, after +25.6k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_food_services",
+   "page": "labour.html",
+   "text": "Registrations, restaurants and bars: +62.9k y/y in Nov 2026, after +67.1k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_information",
+   "page": "labour.html",
+   "text": "Registrations, information and communication: +21.5k y/y in Nov 2026, after +25.4k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_computing",
+   "page": "labour.html",
+   "text": "Registrations, computer programming and information services: +19.2k y/y in Nov 2026, after +22.3k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_finance",
+   "page": "labour.html",
+   "text": "Registrations, finance and insurance: +11.2k y/y in Nov 2026, after +10.7k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_real_estate",
+   "page": "labour.html",
+   "text": "Registrations, real estate: +14.4k y/y in Nov 2026, after +14.7k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_professional",
+   "page": "labour.html",
+   "text": "Registrations, professional, scientific and technical: +25.4k y/y in Nov 2026, after +26.9k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_administrative",
+   "page": "labour.html",
+   "text": "Registrations, administrative and support services: +33.2k y/y in Nov 2026, after +36.7k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_public_admin",
+   "page": "labour.html",
+   "text": "Registrations, public administration and defence: +30.2k y/y in Nov 2026, after +32.1k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_education",
+   "page": "labour.html",
+   "text": "Registrations, education: +47.2k y/y in Nov 2026, after +48.0k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_health_social",
+   "page": "labour.html",
+   "text": "Registrations, health and social work: +90.3k y/y in Nov 2026, after +92.9k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_health",
+   "page": "labour.html",
+   "text": "Registrations, health: +44.8k y/y in Nov 2026, after +47.0k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_social",
+   "page": "labour.html",
+   "text": "Registrations, residential care and social work: +45.5k y/y in Nov 2026, after +45.9k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_arts",
+   "page": "labour.html",
+   "text": "Registrations, arts, entertainment and recreation: +23.9k y/y in Nov 2026, after +25.2k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_other_services",
+   "page": "labour.html",
+   "text": "Registrations, other services, incl. repairs: +23.3k y/y in Nov 2026, after +22.2k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_households",
+   "page": "labour.html",
+   "text": "Registrations, households as employers: −1.1k y/y in Nov 2026, after −1.1k y/y in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_div95",
+   "page": "labour.html",
+   "text": "Registrations, division 95 as published (repairs): 280.9k in Nov 2026, after 280.1k in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ind_div68",
+   "page": "labour.html",
+   "text": "Registrations, division 68 as published (real estate): 253.6k in Nov 2026, after 253.5k in Oct 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "export_prices_all",
+   "page": "international.html",
+   "text": "Export prices, industrial goods: 7.8% y/y in Oct 2026, after 7.2% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "export_prices_ex_energy",
+   "page": "international.html",
+   "text": "Export prices, industrial goods except energy: 3.2% y/y in Oct 2026, after 3.0% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "export_prices_intermediate",
+   "page": "international.html",
+   "text": "Export prices, intermediate goods: 7.6% y/y in Oct 2026, after 7.4% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "export_prices_capital",
+   "page": "international.html",
+   "text": "Export prices, capital goods: 1.2% y/y in Oct 2026, after 0.9% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "export_prices_consumer",
+   "page": "international.html",
+   "text": "Export prices, consumer goods: −0.8% y/y in Oct 2026, after −0.8% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "export_prices_energy",
+   "page": "international.html",
+   "text": "Export prices, energy: 81.4% y/y in Oct 2026, after 80.5% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "import_prices_all",
+   "page": "international.html",
+   "text": "Import prices, industrial goods: 12.3% y/y in Oct 2026, after 9.3% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "import_prices_ex_energy",
+   "page": "international.html",
+   "text": "Import prices, industrial goods except energy: 4.1% y/y in Oct 2026, after 3.4% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "import_prices_intermediate",
+   "page": "international.html",
+   "text": "Import prices, intermediate goods: 8.2% y/y in Oct 2026, after 7.6% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "import_prices_capital",
+   "page": "international.html",
+   "text": "Import prices, capital goods: 1.5% y/y in Oct 2026, after 1.2% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "import_prices_consumer",
+   "page": "international.html",
+   "text": "Import prices, consumer goods: 2.0% y/y in Oct 2026, after 0.6% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "import_prices_energy",
+   "page": "international.html",
+   "text": "Import prices, energy: 47.2% y/y in Oct 2026, after 34.1% y/y in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "terms_of_trade_industrial",
+   "page": "international.html",
+   "text": "Terms of trade, industrial goods: 95.9 in Oct 2026, after 97.7 in Sep 2026.",
+   "at": "2026-12-02T14:43:16+00:00"
   }
  ],
- "updated_at": "2026-12-02T07:01:44+00:00",
+ "updated_at": "2026-12-02T14:43:16+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
