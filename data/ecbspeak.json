@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-02T14:42:52+00:00",
+ "updated_at": "2026-12-03T11:37:16+00:00",
  "rebuilt_at": "2026-12-01T08:05:31+00:00",
  "ecb_modified": "Tue, 01 Dec 2026 05:21:24 GMT",
  "ecb_last": "2026-11-30",
@@ -17923,6 +17923,40 @@
    "dovish": 6,
    "score": -20.0,
    "policy_share": 0.184
+  },
+  {
+   "id": "https://www.bis.org/speeches/20261203-connecting-economies-strengthening-europe",
+   "date": "2026-12-03",
+   "speaker": "Fabio Panetta",
+   "key": "panetta",
+   "institution": "IT",
+   "seat": "IT",
+   "title": "Governor",
+   "speech_title": "Connecting economies, strengthening Europe",
+   "url": "https://www.bis.org/speeches/20261203-connecting-economies-strengthening-europe",
+   "source": "BIS",
+   "words": 1006,
+   "hawkish": 0,
+   "dovish": 0,
+   "score": null,
+   "policy_share": 0.0
+  },
+  {
+   "id": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+   "date": "2026-12-03",
+   "speaker": "Boris Vujčić",
+   "key": "vujcic",
+   "institution": "ECB",
+   "seat": "ECB Vice-President",
+   "title": "Vice-President",
+   "speech_title": "Resilience in an age of shocks - lessons from central and eastern Europe",
+   "url": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+   "source": "BIS",
+   "words": 163,
+   "hawkish": 0,
+   "dovish": 0,
+   "score": null,
+   "policy_share": 0.0
   }
  ]
 }
