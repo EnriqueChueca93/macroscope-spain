@@ -1,23 +1,24 @@
 {
  "airef": {
-  "fingerprint": "5baf61b93447",
-  "published": "2026-07-01",
+  "fingerprint": "86f6dc2c6895",
+  "published": "2026-10-01",
   "checked_by": "AI check (Claude)",
-  "checked_at": "2026-11-01 05:11",
+  "checked_at": "2026-12-04 19:30",
   "values": {
    "2026": {
-    "gdp": 2.5,
-    "inflation": 3.3,
-    "unemployment": 10.2,
-    "balance": -2.6
+    "gdp": 2.6,
+    "inflation": 3.6,
+    "unemployment": 10.1,
+    "balance": -2.8
    },
    "2027": {
-    "gdp": 2.1,
-    "inflation": 2.4,
-    "unemployment": 10.1
+    "gdp": 2.2,
+    "inflation": 3.0,
+    "unemployment": 9.9,
+    "balance": -2.6
    }
   },
-  "checked_against": "AIReF's own report of 15 Jul 2026 (Cuadro 3 and text); no 2027 deficit published"
+  "checked_against": "AIReF's own report on the 2027 budgets of 4 Nov 2026: its macro table (Recuadro 1, Cuadro RE_1.1, 'AIReF oct-26') for GDP, CPI and unemployment, and page 25 for the deficit; all eight figures agree, as does the FUNCAS Panel's row for AIReF"
  },
  "bde": {
   "fingerprint": "15db2e861654",
@@ -68,25 +69,25 @@
   "checked_against": "the forecast table on the Commission's page for Spain of 17 Nov 2026 (Autumn 2026 Economic Forecast), read separately; all eight figures for 2026 and 2027 agree to one decimal (the AMECO database behind the site was updated on 18 Nov)"
  },
  "funcas": {
-  "fingerprint": "a2302df915c6",
-  "published": "2026-09-16",
+  "fingerprint": "3cbdfbdcb74b",
+  "published": "2026-12-01",
   "checked_by": "AI check (Claude)",
-  "checked_at": "2026-11-01 05:11",
+  "checked_at": "2026-12-04 19:30",
   "values": {
    "2026": {
-    "gdp": 2.5,
-    "inflation": 3.4,
-    "unemployment": 9.9,
+    "gdp": 2.6,
+    "inflation": 3.7,
+    "unemployment": 10.0,
     "balance": -2.5
    },
    "2027": {
-    "gdp": 2.0,
-    "inflation": 2.5,
+    "gdp": 2.1,
+    "inflation": 3.0,
     "unemployment": 9.6,
-    "balance": -2.3
+    "balance": -2.4
    }
   },
-  "checked_against": "the panel page of 16 Sep 2026 (consensus, highest and lowest rows) and its PDF"
+  "checked_against": "the FUNCAS Panel page of 1 Dec 2026 (Cuadro 1: the consensus, highest and lowest rows for GDP, CPI, unemployment and the budget balance in 2026 and 2027), read separately; all agree"
  },
  "government": {
   "fingerprint": "8f779f3b8175",
