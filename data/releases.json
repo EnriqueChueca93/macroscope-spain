@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-06",
-   "raw": 210.2457292,
-   "display": "210 €/MWh",
-   "period": "6 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 225.1286458,
+   "display": "225 €/MWh",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "raw": 1533.4568,
    "display": "€1,533.5 bn",
-   "period": "6 Dec 2026",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "raw": 2.367360796,
    "display": "2.37%",
-   "period": "6 Dec 2026",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-06",
-   "raw": 7.676193878,
-   "display": "7.68 years",
-   "period": "6 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 7.673456027,
+   "display": "7.67 years",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -16703,8 +16703,15 @@
    "page": "analysis.html",
    "text": "OECD forecast, government budget balance: −1.8% of GDP in 2028, after −2.2% of GDP in 2027.",
    "at": "2026-12-06T17:55:06+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): +7.1% since the last update, to 225 €/MWh.",
+   "at": "2026-12-06T23:44:48+00:00"
   }
  ],
- "updated_at": "2026-12-06T17:55:06+00:00",
+ "updated_at": "2026-12-06T23:44:48+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
