@@ -155,24 +155,30 @@
   "checked_against": "GDP and inflation: press reports of the 13 Oct 2026 WEO; unemployment and balance: a separate CSV read of the IMF's database (the report's tables could not be read)"
  },
  "oecd": {
-  "fingerprint": "0fbd4363c572",
-  "published": "2026-06-01",
+  "fingerprint": "cc68ce1d1a78",
+  "published": "2026-12-01",
   "checked_by": "AI check (Claude)",
-  "checked_at": "2026-11-01 05:11",
+  "checked_at": "2026-12-09 16:39",
   "values": {
    "2026": {
-    "gdp": 2.1917,
-    "inflation": 3.2698,
-    "unemployment": 10.2137,
-    "balance": -2.1502
+    "gdp": 2.5601,
+    "inflation": 3.8198,
+    "unemployment": 10.1909,
+    "balance": -2.2771
    },
    "2027": {
-    "gdp": 1.6699,
-    "inflation": 2.891,
-    "unemployment": 9.7939,
-    "balance": -2.1894
+    "gdp": 1.8634,
+    "inflation": 3.5668,
+    "unemployment": 9.6867,
+    "balance": -2.2231
+   },
+   "2028": {
+    "gdp": 1.7715,
+    "inflation": 2.5872,
+    "unemployment": 9.1456,
+    "balance": -1.8035
    }
   },
-  "checked_against": "the FUNCAS Panel's reference row for the OECD (June 2026); oecd.org refuses automated reading"
+  "checked_against": "the OECD's country note for Spain in Economic Outlook 120 (Volume 2026 Issue 2, December 2026) and its projections table (StatLink h5lcji, 4 Dec 2026), read separately; all eight figures for 2026 and 2027 agree to one decimal"
  }
 }
