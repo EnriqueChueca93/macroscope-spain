@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-08",
-   "raw": 216.9308333,
-   "display": "217 €/MWh",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 210.1207292,
+   "display": "210 €/MWh",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -652,24 +652,24 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "8 Dec 2026",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "8 Dec 2026",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "8 Dec 2026",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "estr": {
@@ -6462,10 +6462,10 @@
    "flash": false
   },
   "policy_rate_jp": {
-   "date": "2021-03-17",
-   "raw": -0.1,
-   "display": "−0.10%",
-   "period": "17 Mar 2021",
+   "date": "2026-12-01",
+   "raw": 1.25,
+   "display": "1.25%",
+   "period": "1 Dec 2026",
    "flash": false
   },
   "gdp_level_nl": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "raw": 1533.4568,
    "display": "€1,533.5 bn",
-   "period": "8 Dec 2026",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "raw": 2.367360796,
    "display": "2.37%",
-   "period": "8 Dec 2026",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-08",
-   "raw": 7.670718176,
+   "date": "2026-12-09",
+   "raw": 7.667980325,
    "display": "7.67 years",
-   "period": "8 Dec 2026",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -16969,8 +16969,22 @@
    "page": "analysis.html",
    "text": "OECD forecast, HICP inflation: 2.6% in 2028, after 2.9% in 2027.",
    "at": "2026-12-08T21:26:16+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): −3.1% since the last update, to 210 €/MWh.",
+   "at": "2026-12-09T03:01:21+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "policy_rate_jp",
+   "page": "international.html",
+   "text": "Policy rate, Japan: +135 bp since the last update, to 1.25%.",
+   "at": "2026-12-09T03:01:21+00:00"
   }
  ],
- "updated_at": "2026-12-08T21:26:16+00:00",
+ "updated_at": "2026-12-09T03:01:21+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
