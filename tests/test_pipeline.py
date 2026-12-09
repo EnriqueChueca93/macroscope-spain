@@ -188,3 +188,43 @@ def test_fmt_change_signs():
     assert fmt_change(0.3, "pp", 1) == "+0.3 pp"
     assert fmt_change(-25, "bp", 2) == "−25 bp"
     assert fmt_change(0.01, "pp", 1) == "0.0 pp"
+
+
+class EditionClient:
+    """Serves whatever edition it is set to, with its figures."""
+    def __init__(self):
+        self.edition, self.value = "Economic Outlook No 120", 2.56
+
+    def fetch(self, key, params=None, **_):
+        idx = pd.date_range("2026-01-01", periods=2, freq="YS")
+        return FetchResult(pd.Series([self.value, self.value - 0.7], index=idx), {"edition": self.edition})
+
+    def source_url(self, key, params=None):
+        return "https://example.org/eo"
+
+
+def test_an_older_edition_does_not_replace_a_newer_one(tmp_path, monkeypatch):
+    # On 5 Dec 2026 the OECD's database served the June Economic Outlook (119) again for one run, a day after the
+    # December one (120) came in: the stored December figures stay, with a note of what was served.
+    client = EditionClient()
+    monkeypatch.setitem(sources.CLIENTS, "eo", client)
+    store = Store(tmp_path / "data")
+    indicators = [ind(id="fc", source="eo", freq="A")]
+    fetch_mod.fetch_all(indicators, store)
+    client.edition, client.value = "Economic Outlook 119", 2.19
+    catalog = fetch_mod.fetch_all(indicators, store)
+    assert store.load_series("fc").iloc[0] == pytest.approx(2.56)
+    assert catalog["fc"]["edition"] == "Economic Outlook No 120" and catalog["fc"]["status"] == "ok"
+    assert "served Economic Outlook 119 (older than the stored Economic Outlook No 120)" in catalog["fc"]["kept_newer"]
+    # the next edition comes in as usual, and the note goes
+    client.edition, client.value = "Economic Outlook 121", 2.0
+    catalog = fetch_mod.fetch_all(indicators, store)
+    assert store.load_series("fc").iloc[0] == pytest.approx(2.0) and "kept_newer" not in catalog["fc"]
+
+
+def test_older_edition_compares_like_with_like():
+    assert fetch_mod.older_edition({"source_updated": "2026-11-18"}, {"source_updated": "2026-11-11"}).startswith("2026-11-11")
+    assert fetch_mod.older_edition({"source_updated": "2026-11-18"}, {"source_updated": "2026-11-25"}) is None
+    assert fetch_mod.older_edition({"edition": "Economic Outlook 119"}, {"source_updated": "2026-01-01"}) is None
+    assert fetch_mod.older_edition({}, {"edition": "Economic Outlook 119"}) is None
+    assert fetch_mod.older_edition({"edition": "Economic Outlook No 120"}, {"edition": "Economic Outlook No 120"}) is None

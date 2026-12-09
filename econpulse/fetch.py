@@ -9,6 +9,7 @@ land). Sources that can't serve full history in one request (INCREMENTAL clients
 are asked only for observations since shortly before the last stored date.
 """
 
+import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
@@ -70,6 +71,37 @@ def _record_success(catalog: dict, ind: Indicator, series: pd.Series, meta: dict
     }
 
 
+def _edition(meta: dict) -> tuple | None:
+    """Something to order a source's editions by, from what it recorded: an edition's number ("Economic Outlook
+    No 120"), or when it was published or last updated (dates). None when the source records neither."""
+    edition = meta.get("edition")
+    if edition:
+        number = re.search(r"(\d+)\s*$", str(edition))
+        return ("edition", int(number[1])) if number else None
+    for key in ("published", "source_updated"):
+        if meta.get(key):
+            return (key, str(meta[key])[:19])
+    return None
+
+
+def older_edition(stored: dict, meta: dict) -> str | None:
+    """What a source served, when it is an older edition than the one already stored, else None. Sources can serve
+    an old copy for a while after a release: on 5 Dec 2026 the OECD's database answered with the June Economic
+    Outlook (119) for one run, a day after the December one (120) had come in, and the site showed June's forecasts
+    until the next run."""
+    new, kept = _edition(meta), _edition(stored)
+    if new is None or kept is None or new[0] != kept[0] or new[1] >= kept[1]:
+        return None
+    return f"{meta.get(new[0])} (older than the stored {stored.get(new[0])})"
+
+
+def _record_kept(catalog: dict, ind: Indicator, served: str) -> None:
+    """The source answered with an older edition: the stored series and its record stay, with a note."""
+    entry = dict(catalog.get(ind.id, {}))
+    entry.update(status="ok", checked_at=_now(), kept_newer=f"the source served {served}; kept the stored edition")
+    catalog[ind.id] = entry
+
+
 def _record_failure(catalog: dict, ind: Indicator, store: Store, error: Exception) -> None:
     entry = dict(catalog.get(ind.id, {}))
     has_data = store.series_path(ind.id).exists()
@@ -90,6 +122,10 @@ def fetch_all(indicators: list[Indicator], store: Store | None = None, only: set
         for ind in remote:
             try:
                 result = futures[ind.id].result()
+                served = older_edition(catalog.get(ind.id, {}), result.meta) if history[ind.id] is not None else None
+                if served:
+                    _record_kept(catalog, ind, served)
+                    continue
                 series = merge(history[ind.id], result.series)
                 store.save_series(ind.id, series)
                 _record_success(catalog, ind, series, result.meta)
