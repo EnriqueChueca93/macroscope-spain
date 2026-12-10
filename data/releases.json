@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-09",
-   "raw": 210.1207292,
-   "display": "210 €/MWh",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 207.6957292,
+   "display": "208 €/MWh",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -673,213 +673,213 @@
    "flash": false
   },
   "estr": {
-   "date": "2026-12-07",
-   "raw": 2.445,
-   "display": "2.445%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2.446,
+   "display": "2.446%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-12-07",
-   "raw": 2.862720718,
+   "date": "2026-12-08",
+   "raw": 2.860500031,
    "display": "2.86%",
-   "period": "7 Dec 2026",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-12-07",
-   "raw": 3.011168033,
-   "display": "3.01%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3.01724537,
+   "display": "3.02%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-12-07",
-   "raw": 3.076321633,
+   "date": "2026-12-08",
+   "raw": 3.07698246,
    "display": "3.08%",
-   "period": "7 Dec 2026",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-12-07",
-   "raw": 3.091688203,
-   "display": "3.09%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3.08145085,
+   "display": "3.08%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
-   "date": "2026-12-07",
-   "raw": 3.003021043,
-   "display": "3.00%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2.957376981,
+   "display": "2.96%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3y": {
-   "date": "2026-12-07",
-   "raw": 2.970974135,
-   "display": "2.97%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2.923680097,
+   "display": "2.92%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "euribor_3m": {
-   "date": "2026-12-03",
-   "raw": 2.767,
-   "display": "2.767%",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2.753,
+   "display": "2.753%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "euribor_12m": {
-   "date": "2026-12-03",
-   "raw": 3.359,
-   "display": "3.359%",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3.303,
+   "display": "3.303%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "es_12m_bill": {
-   "date": "2026-12-02",
-   "raw": 3.107,
-   "display": "3.11%",
-   "period": "2 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 3.03,
+   "display": "3.03%",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "es_3y": {
-   "date": "2026-12-02",
-   "raw": 3.309,
-   "display": "3.31%",
-   "period": "2 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 3.236,
+   "display": "3.24%",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-12-02",
-   "raw": 3.406,
-   "display": "3.41%",
-   "period": "2 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 3.323,
+   "display": "3.32%",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-12-02",
-   "raw": 3.866,
-   "display": "3.87%",
-   "period": "2 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 3.759,
+   "display": "3.76%",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-12-02",
-   "raw": 4.101,
-   "display": "4.10%",
-   "period": "2 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 4.092,
+   "display": "4.09%",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-12-02",
-   "raw": 4.415,
-   "display": "4.42%",
-   "period": "2 Dec 2026",
+   "date": "2026-12-07",
+   "raw": 4.338,
+   "display": "4.34%",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "de_10y": {
-   "date": "2026-12-08",
-   "raw": 3.28,
-   "display": "3.28%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 3.24,
+   "display": "3.24%",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-12-07",
-   "raw": 2.954438804,
+   "date": "2026-12-08",
+   "raw": 2.950930706,
    "display": "2.95%",
-   "period": "7 Dec 2026",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-12-07",
-   "raw": 2.994844187,
-   "display": "2.99%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2.967225494,
+   "display": "2.97%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-07",
-   "raw": 3.017943459,
-   "display": "3.02%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2.986773328,
+   "display": "2.99%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-07",
-   "raw": 3.255855934,
-   "display": "3.26%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3.229205952,
+   "display": "3.23%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-07",
-   "raw": 3.459168383,
-   "display": "3.46%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3.431181593,
+   "display": "3.43%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-07",
-   "raw": 3.58245672,
-   "display": "3.58%",
-   "period": "7 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3.548173869,
+   "display": "3.55%",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-03",
-   "raw": 54.2,
-   "display": "54 bp",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 52.8,
+   "display": "53 bp",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-03",
-   "raw": 19590.0,
-   "display": "19,590",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 19400.0,
+   "display": "19,400",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-08",
-   "raw": 1.0846,
-   "display": "1.0846",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 1.088,
+   "display": "1.0880",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-08",
-   "raw": 0.8349,
-   "display": "0.8349",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 0.8339,
+   "display": "0.8339",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-08",
-   "raw": 0.9278,
-   "display": "0.9278",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 0.9303,
+   "display": "0.9303",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-08",
-   "raw": 174.25,
-   "display": "174.25",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 175.38,
+   "display": "175.38",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "brent_usd": {
-   "date": "2026-12-01",
-   "raw": 98.28,
-   "display": "$98.3",
-   "period": "1 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 101.36,
+   "display": "$101.4",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "brent_eur": {
-   "date": "2026-12-01",
-   "raw": 90.107271,
-   "display": "90.1 €/bbl",
-   "period": "1 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 93.453808,
+   "display": "93.5 €/bbl",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "gas_eu": {
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-12-04",
-   "raw": 0.00624830081,
-   "display": "0.006",
-   "period": "4 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 0.004310147039,
+   "display": "0.004",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-12-04",
-   "raw": 0.03130451505,
-   "display": "0.031",
-   "period": "4 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 0.02524474551,
+   "display": "0.025",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -1765,10 +1765,10 @@
    "flash": false
   },
   "unemployment_ca": {
-   "date": "2026-11-01",
-   "raw": 6.4,
-   "display": "6.4%",
-   "period": "Nov 2026",
+   "date": "2026-10-01",
+   "raw": 6.7,
+   "display": "6.7%",
+   "period": "Oct 2026",
    "flash": false
   },
   "bond10_uk": {
@@ -6203,66 +6203,66 @@
    "flash": false
   },
   "youth_unemp_es": {
-   "date": "2026-10-01",
-   "raw": 23.3,
-   "display": "23.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 22.8,
+   "display": "22.8%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_fr": {
-   "date": "2026-10-01",
-   "raw": 21.5,
-   "display": "21.5%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 21.9,
+   "display": "21.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_de": {
-   "date": "2026-10-01",
-   "raw": 7.6,
-   "display": "7.6%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 7.5,
+   "display": "7.5%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_it": {
-   "date": "2026-10-01",
-   "raw": 21.8,
-   "display": "21.8%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 19.9,
+   "display": "19.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_pt": {
-   "date": "2026-10-01",
-   "raw": 19.3,
-   "display": "19.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 19.1,
+   "display": "19.1%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_pl": {
-   "date": "2026-10-01",
-   "raw": 12.3,
-   "display": "12.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 11.3,
+   "display": "11.3%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_uk": {
-   "date": "2026-08-01",
-   "raw": 15.1,
-   "display": "15.1%",
-   "period": "Aug 2026",
+   "date": "2026-07-01",
+   "raw": 15.6,
+   "display": "15.6%",
+   "period": "Jul 2026",
    "flash": false
   },
   "youth_unemp_us": {
-   "date": "2026-11-01",
-   "raw": 9.3,
-   "display": "9.3%",
-   "period": "Nov 2026",
+   "date": "2026-09-01",
+   "raw": 9.9,
+   "display": "9.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_ca": {
-   "date": "2026-11-01",
-   "raw": 13.4,
-   "display": "13.4%",
-   "period": "Nov 2026",
+   "date": "2026-09-01",
+   "raw": 13.0,
+   "display": "13.0%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_ea": {
@@ -7253,17 +7253,17 @@
    "flash": false
   },
   "youth_unemp_nl": {
-   "date": "2026-10-01",
-   "raw": 9.2,
-   "display": "9.2%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 8.8,
+   "display": "8.8%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_jp": {
-   "date": "2026-10-01",
-   "raw": 3.2,
-   "display": "3.2%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 3.5,
+   "display": "3.5%",
+   "period": "Sep 2026",
    "flash": false
   },
   "emp_rate_nl": {
@@ -7282,8 +7282,8 @@
   },
   "gdp_growth_jp": {
    "date": "2026-07-01",
-   "raw": 1.112350793,
-   "display": "1.1%",
+   "raw": 1.156133449,
+   "display": "1.2%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -7443,50 +7443,50 @@
   },
   "real_hpi_jp": {
    "date": "2025-10-01",
-   "raw": 119.1042926,
-   "display": "2.3% y/y",
+   "raw": 118.8405957,
+   "display": "2.2% y/y",
    "period": "Q4 2025",
    "flash": false
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9095447,
-   "display": "128.9",
+   "raw": 128.9756357,
+   "display": "129.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
-   "date": "2026-04-01",
-   "raw": 104.9325961,
-   "display": "104.9",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 103.7915117,
+   "display": "103.8",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_de": {
    "date": "2026-04-01",
-   "raw": 84.67372629,
+   "raw": 84.67323943,
    "display": "84.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986391,
+   "raw": 88.97986428,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
-   "date": "2025-10-01",
-   "raw": 141.406982,
-   "display": "141.4",
-   "period": "Q4 2025",
+   "date": "2026-04-01",
+   "raw": 140.6177294,
+   "display": "140.6",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 144.7124029,
-   "display": "144.7",
+   "raw": 143.9320103,
+   "display": "143.9",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,22 +7505,22 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-04-01",
-   "raw": 109.7514297,
-   "display": "109.8",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 109.3034207,
+   "display": "109.3",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 138.3562509,
-   "display": "138.4",
+   "raw": 137.728834,
+   "display": "137.7",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28122733,
+   "raw": 88.28683395,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
@@ -7806,73 +7806,73 @@
    "flash": false
   },
   "pensions_total": {
-   "date": "2026-10-01",
-   "raw": 10565.78,
-   "display": "10,566k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 10568.11,
+   "display": "10,568k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_retirement": {
-   "date": "2026-10-01",
-   "raw": 6777.93,
-   "display": "6,778k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 6787.47,
+   "display": "6,787k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_widowhood": {
-   "date": "2026-10-01",
-   "raw": 2344.47,
-   "display": "2,344k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2339.76,
+   "display": "2,340k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_disability": {
-   "date": "2026-10-01",
-   "raw": 1062.51,
-   "display": "1,063k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1062.27,
+   "display": "1,062k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_orphans": {
-   "date": "2026-10-01",
-   "raw": 333.84,
-   "display": "334k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 331.51,
+   "display": "332k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_total": {
-   "date": "2026-10-01",
-   "raw": 1376.14,
-   "display": "€1,376",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1379.05,
+   "display": "€1,379",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_retirement": {
-   "date": "2026-10-01",
-   "raw": 1577.61,
-   "display": "€1,578",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1580.58,
+   "display": "€1,581",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_widowhood": {
-   "date": "2026-10-01",
-   "raw": 976.67,
-   "display": "€977",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 978.3,
+   "display": "€978",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_disability": {
-   "date": "2026-10-01",
-   "raw": 1255.34,
-   "display": "€1,255",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1255.78,
+   "display": "€1,256",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_orphans": {
-   "date": "2026-10-01",
-   "raw": 552.97,
-   "display": "€553",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 554.7,
+   "display": "€555",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_total_annual": {
@@ -7946,129 +7946,129 @@
    "flash": false
   },
   "pensions_scheme_general": {
-   "date": "2026-10-01",
-   "raw": 7959.49,
-   "display": "7,959.5k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 7965.33,
+   "display": "7,965.3k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_scheme_self_employed": {
-   "date": "2026-10-01",
-   "raw": 2026.72,
-   "display": "2,026.7k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2027.52,
+   "display": "2,027.5k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_scheme_sea": {
-   "date": "2026-10-01",
-   "raw": 113.73,
-   "display": "113.7k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 113.36,
+   "display": "113.4k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_scheme_coal": {
-   "date": "2026-10-01",
-   "raw": 55.3,
-   "display": "55.3k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 54.97,
+   "display": "55.0k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_scheme_accidents": {
-   "date": "2026-10-01",
-   "raw": 203.27,
-   "display": "203.3k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 202.88,
+   "display": "202.9k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_scheme_diseases": {
-   "date": "2026-10-01",
-   "raw": 31.03,
+   "date": "2026-11-01",
+   "raw": 30.99,
    "display": "31.0k",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_scheme_sovi": {
-   "date": "2026-10-01",
-   "raw": 176.24,
-   "display": "176.2k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 173.06,
+   "display": "173.1k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_general": {
-   "date": "2026-10-01",
-   "raw": 1492.37,
-   "display": "€1,492",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1495.44,
+   "display": "€1,495",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_self_employed": {
-   "date": "2026-10-01",
-   "raw": 959.17,
-   "display": "€959",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 960.36,
+   "display": "€960",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_sea": {
-   "date": "2026-10-01",
-   "raw": 1405.67,
-   "display": "€1,406",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1409.33,
+   "display": "€1,409",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_coal": {
-   "date": "2026-10-01",
-   "raw": 2383.02,
-   "display": "€2,383",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2391.27,
+   "display": "€2,391",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_accidents": {
-   "date": "2026-10-01",
-   "raw": 1379.63,
-   "display": "€1,380",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1381.64,
+   "display": "€1,382",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_diseases": {
-   "date": "2026-10-01",
-   "raw": 1611.01,
-   "display": "€1,611",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1612.04,
+   "display": "€1,612",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_scheme_sovi": {
-   "date": "2026-10-01",
-   "raw": 541.4,
+   "date": "2026-11-01",
+   "raw": 540.94,
    "display": "€541",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "new_pensions_total": {
-   "date": "2026-09-01",
-   "raw": 56.07,
-   "display": "56.1k",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 57.53,
+   "display": "57.5k",
+   "period": "Oct 2026",
    "flash": false
   },
   "new_pensions_retirement": {
-   "date": "2026-09-01",
-   "raw": 35.09,
-   "display": "35.1k",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 35.18,
+   "display": "35.2k",
+   "period": "Oct 2026",
    "flash": false
   },
   "new_pension_avg_total": {
-   "date": "2026-09-01",
-   "raw": 1485.25,
-   "display": "€1,485",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1425.8,
+   "display": "€1,426",
+   "period": "Oct 2026",
    "flash": false
   },
   "new_pension_avg_retirement": {
-   "date": "2026-09-01",
-   "raw": 1757.97,
-   "display": "€1,758",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1680.51,
+   "display": "€1,681",
+   "period": "Oct 2026",
    "flash": false
   },
   "new_pensions_total_annual": {
@@ -8100,10 +8100,10 @@
    "flash": false
   },
   "ended_pensions_total": {
-   "date": "2026-09-01",
-   "raw": 37.45,
-   "display": "37.5k",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 36.79,
+   "display": "36.8k",
+   "period": "Oct 2026",
    "flash": false
   },
   "ended_pensions_total_annual": {
@@ -8114,10 +8114,10 @@
    "flash": false
   },
   "ended_pension_avg_retirement": {
-   "date": "2026-09-01",
-   "raw": 1403.65,
-   "display": "€1,404",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1403.14,
+   "display": "€1,403",
+   "period": "Oct 2026",
    "flash": false
   },
   "ended_pension_avg_retirement_annual": {
@@ -8128,381 +8128,381 @@
    "flash": false
   },
   "pensions_reg_andalucia": {
-   "date": "2026-10-01",
-   "raw": 1743.8,
-   "display": "1,743.8k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1745.1,
+   "display": "1,745.1k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_aragon": {
-   "date": "2026-10-01",
-   "raw": 322.8,
-   "display": "322.8k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 323.0,
+   "display": "323.0k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_asturias": {
-   "date": "2026-10-01",
-   "raw": 304.0,
-   "display": "304.0k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 303.7,
+   "display": "303.7k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_baleares": {
-   "date": "2026-10-01",
-   "raw": 217.6,
-   "display": "217.6k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 217.3,
+   "display": "217.3k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_canarias": {
-   "date": "2026-10-01",
-   "raw": 385.5,
-   "display": "385.5k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 386.0,
+   "display": "386.0k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_cantabria": {
-   "date": "2026-10-01",
-   "raw": 150.8,
-   "display": "150.8k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 150.9,
+   "display": "150.9k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_castilla_mancha": {
-   "date": "2026-10-01",
-   "raw": 413.6,
-   "display": "413.6k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 414.3,
+   "display": "414.3k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_castilla_leon": {
-   "date": "2026-10-01",
-   "raw": 641.9,
-   "display": "641.9k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 641.6,
+   "display": "641.6k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_cataluna": {
-   "date": "2026-10-01",
-   "raw": 1829.5,
-   "display": "1,829.5k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1828.4,
+   "display": "1,828.4k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_valenciana": {
-   "date": "2026-10-01",
-   "raw": 1088.2,
-   "display": "1,088.2k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1088.6,
+   "display": "1,088.6k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_extremadura": {
-   "date": "2026-10-01",
-   "raw": 250.5,
-   "display": "250.5k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 250.8,
+   "display": "250.8k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_galicia": {
-   "date": "2026-10-01",
-   "raw": 793.2,
-   "display": "793.2k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 792.9,
+   "display": "792.9k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_madrid": {
-   "date": "2026-10-01",
-   "raw": 1308.9,
-   "display": "1,308.9k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1309.5,
+   "display": "1,309.5k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_murcia": {
-   "date": "2026-10-01",
-   "raw": 274.7,
-   "display": "274.7k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 275.0,
+   "display": "275.0k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_navarra": {
-   "date": "2026-10-01",
-   "raw": 151.0,
-   "display": "151.0k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 151.1,
+   "display": "151.1k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_pais_vasco": {
-   "date": "2026-10-01",
-   "raw": 594.0,
-   "display": "594.0k",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 594.3,
+   "display": "594.3k",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_rioja": {
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "raw": 76.7,
    "display": "76.7k",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "pensions_reg_ceuta_melilla": {
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "raw": 19.0,
    "display": "19.0k",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_andalucia": {
-   "date": "2026-10-01",
-   "raw": 1239.96,
-   "display": "€1,240",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1242.24,
+   "display": "€1,242",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_aragon": {
-   "date": "2026-10-01",
-   "raw": 1452.75,
-   "display": "€1,453",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1455.36,
+   "display": "€1,455",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_asturias": {
-   "date": "2026-10-01",
-   "raw": 1581.37,
-   "display": "€1,581",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1583.96,
+   "display": "€1,584",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_baleares": {
-   "date": "2026-10-01",
-   "raw": 1285.57,
-   "display": "€1,286",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1290.58,
+   "display": "€1,291",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_canarias": {
-   "date": "2026-10-01",
-   "raw": 1256.39,
-   "display": "€1,256",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1259.08,
+   "display": "€1,259",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_cantabria": {
-   "date": "2026-10-01",
-   "raw": 1445.82,
-   "display": "€1,446",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1448.22,
+   "display": "€1,448",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_castilla_mancha": {
-   "date": "2026-10-01",
-   "raw": 1293.35,
-   "display": "€1,293",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1295.09,
+   "display": "€1,295",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_castilla_leon": {
-   "date": "2026-10-01",
-   "raw": 1378.88,
-   "display": "€1,379",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1381.8,
+   "display": "€1,382",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_cataluna": {
-   "date": "2026-10-01",
-   "raw": 1429.29,
-   "display": "€1,429",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1432.93,
+   "display": "€1,433",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_valenciana": {
-   "date": "2026-10-01",
-   "raw": 1274.8,
-   "display": "€1,275",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1277.48,
+   "display": "€1,277",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_extremadura": {
-   "date": "2026-10-01",
-   "raw": 1176.49,
-   "display": "€1,176",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1178.25,
+   "display": "€1,178",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_galicia": {
-   "date": "2026-10-01",
-   "raw": 1187.93,
-   "display": "€1,188",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1191.03,
+   "display": "€1,191",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_madrid": {
-   "date": "2026-10-01",
-   "raw": 1586.84,
-   "display": "€1,587",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1590.21,
+   "display": "€1,590",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_murcia": {
-   "date": "2026-10-01",
-   "raw": 1233.6,
-   "display": "€1,234",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1236.46,
+   "display": "€1,236",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_navarra": {
-   "date": "2026-10-01",
-   "raw": 1570.43,
-   "display": "€1,570",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1573.89,
+   "display": "€1,574",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_pais_vasco": {
-   "date": "2026-10-01",
-   "raw": 1687.76,
-   "display": "€1,688",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1690.78,
+   "display": "€1,691",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_rioja": {
-   "date": "2026-10-01",
-   "raw": 1364.99,
-   "display": "€1,365",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1367.39,
+   "display": "€1,367",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_avg_reg_ceuta_melilla": {
-   "date": "2026-10-01",
-   "raw": 1390.83,
-   "display": "€1,391",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1399.81,
+   "display": "€1,400",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_andalucia": {
-   "date": "2026-10-01",
-   "raw": 1434.19,
-   "display": "€1,434",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1436.44,
+   "display": "€1,436",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_aragon": {
-   "date": "2026-10-01",
-   "raw": 1649.05,
-   "display": "€1,649",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1651.57,
+   "display": "€1,652",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_asturias": {
-   "date": "2026-10-01",
-   "raw": 1839.53,
-   "display": "€1,840",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1841.83,
+   "display": "€1,842",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_baleares": {
-   "date": "2026-10-01",
-   "raw": 1456.79,
-   "display": "€1,457",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1462.85,
+   "display": "€1,463",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_canarias": {
-   "date": "2026-10-01",
-   "raw": 1460.42,
-   "display": "€1,460",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1463.41,
+   "display": "€1,463",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_cantabria": {
-   "date": "2026-10-01",
-   "raw": 1663.91,
-   "display": "€1,664",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1666.0,
+   "display": "€1,666",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_castilla_mancha": {
-   "date": "2026-10-01",
-   "raw": 1489.73,
-   "display": "€1,490",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1491.33,
+   "display": "€1,491",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_castilla_leon": {
-   "date": "2026-10-01",
-   "raw": 1572.53,
-   "display": "€1,573",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1575.38,
+   "display": "€1,575",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_cataluna": {
-   "date": "2026-10-01",
-   "raw": 1612.99,
-   "display": "€1,613",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1616.52,
+   "display": "€1,617",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_valenciana": {
-   "date": "2026-10-01",
-   "raw": 1453.73,
-   "display": "€1,454",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1456.58,
+   "display": "€1,457",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_extremadura": {
-   "date": "2026-10-01",
-   "raw": 1348.83,
-   "display": "€1,349",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1350.96,
+   "display": "€1,351",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_galicia": {
-   "date": "2026-10-01",
-   "raw": 1360.69,
-   "display": "€1,361",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1364.02,
+   "display": "€1,364",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_madrid": {
-   "date": "2026-10-01",
-   "raw": 1800.1,
-   "display": "€1,800",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1803.58,
+   "display": "€1,804",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_murcia": {
-   "date": "2026-10-01",
-   "raw": 1431.56,
-   "display": "€1,432",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1434.52,
+   "display": "€1,435",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_navarra": {
-   "date": "2026-10-01",
-   "raw": 1761.32,
-   "display": "€1,761",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1764.72,
+   "display": "€1,765",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_pais_vasco": {
-   "date": "2026-10-01",
-   "raw": 1912.29,
-   "display": "€1,912",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1915.33,
+   "display": "€1,915",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_rioja": {
-   "date": "2026-10-01",
-   "raw": 1525.78,
-   "display": "€1,526",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1527.74,
+   "display": "€1,528",
+   "period": "Nov 2026",
    "flash": false
   },
   "retirement_avg_reg_ceuta_melilla": {
-   "date": "2026-10-01",
-   "raw": 1714.69,
-   "display": "€1,715",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1723.59,
+   "display": "€1,724",
+   "period": "Nov 2026",
    "flash": false
   },
   "pension_max": {
@@ -8919,45 +8919,45 @@
    "flash": false
   },
   "petrol_price": {
-   "date": "2026-11-30",
-   "raw": 1.497170538,
-   "display": "1.497 €/l",
-   "period": "30 Nov 2026",
+   "date": "2026-12-07",
+   "raw": 1.462660495,
+   "display": "1.463 €/l",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "diesel_price": {
-   "date": "2026-11-30",
-   "raw": 1.731459843,
-   "display": "1.731 €/l",
-   "period": "30 Nov 2026",
+   "date": "2026-12-07",
+   "raw": 1.69502499,
+   "display": "1.695 €/l",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "petrol_price_pretax": {
-   "date": "2026-11-30",
-   "raw": 0.9646410225,
-   "display": "0.965 €/l",
-   "period": "30 Nov 2026",
+   "date": "2026-12-07",
+   "raw": 0.9361203255,
+   "display": "0.936 €/l",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "diesel_price_pretax": {
-   "date": "2026-11-30",
-   "raw": 1.251958547,
-   "display": "1.252 €/l",
-   "period": "30 Nov 2026",
+   "date": "2026-12-07",
+   "raw": 1.221847098,
+   "display": "1.222 €/l",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "petrol_price_ea": {
-   "date": "2026-11-30",
-   "raw": 1.824834884,
-   "display": "1.825 €/l",
-   "period": "30 Nov 2026",
+   "date": "2026-12-07",
+   "raw": 1.822470022,
+   "display": "1.822 €/l",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "diesel_price_ea": {
-   "date": "2026-11-30",
-   "raw": 2.011743756,
-   "display": "2.012 €/l",
-   "period": "30 Nov 2026",
+   "date": "2026-12-07",
+   "raw": 1.997787172,
+   "display": "1.998 €/l",
+   "period": "7 Dec 2026",
    "flash": false
   },
   "vacancies_eurostat": {
@@ -8968,73 +8968,73 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "raw": 1533.4568,
    "display": "€1,533.5 bn",
-   "period": "9 Dec 2026",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "raw": 2.367360796,
    "display": "2.37%",
-   "period": "9 Dec 2026",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-09",
-   "raw": 7.667980325,
+   "date": "2026-12-10",
+   "raw": 7.665242474,
    "display": "7.67 years",
-   "period": "9 Dec 2026",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-03",
-   "raw": 1937.0,
-   "display": "1,937.00",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 1918.0,
+   "display": "1,918.00",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-03",
-   "raw": 1536.0,
-   "display": "1,536.0",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 1509.9,
+   "display": "1,509.9",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-03",
-   "raw": 3363.8,
-   "display": "3,363.8",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 3343.5,
+   "display": "3,343.5",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-03",
-   "raw": 7561.0,
-   "display": "7,561.0",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 7566.4,
+   "display": "7,566.4",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-03",
-   "raw": 2710.7,
-   "display": "2,710.7",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2624.1,
+   "display": "2,624.1",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-03",
-   "raw": 1991.6,
-   "display": "1,991.6",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 2001.2,
+   "display": "2,001.2",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-03",
-   "raw": 702.3,
-   "display": "702.3",
-   "period": "3 Dec 2026",
+   "date": "2026-12-08",
+   "raw": 716.5,
+   "display": "716.5",
+   "period": "8 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -16983,8 +16983,715 @@
    "page": "international.html",
    "text": "Policy rate, Japan: +135 bp since the last update, to 1.25%.",
    "at": "2026-12-09T03:01:21+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "petrol_price",
+   "page": "inflation.html",
+   "text": "Petrol (Euro-super 95): −2.3% since the last update, to 1.463 €/l.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price",
+   "page": "inflation.html",
+   "text": "Diesel: −2.1% since the last update, to 1.695 €/l.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "petrol_price_pretax",
+   "page": "inflation.html",
+   "text": "Petrol before taxes: −3.0% since the last update, to 0.936 €/l.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price_pretax",
+   "page": "inflation.html",
+   "text": "Diesel before taxes: −2.4% since the last update, to 1.222 €/l.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "es_10y",
+   "page": "financial.html",
+   "text": "Spain 10-year yield: −11 bp since the last update, to 3.76%.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "madrid_industry",
+   "page": "financial.html",
+   "text": "Madrid exchange: basic materials, industry and construction: −3.2% since the last update, to 2,624.1.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "madrid_tech",
+   "page": "financial.html",
+   "text": "Madrid exchange: technology and telecommunications: +2.0% since the last update, to 716.5.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "brent_usd",
+   "page": "financial.html",
+   "text": "Brent crude: +3.1% since the last update, to $101.4.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "brent_eur",
+   "page": "financial.html",
+   "text": "Brent crude in euros: +3.7% since the last update, to 93.5 €/bbl.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_growth_jp",
+   "page": "international.html",
+   "text": "Real GDP growth, Japan for Q3 2026 revised to 1.2%, from 1.1%.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "real_hpi_jp",
+   "page": "housing.html",
+   "text": "Real house prices, Japan for Q4 2025 revised to 2.2% y/y, from 2.3% y/y.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 129.0, from 128.9.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_fr",
+   "page": "housing.html",
+   "text": "House price to income ratio, France: 103.8 in Q3 2026, after 104.9 in Q2 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_nl",
+   "page": "housing.html",
+   "text": "House price to income ratio, Netherlands: 140.6 in Q2 2026, after 141.4 in Q4 2025.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 143.9, from 144.7.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_us",
+   "page": "housing.html",
+   "text": "House price to income ratio, United States: 109.3 in Q3 2026, after 109.8 in Q2 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 137.7, from 138.4.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_total",
+   "page": "pensions.html",
+   "text": "Contributory pensions: 10,568k in Nov 2026, after 10,566k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_retirement",
+   "page": "pensions.html",
+   "text": "Contributory pensions, retirement: 6,787k in Nov 2026, after 6,778k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_widowhood",
+   "page": "pensions.html",
+   "text": "Contributory pensions, widowhood: 2,340k in Nov 2026, after 2,344k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_disability",
+   "page": "pensions.html",
+   "text": "Contributory pensions, permanent disability: 1,062k in Nov 2026, after 1,063k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_orphans",
+   "page": "pensions.html",
+   "text": "Contributory pensions, orphans: 332k in Nov 2026, after 334k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_total",
+   "page": "pensions.html",
+   "text": "Average pension: €1,379 in Nov 2026, after €1,376 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_retirement",
+   "page": "pensions.html",
+   "text": "Average pension, retirement: €1,581 in Nov 2026, after €1,578 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_widowhood",
+   "page": "pensions.html",
+   "text": "Average pension, widowhood: €978 in Nov 2026, after €977 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_disability",
+   "page": "pensions.html",
+   "text": "Average pension, permanent disability: €1,256 in Nov 2026, after €1,255 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_orphans",
+   "page": "pensions.html",
+   "text": "Average pension, orphans: €555 in Nov 2026, after €553 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_general",
+   "page": "pensions.html",
+   "text": "Contributory pensions, General scheme: 7,965.3k in Nov 2026, after 7,959.5k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_self_employed",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Self-employed: 2,027.5k in Nov 2026, after 2,026.7k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_sea",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Sea workers: 113.4k in Nov 2026, after 113.7k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_coal",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Coal mining: 55.0k in Nov 2026, after 55.3k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_accidents",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Work accidents: 202.9k in Nov 2026, after 203.3k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_diseases",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Occupational diseases: 31.0k in Nov 2026, after 31.0k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_scheme_sovi",
+   "page": "pensions.html",
+   "text": "Contributory pensions, SOVI (pre-1967 old-age insurance): 173.1k in Nov 2026, after 176.2k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_general",
+   "page": "pensions.html",
+   "text": "Average pension, General scheme: €1,495 in Nov 2026, after €1,492 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_self_employed",
+   "page": "pensions.html",
+   "text": "Average pension, Self-employed: €960 in Nov 2026, after €959 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_sea",
+   "page": "pensions.html",
+   "text": "Average pension, Sea workers: €1,409 in Nov 2026, after €1,406 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_coal",
+   "page": "pensions.html",
+   "text": "Average pension, Coal mining: €2,391 in Nov 2026, after €2,383 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_accidents",
+   "page": "pensions.html",
+   "text": "Average pension, Work accidents: €1,382 in Nov 2026, after €1,380 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_diseases",
+   "page": "pensions.html",
+   "text": "Average pension, Occupational diseases: €1,612 in Nov 2026, after €1,611 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_scheme_sovi",
+   "page": "pensions.html",
+   "text": "Average pension, SOVI (pre-1967 old-age insurance): €541 in Nov 2026, after €541 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "new_pensions_total",
+   "page": "pensions.html",
+   "text": "New pensions: 57.5k in Oct 2026, after 56.1k in Sep 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "new_pensions_retirement",
+   "page": "pensions.html",
+   "text": "New pensions, retirement: 35.2k in Oct 2026, after 35.1k in Sep 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "new_pension_avg_total",
+   "page": "pensions.html",
+   "text": "Average new pension: €1,426 in Oct 2026, after €1,485 in Sep 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "new_pension_avg_retirement",
+   "page": "pensions.html",
+   "text": "Average new pension, retirement: €1,681 in Oct 2026, after €1,758 in Sep 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ended_pensions_total",
+   "page": "pensions.html",
+   "text": "Pensions ended: 36.8k in Oct 2026, after 37.5k in Sep 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ended_pension_avg_retirement",
+   "page": "pensions.html",
+   "text": "Average ended retirement pension: €1,403 in Oct 2026, after €1,404 in Sep 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_andalucia",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Andalucía: 1,745.1k in Nov 2026, after 1,743.8k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_aragon",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Aragón: 323.0k in Nov 2026, after 322.8k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_asturias",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Asturias: 303.7k in Nov 2026, after 304.0k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_baleares",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Illes Balears: 217.3k in Nov 2026, after 217.6k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_canarias",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Canarias: 386.0k in Nov 2026, after 385.5k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_cantabria",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Cantabria: 150.9k in Nov 2026, after 150.8k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_castilla_mancha",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Castilla-La Mancha: 414.3k in Nov 2026, after 413.6k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_castilla_leon",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Castilla y León: 641.6k in Nov 2026, after 641.9k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_cataluna",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Cataluña: 1,828.4k in Nov 2026, after 1,829.5k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_valenciana",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Comunitat Valenciana: 1,088.6k in Nov 2026, after 1,088.2k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_extremadura",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Extremadura: 250.8k in Nov 2026, after 250.5k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_galicia",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Galicia: 792.9k in Nov 2026, after 793.2k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_madrid",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Madrid: 1,309.5k in Nov 2026, after 1,308.9k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_murcia",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Murcia: 275.0k in Nov 2026, after 274.7k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_navarra",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Navarra: 151.1k in Nov 2026, after 151.0k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_pais_vasco",
+   "page": "pensions.html",
+   "text": "Contributory pensions, País Vasco: 594.3k in Nov 2026, after 594.0k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_rioja",
+   "page": "pensions.html",
+   "text": "Contributory pensions, La Rioja: 76.7k in Nov 2026, after 76.7k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pensions_reg_ceuta_melilla",
+   "page": "pensions.html",
+   "text": "Contributory pensions, Ceuta y Melilla: 19.0k in Nov 2026, after 19.0k in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_andalucia",
+   "page": "pensions.html",
+   "text": "Average pension, Andalucía: €1,242 in Nov 2026, after €1,240 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_aragon",
+   "page": "pensions.html",
+   "text": "Average pension, Aragón: €1,455 in Nov 2026, after €1,453 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_asturias",
+   "page": "pensions.html",
+   "text": "Average pension, Asturias: €1,584 in Nov 2026, after €1,581 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_baleares",
+   "page": "pensions.html",
+   "text": "Average pension, Illes Balears: €1,291 in Nov 2026, after €1,286 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_canarias",
+   "page": "pensions.html",
+   "text": "Average pension, Canarias: €1,259 in Nov 2026, after €1,256 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_cantabria",
+   "page": "pensions.html",
+   "text": "Average pension, Cantabria: €1,448 in Nov 2026, after €1,446 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_castilla_mancha",
+   "page": "pensions.html",
+   "text": "Average pension, Castilla-La Mancha: €1,295 in Nov 2026, after €1,293 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_castilla_leon",
+   "page": "pensions.html",
+   "text": "Average pension, Castilla y León: €1,382 in Nov 2026, after €1,379 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_cataluna",
+   "page": "pensions.html",
+   "text": "Average pension, Cataluña: €1,433 in Nov 2026, after €1,429 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_valenciana",
+   "page": "pensions.html",
+   "text": "Average pension, Comunitat Valenciana: €1,277 in Nov 2026, after €1,275 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_extremadura",
+   "page": "pensions.html",
+   "text": "Average pension, Extremadura: €1,178 in Nov 2026, after €1,176 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_galicia",
+   "page": "pensions.html",
+   "text": "Average pension, Galicia: €1,191 in Nov 2026, after €1,188 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_madrid",
+   "page": "pensions.html",
+   "text": "Average pension, Madrid: €1,590 in Nov 2026, after €1,587 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_murcia",
+   "page": "pensions.html",
+   "text": "Average pension, Murcia: €1,236 in Nov 2026, after €1,234 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_navarra",
+   "page": "pensions.html",
+   "text": "Average pension, Navarra: €1,574 in Nov 2026, after €1,570 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_pais_vasco",
+   "page": "pensions.html",
+   "text": "Average pension, País Vasco: €1,691 in Nov 2026, after €1,688 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_rioja",
+   "page": "pensions.html",
+   "text": "Average pension, La Rioja: €1,367 in Nov 2026, after €1,365 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pension_avg_reg_ceuta_melilla",
+   "page": "pensions.html",
+   "text": "Average pension, Ceuta y Melilla: €1,400 in Nov 2026, after €1,391 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_andalucia",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Andalucía: €1,436 in Nov 2026, after €1,434 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_aragon",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Aragón: €1,652 in Nov 2026, after €1,649 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_asturias",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Asturias: €1,842 in Nov 2026, after €1,840 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_baleares",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Illes Balears: €1,463 in Nov 2026, after €1,457 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_canarias",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Canarias: €1,463 in Nov 2026, after €1,460 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_cantabria",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Cantabria: €1,666 in Nov 2026, after €1,664 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_castilla_mancha",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Castilla-La Mancha: €1,491 in Nov 2026, after €1,490 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_castilla_leon",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Castilla y León: €1,575 in Nov 2026, after €1,573 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_cataluna",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Cataluña: €1,617 in Nov 2026, after €1,613 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_valenciana",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Comunitat Valenciana: €1,457 in Nov 2026, after €1,454 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_extremadura",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Extremadura: €1,351 in Nov 2026, after €1,349 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_galicia",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Galicia: €1,364 in Nov 2026, after €1,361 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_madrid",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Madrid: €1,804 in Nov 2026, after €1,800 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_murcia",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Murcia: €1,435 in Nov 2026, after €1,432 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_navarra",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Navarra: €1,765 in Nov 2026, after €1,761 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_pais_vasco",
+   "page": "pensions.html",
+   "text": "Average retirement pension, País Vasco: €1,915 in Nov 2026, after €1,912 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_rioja",
+   "page": "pensions.html",
+   "text": "Average retirement pension, La Rioja: €1,528 in Nov 2026, after €1,526 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "retirement_avg_reg_ceuta_melilla",
+   "page": "pensions.html",
+   "text": "Average retirement pension, Ceuta y Melilla: €1,724 in Nov 2026, after €1,715 in Oct 2026.",
+   "at": "2026-12-10T00:16:43+00:00"
   }
  ],
- "updated_at": "2026-12-09T03:01:21+00:00",
+ "updated_at": "2026-12-10T00:16:43+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
