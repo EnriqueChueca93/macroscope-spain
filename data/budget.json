@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T07:21:22+00:00",
+ "fetched_at": "2026-12-11T08:46:34+00:00",
  "levels": {
   "central": {
    "function": {
@@ -37568,7 +37568,5 @@
     }
    }
   }
- },
- "error": "ConnectionError: ec.europa.eu did not answer earlier in this run; skipped",
- "failed_at": "2026-12-11T02:40:07+00:00"
+ }
 }
