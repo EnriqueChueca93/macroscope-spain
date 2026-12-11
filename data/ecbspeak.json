@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated_at": "2026-12-10T07:21:22+00:00",
+ "updated_at": "2026-12-11T02:40:05+00:00",
  "rebuilt_at": "2026-12-01T08:05:31+00:00",
  "ecb_modified": "Tue, 01 Dec 2026 05:21:24 GMT",
  "ecb_last": "2026-11-30",
@@ -17974,6 +17974,57 @@
    "dovish": 6,
    "score": -20.0,
    "policy_share": 0.175
+  },
+  {
+   "id": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",
+   "date": "2026-12-10",
+   "speaker": "Christine Lagarde",
+   "key": "lagarde",
+   "institution": "ECB",
+   "seat": "ECB President",
+   "title": "President",
+   "speech_title": "Why financial literacy matters for Europe’s future",
+   "url": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",
+   "source": "BIS",
+   "words": 207,
+   "hawkish": 0,
+   "dovish": 0,
+   "score": null,
+   "policy_share": 0.0
+  },
+  {
+   "id": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
+   "date": "2026-12-10",
+   "speaker": "Philip R Lane",
+   "key": "lane",
+   "institution": "ECB",
+   "seat": "ECB Executive Board",
+   "title": "Executive Board",
+   "speech_title": "The euro yield curve - 2026 versus 2019",
+   "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
+   "source": "BIS",
+   "words": 298,
+   "hawkish": 0,
+   "dovish": 1,
+   "score": null,
+   "policy_share": 0.385
+  },
+  {
+   "id": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
+   "date": "2026-12-10",
+   "speaker": "Boris Vujčić",
+   "key": "vujcic",
+   "institution": "ECB",
+   "seat": "ECB Vice-President",
+   "title": "Vice-President",
+   "speech_title": "Effective macroprudential policy in an uncertain world",
+   "url": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
+   "source": "BIS",
+   "words": 165,
+   "hawkish": 0,
+   "dovish": 0,
+   "score": null,
+   "policy_share": 0.0
   }
  ]
 }

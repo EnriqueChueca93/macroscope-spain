@@ -37568,5 +37568,7 @@
     }
    }
   }
- }
+ },
+ "error": "ConnectionError: ec.europa.eu did not answer earlier in this run; skipped",
+ "failed_at": "2026-12-11T02:40:07+00:00"
 }
