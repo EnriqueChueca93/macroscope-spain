@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-11",
-   "raw": 201.6467708,
+   "date": "2026-12-12",
+   "raw": 201.8871875,
    "display": "202 €/MWh",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,16 +449,16 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-04",
-   "raw": 777.211279,
-   "display": "777.2 GWh",
-   "period": "4 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 787.047236,
+   "display": "787.0 GWh",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
    "date": "2026-11-01",
-   "raw": 690.85624,
-   "display": "−1.7% y/y",
+   "raw": 692.603693,
+   "display": "−1.5% y/y",
    "period": "Nov 2026",
    "flash": false
   },
@@ -652,24 +652,24 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "estr": {
@@ -680,192 +680,192 @@
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-12-09",
-   "raw": 2.856966549,
-   "display": "2.86%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 2.874340781,
+   "display": "2.87%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-12-09",
-   "raw": 2.999962428,
-   "display": "3.00%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 3.005269202,
+   "display": "3.01%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-12-09",
-   "raw": 3.056455034,
-   "display": "3.06%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 3.054251844,
+   "display": "3.05%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-12-09",
-   "raw": 3.062879295,
+   "date": "2026-12-10",
+   "raw": 3.055926026,
    "display": "3.06%",
-   "period": "9 Dec 2026",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
+   "date": "2026-12-10",
+   "raw": 2.938449788,
+   "display": "2.94%",
+   "period": "10 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_3y": {
+   "date": "2026-12-10",
+   "raw": 2.902557299,
+   "display": "2.90%",
+   "period": "10 Dec 2026",
+   "flash": false
+  },
+  "euribor_3m": {
+   "date": "2026-12-10",
+   "raw": 2.812,
+   "display": "2.812%",
+   "period": "10 Dec 2026",
+   "flash": false
+  },
+  "euribor_12m": {
+   "date": "2026-12-10",
+   "raw": 3.281,
+   "display": "3.281%",
+   "period": "10 Dec 2026",
+   "flash": false
+  },
+  "es_12m_bill": {
    "date": "2026-12-09",
-   "raw": 2.954295489,
+   "raw": 2.951,
    "display": "2.95%",
    "period": "9 Dec 2026",
    "flash": false
   },
-  "aaa_fwd_3y": {
-   "date": "2026-12-09",
-   "raw": 2.925019025,
-   "display": "2.93%",
-   "period": "9 Dec 2026",
-   "flash": false
-  },
-  "euribor_3m": {
-   "date": "2026-12-09",
-   "raw": 2.776,
-   "display": "2.776%",
-   "period": "9 Dec 2026",
-   "flash": false
-  },
-  "euribor_12m": {
-   "date": "2026-12-09",
-   "raw": 3.296,
-   "display": "3.296%",
-   "period": "9 Dec 2026",
-   "flash": false
-  },
-  "es_12m_bill": {
-   "date": "2026-12-08",
-   "raw": 3.041,
-   "display": "3.04%",
-   "period": "8 Dec 2026",
-   "flash": false
-  },
   "es_3y": {
-   "date": "2026-12-08",
-   "raw": 3.225,
-   "display": "3.23%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 3.184,
+   "display": "3.18%",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-12-08",
-   "raw": 3.316,
-   "display": "3.32%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 3.306,
+   "display": "3.31%",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-12-08",
-   "raw": 3.747,
-   "display": "3.75%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 3.721,
+   "display": "3.72%",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-12-08",
-   "raw": 4.041,
-   "display": "4.04%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 3.924,
+   "display": "3.92%",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-12-08",
-   "raw": 4.307,
-   "display": "4.31%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-09",
+   "raw": 4.302,
+   "display": "4.30%",
+   "period": "9 Dec 2026",
    "flash": false
   },
   "de_10y": {
-   "date": "2026-12-10",
-   "raw": 3.24,
-   "display": "3.24%",
-   "period": "10 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 3.2,
+   "display": "3.20%",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-12-09",
-   "raw": 2.940914719,
-   "display": "2.94%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 2.949333272,
+   "display": "2.95%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-12-09",
-   "raw": 2.960428991,
-   "display": "2.96%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 2.9528461,
+   "display": "2.95%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-09",
-   "raw": 2.982693574,
-   "display": "2.98%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 2.966464156,
+   "display": "2.97%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-09",
-   "raw": 3.23020209,
-   "display": "3.23%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 3.200667502,
+   "display": "3.20%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-09",
-   "raw": 3.44204711,
-   "display": "3.44%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 3.409025439,
+   "display": "3.41%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-09",
-   "raw": 3.587455542,
-   "display": "3.59%",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 3.568719711,
+   "display": "3.57%",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-09",
-   "raw": 54.2,
-   "display": "54 bp",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 54.6,
+   "display": "55 bp",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-09",
-   "raw": 19467.0,
-   "display": "19,467",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 19243.0,
+   "display": "19,243",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-10",
-   "raw": 1.0855,
-   "display": "1.0855",
-   "period": "10 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 1.082,
+   "display": "1.0820",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-10",
-   "raw": 0.83418,
-   "display": "0.8342",
-   "period": "10 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 0.83505,
+   "display": "0.8350",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-10",
-   "raw": 0.9324,
-   "display": "0.9324",
-   "period": "10 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 0.9297,
+   "display": "0.9297",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-10",
-   "raw": 174.98,
-   "display": "174.98",
-   "period": "10 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 174.42,
+   "display": "174.42",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-12-09",
-   "raw": 0.003844079918,
+   "date": "2026-12-10",
+   "raw": 0.004324013209,
    "display": "0.004",
-   "period": "9 Dec 2026",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-12-09",
-   "raw": 0.02305154615,
-   "display": "0.023",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 0.01551533365,
+   "display": "0.016",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -1765,10 +1765,10 @@
    "flash": false
   },
   "unemployment_ca": {
-   "date": "2026-11-01",
-   "raw": 6.4,
-   "display": "6.4%",
-   "period": "Nov 2026",
+   "date": "2026-10-01",
+   "raw": 6.7,
+   "display": "6.7%",
+   "period": "Oct 2026",
    "flash": false
   },
   "bond10_uk": {
@@ -4187,339 +4187,339 @@
    "flash": false
   },
   "lfs_act_all": {
-   "date": "2026-04-01",
-   "raw": 75.4,
-   "display": "75.4%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 75.7,
+   "display": "75.7%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_young": {
-   "date": "2026-04-01",
-   "raw": 35.1,
-   "display": "35.1%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 37.7,
+   "display": "37.7%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_prime": {
-   "date": "2026-04-01",
-   "raw": 88.3,
-   "display": "88.3%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 88.0,
+   "display": "88.0%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_older": {
-   "date": "2026-04-01",
-   "raw": 69.8,
-   "display": "69.8%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 70.2,
+   "display": "70.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_men": {
-   "date": "2026-04-01",
-   "raw": 79.1,
-   "display": "79.1%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 79.4,
+   "display": "79.4%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_women": {
-   "date": "2026-04-01",
-   "raw": 71.6,
-   "display": "71.6%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 71.9,
+   "display": "71.9%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_prime_men": {
-   "date": "2026-04-01",
-   "raw": 91.8,
-   "display": "91.8%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 91.7,
+   "display": "91.7%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_prime_women": {
-   "date": "2026-04-01",
-   "raw": 84.7,
-   "display": "84.7%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 84.2,
+   "display": "84.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_spanish": {
-   "date": "2026-04-01",
-   "raw": 75.4,
-   "display": "75.4%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 75.5,
+   "display": "75.5%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_eu": {
-   "date": "2026-04-01",
-   "raw": 79.9,
-   "display": "79.9%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 79.1,
+   "display": "79.1%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_noneu": {
-   "date": "2026-04-01",
-   "raw": 73.8,
-   "display": "73.8%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 75.5,
+   "display": "75.5%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_all": {
-   "date": "2026-04-01",
+   "date": "2026-07-01",
    "raw": 67.9,
    "display": "67.9%",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_young": {
-   "date": "2026-04-01",
-   "raw": 26.8,
-   "display": "26.8%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 28.9,
+   "display": "28.9%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_prime": {
-   "date": "2026-04-01",
-   "raw": 80.7,
-   "display": "80.7%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 80.1,
+   "display": "80.1%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_older": {
-   "date": "2026-04-01",
-   "raw": 63.3,
-   "display": "63.3%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 63.5,
+   "display": "63.5%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_men": {
-   "date": "2026-04-01",
-   "raw": 72.1,
-   "display": "72.1%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 72.0,
+   "display": "72.0%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_women": {
-   "date": "2026-04-01",
-   "raw": 63.6,
-   "display": "63.6%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 63.8,
+   "display": "63.8%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_prime_men": {
-   "date": "2026-04-01",
-   "raw": 85.0,
-   "display": "85.0%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 84.1,
+   "display": "84.1%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_prime_women": {
-   "date": "2026-04-01",
-   "raw": 76.3,
-   "display": "76.3%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 76.1,
+   "display": "76.1%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_spanish": {
-   "date": "2026-04-01",
-   "raw": 68.6,
-   "display": "68.6%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 68.4,
+   "display": "68.4%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_eu": {
-   "date": "2026-04-01",
-   "raw": 73.3,
-   "display": "73.3%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 71.2,
+   "display": "71.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_noneu": {
-   "date": "2026-04-01",
-   "raw": 61.8,
-   "display": "61.8%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 63.5,
+   "display": "63.5%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_all": {
-   "date": "2026-04-01",
-   "raw": 10.0,
-   "display": "10.0%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 10.2,
+   "display": "10.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_young": {
-   "date": "2026-04-01",
-   "raw": 23.8,
-   "display": "23.8%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 23.3,
+   "display": "23.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_prime": {
-   "date": "2026-04-01",
-   "raw": 8.6,
-   "display": "8.6%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 8.9,
+   "display": "8.9%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_older": {
-   "date": "2026-04-01",
-   "raw": 9.4,
-   "display": "9.4%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 9.6,
+   "display": "9.6%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_men": {
-   "date": "2026-04-01",
-   "raw": 8.9,
-   "display": "8.9%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 9.3,
+   "display": "9.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_women": {
-   "date": "2026-04-01",
-   "raw": 11.1,
-   "display": "11.1%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 11.3,
+   "display": "11.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_prime_men": {
-   "date": "2026-04-01",
-   "raw": 7.5,
-   "display": "7.5%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 8.2,
+   "display": "8.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_prime_women": {
-   "date": "2026-04-01",
-   "raw": 9.9,
-   "display": "9.9%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 9.7,
+   "display": "9.7%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_spanish": {
-   "date": "2026-04-01",
-   "raw": 9.1,
-   "display": "9.1%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 9.3,
+   "display": "9.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_eu": {
-   "date": "2026-04-01",
-   "raw": 8.3,
-   "display": "8.3%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 10.0,
+   "display": "10.0%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_noneu": {
-   "date": "2026-04-01",
-   "raw": 16.2,
-   "display": "16.2%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 15.9,
+   "display": "15.9%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_edu_low": {
-   "date": "2026-04-01",
-   "raw": 74.5,
-   "display": "74.5%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 73.9,
+   "display": "73.9%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_edu_mid": {
-   "date": "2026-04-01",
-   "raw": 83.5,
-   "display": "83.5%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 84.3,
+   "display": "84.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_act_edu_high": {
-   "date": "2026-04-01",
-   "raw": 90.5,
-   "display": "90.5%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 90.2,
+   "display": "90.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_edu_low": {
-   "date": "2026-04-01",
-   "raw": 64.5,
-   "display": "64.5%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 64.2,
+   "display": "64.2%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_edu_mid": {
-   "date": "2026-04-01",
-   "raw": 76.0,
-   "display": "76.0%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 76.3,
+   "display": "76.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_edu_high": {
-   "date": "2026-04-01",
-   "raw": 85.4,
-   "display": "85.4%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 84.5,
+   "display": "84.5%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_edu_low": {
-   "date": "2026-04-01",
-   "raw": 13.4,
-   "display": "13.4%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 13.1,
+   "display": "13.1%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_edu_mid": {
-   "date": "2026-04-01",
-   "raw": 9.0,
-   "display": "9.0%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 9.5,
+   "display": "9.5%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_une_edu_high": {
-   "date": "2026-04-01",
-   "raw": 5.6,
-   "display": "5.6%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 6.3,
+   "display": "6.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_emp_prime_ea": {
-   "date": "2026-04-01",
-   "raw": 82.4,
-   "display": "82.4%",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 82.3,
+   "display": "82.3%",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_participation": {
-   "date": "2026-04-01",
-   "raw": 58.533,
-   "display": "58.3% 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 58.737,
+   "display": "58.4% 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_participation_aged": {
-   "date": "2026-04-01",
-   "raw": 63.403,
-   "display": "63.1% 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 63.658,
+   "display": "63.2% 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_epop": {
-   "date": "2026-04-01",
+   "date": "2026-07-01",
    "raw": 52.754,
-   "display": "52.3% 4-qtr avg.",
-   "period": "Q2 2026",
+   "display": "52.4% 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_epop_aged": {
-   "date": "2026-04-01",
-   "raw": 57.086,
-   "display": "56.5% 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 57.077,
+   "display": "56.7% 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "lfs_share_65plus": {
-   "date": "2026-04-01",
-   "raw": 23.95,
+   "date": "2026-07-01",
+   "raw": 24.026,
    "display": "23.9% 4-qtr avg.",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "flow_une_emp": {
@@ -6203,66 +6203,66 @@
    "flash": false
   },
   "youth_unemp_es": {
-   "date": "2026-10-01",
-   "raw": 23.3,
-   "display": "23.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 22.8,
+   "display": "22.8%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_fr": {
-   "date": "2026-10-01",
-   "raw": 21.5,
-   "display": "21.5%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 21.9,
+   "display": "21.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_de": {
-   "date": "2026-10-01",
-   "raw": 7.6,
-   "display": "7.6%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 7.5,
+   "display": "7.5%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_it": {
-   "date": "2026-10-01",
-   "raw": 21.8,
-   "display": "21.8%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 19.9,
+   "display": "19.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_pt": {
-   "date": "2026-10-01",
-   "raw": 19.3,
-   "display": "19.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 19.1,
+   "display": "19.1%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_pl": {
-   "date": "2026-10-01",
-   "raw": 12.3,
-   "display": "12.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 11.3,
+   "display": "11.3%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_uk": {
-   "date": "2026-08-01",
-   "raw": 15.1,
-   "display": "15.1%",
-   "period": "Aug 2026",
+   "date": "2026-07-01",
+   "raw": 15.6,
+   "display": "15.6%",
+   "period": "Jul 2026",
    "flash": false
   },
   "youth_unemp_us": {
-   "date": "2026-11-01",
-   "raw": 9.3,
-   "display": "9.3%",
-   "period": "Nov 2026",
+   "date": "2026-09-01",
+   "raw": 9.9,
+   "display": "9.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_ca": {
-   "date": "2026-11-01",
-   "raw": 13.4,
-   "display": "13.4%",
-   "period": "Nov 2026",
+   "date": "2026-09-01",
+   "raw": 13.0,
+   "display": "13.0%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_ea": {
@@ -7253,17 +7253,17 @@
    "flash": false
   },
   "youth_unemp_nl": {
-   "date": "2026-10-01",
-   "raw": 9.2,
-   "display": "9.2%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 8.8,
+   "display": "8.8%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_jp": {
-   "date": "2026-10-01",
-   "raw": 3.2,
-   "display": "3.2%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 3.5,
+   "display": "3.5%",
+   "period": "Sep 2026",
    "flash": false
   },
   "emp_rate_nl": {
@@ -7282,8 +7282,8 @@
   },
   "gdp_growth_jp": {
    "date": "2026-07-01",
-   "raw": 1.112350793,
-   "display": "1.1%",
+   "raw": 1.156133449,
+   "display": "1.2%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -7443,50 +7443,50 @@
   },
   "real_hpi_jp": {
    "date": "2025-10-01",
-   "raw": 119.1042926,
-   "display": "2.3% y/y",
+   "raw": 118.8405957,
+   "display": "2.2% y/y",
    "period": "Q4 2025",
    "flash": false
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9095447,
-   "display": "128.9",
+   "raw": 128.9756357,
+   "display": "129.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
-   "date": "2026-04-01",
-   "raw": 104.9325961,
-   "display": "104.9",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 103.7915117,
+   "display": "103.8",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_de": {
    "date": "2026-04-01",
-   "raw": 84.67372629,
+   "raw": 84.67323943,
    "display": "84.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986391,
+   "raw": 88.97986428,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
-   "date": "2025-10-01",
-   "raw": 141.406982,
-   "display": "141.4",
-   "period": "Q4 2025",
+   "date": "2026-04-01",
+   "raw": 140.6177294,
+   "display": "140.6",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 144.7124029,
-   "display": "144.7",
+   "raw": 143.9320103,
+   "display": "143.9",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,22 +7505,22 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-04-01",
-   "raw": 109.7514297,
-   "display": "109.8",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 109.3034207,
+   "display": "109.3",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 138.3562509,
-   "display": "138.4",
+   "raw": 137.728834,
+   "display": "137.7",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28122733,
+   "raw": 88.28683395,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
@@ -8968,73 +8968,73 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "raw": 1535.8504,
    "display": "€1,535.9 bn",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "raw": 2.367360796,
    "display": "2.37%",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-11",
-   "raw": 7.651433527,
+   "date": "2026-12-12",
+   "raw": 7.648695676,
    "display": "7.65 years",
-   "period": "11 Dec 2026",
+   "period": "12 Dec 2026",
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-09",
-   "raw": 1924.0,
-   "display": "1,924.00",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 1902.0,
+   "display": "1,902.00",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-09",
-   "raw": 1530.7,
-   "display": "1,530.7",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 1501.3,
+   "display": "1,501.3",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-09",
-   "raw": 3293.3,
-   "display": "3,293.3",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 3288.9,
+   "display": "3,288.9",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-09",
-   "raw": 7578.6,
-   "display": "7,578.6",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 7456.5,
+   "display": "7,456.5",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-09",
-   "raw": 2663.8,
-   "display": "2,663.8",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 2657.8,
+   "display": "2,657.8",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-09",
-   "raw": 2012.2,
-   "display": "2,012.2",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 2010.1,
+   "display": "2,010.1",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-09",
-   "raw": 715.3,
-   "display": "715.3",
-   "period": "9 Dec 2026",
+   "date": "2026-12-10",
+   "raw": 703.8,
+   "display": "703.8",
+   "period": "10 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -18152,8 +18152,414 @@
    "page": "labour.html",
    "text": "Inactive people who start work, % of the inactive: 4.7% in Q3 2026, after 4.4% in Q2 2026.",
    "at": "2026-12-11T08:47:03+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "electricity_demand_monthly",
+   "page": "activity.html",
+   "text": "Electricity demand, monthly average for Nov 2026 revised to −1.5% y/y, from −1.7% y/y.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "es_15y",
+   "page": "financial.html",
+   "text": "Spain 15-year yield: −12 bp since the last update, to 3.92%.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_growth_jp",
+   "page": "international.html",
+   "text": "Real GDP growth, Japan for Q3 2026 revised to 1.2%, from 1.1%.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "real_hpi_jp",
+   "page": "housing.html",
+   "text": "Real house prices, Japan for Q4 2025 revised to 2.2% y/y, from 2.3% y/y.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 129.0, from 128.9.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_fr",
+   "page": "housing.html",
+   "text": "House price to income ratio, France: 103.8 in Q3 2026, after 104.9 in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_nl",
+   "page": "housing.html",
+   "text": "House price to income ratio, Netherlands: 140.6 in Q2 2026, after 141.4 in Q4 2025.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 143.9, from 144.7.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_us",
+   "page": "housing.html",
+   "text": "House price to income ratio, United States: 109.3 in Q3 2026, after 109.8 in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 137.7, from 138.4.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_all",
+   "page": "labour.html",
+   "text": "Participation rate, ages 15-64: 75.7% in Q3 2026, after 75.4% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_young",
+   "page": "labour.html",
+   "text": "Participation rate, ages 15-24: 37.7% in Q3 2026, after 35.1% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_prime",
+   "page": "labour.html",
+   "text": "Participation rate, ages 25-54: 88.0% in Q3 2026, after 88.3% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_older",
+   "page": "labour.html",
+   "text": "Participation rate, ages 55-64: 70.2% in Q3 2026, after 69.8% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_men",
+   "page": "labour.html",
+   "text": "Participation rate, men 15-64: 79.4% in Q3 2026, after 79.1% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_women",
+   "page": "labour.html",
+   "text": "Participation rate, women 15-64: 71.9% in Q3 2026, after 71.6% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_prime_men",
+   "page": "labour.html",
+   "text": "Participation rate, men 25-54: 91.7% in Q3 2026, after 91.8% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_prime_women",
+   "page": "labour.html",
+   "text": "Participation rate, women 25-54: 84.2% in Q3 2026, after 84.7% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_spanish",
+   "page": "labour.html",
+   "text": "Participation rate, Spanish citizens 15-64: 75.5% in Q3 2026, after 75.4% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_eu",
+   "page": "labour.html",
+   "text": "Participation rate, citizens of other EU countries 15-64: 79.1% in Q3 2026, after 79.9% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_noneu",
+   "page": "labour.html",
+   "text": "Participation rate, citizens of non-EU countries 15-64: 75.5% in Q3 2026, after 73.8% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_all",
+   "page": "labour.html",
+   "text": "Employment rate, ages 15-64: 67.9% in Q3 2026, after 67.9% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_young",
+   "page": "labour.html",
+   "text": "Employment rate, ages 15-24: 28.9% in Q3 2026, after 26.8% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_prime",
+   "page": "labour.html",
+   "text": "Employment rate, ages 25-54: 80.1% in Q3 2026, after 80.7% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_older",
+   "page": "labour.html",
+   "text": "Employment rate, ages 55-64: 63.5% in Q3 2026, after 63.3% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_men",
+   "page": "labour.html",
+   "text": "Employment rate, men 15-64: 72.0% in Q3 2026, after 72.1% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_women",
+   "page": "labour.html",
+   "text": "Employment rate, women 15-64: 63.8% in Q3 2026, after 63.6% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_prime_men",
+   "page": "labour.html",
+   "text": "Employment rate, men 25-54: 84.1% in Q3 2026, after 85.0% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_prime_women",
+   "page": "labour.html",
+   "text": "Employment rate, women 25-54: 76.1% in Q3 2026, after 76.3% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_spanish",
+   "page": "labour.html",
+   "text": "Employment rate, Spanish citizens 15-64: 68.4% in Q3 2026, after 68.6% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_eu",
+   "page": "labour.html",
+   "text": "Employment rate, citizens of other EU countries 15-64: 71.2% in Q3 2026, after 73.3% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_noneu",
+   "page": "labour.html",
+   "text": "Employment rate, citizens of non-EU countries 15-64: 63.5% in Q3 2026, after 61.8% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_all",
+   "page": "labour.html",
+   "text": "Unemployment rate, ages 15-64: 10.2% in Q3 2026, after 10.0% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_young",
+   "page": "labour.html",
+   "text": "Unemployment rate, ages 15-24: 23.3% in Q3 2026, after 23.8% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_prime",
+   "page": "labour.html",
+   "text": "Unemployment rate, ages 25-54: 8.9% in Q3 2026, after 8.6% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_older",
+   "page": "labour.html",
+   "text": "Unemployment rate, ages 55-64: 9.6% in Q3 2026, after 9.4% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_men",
+   "page": "labour.html",
+   "text": "Unemployment rate, men 15-64: 9.3% in Q3 2026, after 8.9% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_women",
+   "page": "labour.html",
+   "text": "Unemployment rate, women 15-64: 11.3% in Q3 2026, after 11.1% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_prime_men",
+   "page": "labour.html",
+   "text": "Unemployment rate, men 25-54: 8.2% in Q3 2026, after 7.5% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_prime_women",
+   "page": "labour.html",
+   "text": "Unemployment rate, women 25-54: 9.7% in Q3 2026, after 9.9% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_spanish",
+   "page": "labour.html",
+   "text": "Unemployment rate, Spanish citizens 15-64: 9.3% in Q3 2026, after 9.1% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_eu",
+   "page": "labour.html",
+   "text": "Unemployment rate, citizens of other EU countries 15-64: 10.0% in Q3 2026, after 8.3% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_noneu",
+   "page": "labour.html",
+   "text": "Unemployment rate, citizens of non-EU countries 15-64: 15.9% in Q3 2026, after 16.2% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_edu_low",
+   "page": "labour.html",
+   "text": "Participation rate, lower secondary education at most, 25-64: 73.9% in Q3 2026, after 74.5% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_edu_mid",
+   "page": "labour.html",
+   "text": "Participation rate, upper secondary education, 25-64: 84.3% in Q3 2026, after 83.5% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_act_edu_high",
+   "page": "labour.html",
+   "text": "Participation rate, tertiary education, 25-64: 90.2% in Q3 2026, after 90.5% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_edu_low",
+   "page": "labour.html",
+   "text": "Employment rate, lower secondary education at most, 25-64: 64.2% in Q3 2026, after 64.5% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_edu_mid",
+   "page": "labour.html",
+   "text": "Employment rate, upper secondary education, 25-64: 76.3% in Q3 2026, after 76.0% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_edu_high",
+   "page": "labour.html",
+   "text": "Employment rate, tertiary education, 25-64: 84.5% in Q3 2026, after 85.4% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_edu_low",
+   "page": "labour.html",
+   "text": "Unemployment rate, lower secondary education at most, 25-64: 13.1% in Q3 2026, after 13.4% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_edu_mid",
+   "page": "labour.html",
+   "text": "Unemployment rate, upper secondary education, 25-64: 9.5% in Q3 2026, after 9.0% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_une_edu_high",
+   "page": "labour.html",
+   "text": "Unemployment rate, tertiary education, 25-64: 6.3% in Q3 2026, after 5.6% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_emp_prime_ea",
+   "page": "labour.html",
+   "text": "Employment rate, ages 25-54, euro area: 82.3% in Q3 2026, after 82.4% in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_participation",
+   "page": "labour.html",
+   "text": "Participation rate, ages 15 and over: 58.4% 4-qtr avg. in Q3 2026, after 58.3% 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_participation_aged",
+   "page": "labour.html",
+   "text": "Participation rate at the 2008 age mix, ages 15 and over: 63.2% 4-qtr avg. in Q3 2026, after 63.1% 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_epop",
+   "page": "labour.html",
+   "text": "Employment rate, ages 15 and over: 52.4% 4-qtr avg. in Q3 2026, after 52.3% 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_epop_aged",
+   "page": "labour.html",
+   "text": "Employment rate at the 2008 age mix, ages 15 and over: 56.7% 4-qtr avg. in Q3 2026, after 56.5% 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lfs_share_65plus",
+   "page": "labour.html",
+   "text": "People aged 65 and over, share of the population aged 15 and over: 23.9% 4-qtr avg. in Q3 2026, after 23.9% 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-12T02:30:06+00:00"
   }
  ],
- "updated_at": "2026-12-11T08:47:03+00:00",
+ "updated_at": "2026-12-12T02:30:06+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
