@@ -2,7 +2,8 @@
 
 A running read on the health of the Spanish economy, modelled on [econvitals.org](https://econvitals.org/).
 Python fetches official data (INE, Eurostat, ECB…) and builds a static website that opens straight from disk
-and can later be hosted anywhere. See [PLAN.md](PLAN.md) for the roadmap.
+and can later be hosted anywhere. See [PLAN.md](PLAN.md) for the roadmap. [CLAUDE.md](CLAUDE.md) has the working notes
+for Claude Code: setting up a computer, the routines and the rules.
 
 ## Quick start (Windows)
 
