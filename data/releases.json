@@ -680,192 +680,192 @@
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-12-14",
-   "raw": 2.872168487,
-   "display": "2.87%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 2.888850449,
+   "display": "2.89%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-12-14",
-   "raw": 2.999434423,
-   "display": "3.00%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 2.983968084,
+   "display": "2.98%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-12-14",
-   "raw": 3.034896902,
-   "display": "3.03%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 3.004190246,
+   "display": "3.00%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
+   "date": "2026-12-15",
+   "raw": 2.984825661,
+   "display": "2.98%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_2y": {
+   "date": "2026-12-15",
+   "raw": 2.843362039,
+   "display": "2.84%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_3y": {
+   "date": "2026-12-15",
+   "raw": 2.827275407,
+   "display": "2.83%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "euribor_3m": {
+   "date": "2026-12-15",
+   "raw": 2.941,
+   "display": "2.941%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "euribor_12m": {
+   "date": "2026-12-15",
+   "raw": 3.306,
+   "display": "3.306%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "es_12m_bill": {
    "date": "2026-12-14",
-   "raw": 3.020599955,
+   "raw": 3.024,
    "display": "3.02%",
    "period": "14 Dec 2026",
    "flash": false
   },
-  "aaa_fwd_2y": {
-   "date": "2026-12-14",
-   "raw": 2.863911508,
-   "display": "2.86%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_3y": {
-   "date": "2026-12-14",
-   "raw": 2.830130945,
-   "display": "2.83%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "euribor_3m": {
-   "date": "2026-12-14",
-   "raw": 2.903,
-   "display": "2.903%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "euribor_12m": {
-   "date": "2026-12-14",
-   "raw": 3.287,
-   "display": "3.287%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "es_12m_bill": {
-   "date": "2026-12-11",
-   "raw": 3.027,
-   "display": "3.03%",
-   "period": "11 Dec 2026",
-   "flash": false
-  },
   "es_3y": {
-   "date": "2026-12-11",
-   "raw": 3.173,
-   "display": "3.17%",
-   "period": "11 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 3.148,
+   "display": "3.15%",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-12-11",
-   "raw": 3.27,
-   "display": "3.27%",
-   "period": "11 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 3.276,
+   "display": "3.28%",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-12-11",
-   "raw": 3.693,
-   "display": "3.69%",
-   "period": "11 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 3.675,
+   "display": "3.67%",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-12-11",
-   "raw": 3.991,
-   "display": "3.99%",
-   "period": "11 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 3.971,
+   "display": "3.97%",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-12-11",
-   "raw": 4.29,
+   "date": "2026-12-14",
+   "raw": 4.292,
    "display": "4.29%",
-   "period": "11 Dec 2026",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "de_10y": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "raw": 3.17,
    "display": "3.17%",
-   "period": "15 Dec 2026",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-12-14",
-   "raw": 2.936475668,
-   "display": "2.94%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 2.932554232,
+   "display": "2.93%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-12-14",
-   "raw": 2.903602247,
-   "display": "2.90%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 2.888571848,
+   "display": "2.89%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-14",
-   "raw": 2.913401816,
+   "date": "2026-12-15",
+   "raw": 2.906384938,
    "display": "2.91%",
-   "period": "14 Dec 2026",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-14",
-   "raw": 3.156219731,
+   "date": "2026-12-15",
+   "raw": 3.158852837,
    "display": "3.16%",
-   "period": "14 Dec 2026",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-14",
-   "raw": 3.37074909,
-   "display": "3.37%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 3.378395377,
+   "display": "3.38%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-14",
-   "raw": 3.548050615,
-   "display": "3.55%",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 3.566245032,
+   "display": "3.57%",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-14",
-   "raw": 54.8,
+   "date": "2026-12-15",
+   "raw": 54.7,
    "display": "55 bp",
-   "period": "14 Dec 2026",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-14",
-   "raw": 19018.0,
-   "display": "19,018",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 18878.0,
+   "display": "18,878",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-15",
-   "raw": 1.0733,
-   "display": "1.0733",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 1.0704,
+   "display": "1.0704",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-15",
-   "raw": 0.83685,
-   "display": "0.8368",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 0.83885,
+   "display": "0.8388",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-15",
-   "raw": 0.9321,
-   "display": "0.9321",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 0.9326,
+   "display": "0.9326",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-15",
-   "raw": 173.92,
-   "display": "173.92",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 173.42,
+   "display": "173.42",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -1535,119 +1535,119 @@
   },
   "gdp_per_head_andalucia": {
    "date": "2025-01-01",
-   "raw": 76.207027,
+   "raw": 75.914946,
    "display": "76",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_aragon": {
    "date": "2025-01-01",
-   "raw": 111.096182,
+   "raw": 110.552911,
    "display": "111",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_asturias": {
    "date": "2025-01-01",
-   "raw": 89.619418,
+   "raw": 89.7012,
    "display": "90",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_baleares": {
    "date": "2025-01-01",
-   "raw": 112.48065,
-   "display": "112",
+   "raw": 112.544908,
+   "display": "113",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_canarias": {
    "date": "2025-01-01",
-   "raw": 79.417005,
-   "display": "79",
+   "raw": 79.75582,
+   "display": "80",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_cantabria": {
    "date": "2025-01-01",
-   "raw": 91.322254,
+   "raw": 91.333937,
    "display": "91",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_castilla_leon": {
    "date": "2025-01-01",
-   "raw": 94.231387,
-   "display": "94",
+   "raw": 94.581885,
+   "display": "95",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_castilla_mancha": {
    "date": "2025-01-01",
-   "raw": 79.758741,
+   "raw": 79.811315,
    "display": "80",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_cataluna": {
    "date": "2025-01-01",
-   "raw": 114.493092,
-   "display": "114",
+   "raw": 114.62745,
+   "display": "115",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_valenciana": {
    "date": "2025-01-01",
-   "raw": 83.754418,
+   "raw": 83.996846,
    "display": "84",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_extremadura": {
    "date": "2025-01-01",
-   "raw": 78.102637,
+   "raw": 78.412244,
    "display": "78",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_galicia": {
    "date": "2025-01-01",
-   "raw": 92.925782,
+   "raw": 93.048456,
    "display": "93",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_madrid": {
    "date": "2025-01-01",
-   "raw": 137.920963,
+   "raw": 137.836259,
    "display": "138",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_murcia": {
    "date": "2025-01-01",
-   "raw": 82.036978,
+   "raw": 81.715688,
    "display": "82",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_navarra": {
    "date": "2025-01-01",
-   "raw": 118.06233,
+   "raw": 117.729357,
    "display": "118",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_pais_vasco": {
    "date": "2025-01-01",
-   "raw": 124.111342,
+   "raw": 123.880597,
    "display": "124",
    "period": "2025",
    "flash": true
   },
   "gdp_per_head_rioja": {
    "date": "2025-01-01",
-   "raw": 103.946023,
+   "raw": 103.829191,
    "display": "104",
    "period": "2025",
    "flash": true
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-12-11",
-   "raw": 0.005240582838,
-   "display": "0.005",
-   "period": "11 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 0.006707229055,
+   "display": "0.007",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-12-11",
-   "raw": 0.01646113494,
-   "display": "0.016",
-   "period": "11 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 0.01272763815,
+   "display": "0.013",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -1765,10 +1765,10 @@
    "flash": false
   },
   "unemployment_ca": {
-   "date": "2026-10-01",
-   "raw": 6.7,
-   "display": "6.7%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 6.4,
+   "display": "6.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "bond10_uk": {
@@ -5006,570 +5006,570 @@
    "flash": false
   },
   "trade_exp_total": {
-   "date": "2026-09-01",
-   "raw": 35548.84138,
-   "display": "€405,347 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 36538.38755,
+   "display": "€406,715 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_total": {
-   "date": "2026-09-01",
-   "raw": 43740.96983,
-   "display": "€481,722 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 45302.72203,
+   "display": "€486,923 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_bal_total": {
-   "date": "2026-09-01",
-   "raw": -8192.12845,
-   "display": "−€76,375 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": -8764.33448,
+   "display": "−€80,209 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_meat_fish": {
-   "date": "2026-09-01",
-   "raw": 1699.586897,
-   "display": "€20,607 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1779.156276,
+   "display": "€20,466 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_fruit_veg": {
-   "date": "2026-09-01",
-   "raw": 1684.565702,
-   "display": "€28,299 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1980.928768,
+   "display": "€28,318 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_fats": {
-   "date": "2026-09-01",
-   "raw": 669.262847,
-   "display": "€7,596 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 626.00628,
+   "display": "€7,608 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_drinks": {
-   "date": "2026-09-01",
-   "raw": 592.850942,
-   "display": "€6,658 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 610.577418,
+   "display": "€6,637 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_other_food": {
-   "date": "2026-09-01",
-   "raw": 1366.53762,
-   "display": "€15,840 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1407.655989,
+   "display": "€15,759 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_energy": {
-   "date": "2026-09-01",
-   "raw": 3290.830554,
-   "display": "€30,576 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3461.304157,
+   "display": "€32,052 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_minerals": {
-   "date": "2026-09-01",
-   "raw": 870.336342,
-   "display": "€10,273 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 929.395708,
+   "display": "€10,263 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_metals": {
-   "date": "2026-09-01",
-   "raw": 3292.56051,
-   "display": "€36,684 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3248.975978,
+   "display": "€36,763 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_wood_paper": {
-   "date": "2026-09-01",
-   "raw": 928.276512,
-   "display": "€11,134 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 988.689382,
+   "display": "€11,101 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_chemicals": {
-   "date": "2026-09-01",
-   "raw": 3125.420631,
-   "display": "€33,588 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3029.079528,
+   "display": "€33,906 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_pharma": {
-   "date": "2026-09-01",
-   "raw": 1479.348317,
-   "display": "€18,828 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1451.837059,
+   "display": "€18,579 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_plastics": {
-   "date": "2026-09-01",
-   "raw": 1682.200569,
-   "display": "€19,047 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1710.122684,
+   "display": "€19,120 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_textiles": {
-   "date": "2026-09-01",
-   "raw": 2200.964223,
-   "display": "€24,060 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2424.950984,
+   "display": "€24,262 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_machinery": {
-   "date": "2026-09-01",
-   "raw": 2359.398069,
-   "display": "€29,823 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2722.040815,
+   "display": "€29,923 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_electrical": {
-   "date": "2026-09-01",
-   "raw": 2184.516963,
-   "display": "€23,946 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2375.701846,
+   "display": "€24,078 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_vehicles": {
-   "date": "2026-09-01",
-   "raw": 5236.536876,
-   "display": "€55,182 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4950.456165,
+   "display": "€55,038 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_other_transport": {
-   "date": "2026-09-01",
-   "raw": 817.156034,
-   "display": "€8,190 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 717.953684,
+   "display": "€7,829 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_other": {
-   "date": "2026-09-01",
-   "raw": 2068.497406,
-   "display": "€25,016 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2123.56097,
+   "display": "€25,015 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_meat_fish": {
-   "date": "2026-09-01",
-   "raw": 1628.364326,
-   "display": "€18,702 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1603.053431,
+   "display": "€18,575 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_fruit_veg": {
-   "date": "2026-09-01",
-   "raw": 909.726537,
-   "display": "€11,042 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 971.983326,
+   "display": "€11,075 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_fats": {
-   "date": "2026-09-01",
-   "raw": 576.632076,
-   "display": "€6,241 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 463.770503,
+   "display": "€6,268 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_drinks": {
-   "date": "2026-09-01",
-   "raw": 435.509093,
-   "display": "€4,862 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 456.209686,
+   "display": "€4,897 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_other_food": {
-   "date": "2026-09-01",
-   "raw": 1974.282995,
-   "display": "€22,246 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1883.231798,
+   "display": "€22,142 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_energy": {
-   "date": "2026-09-01",
-   "raw": 6211.591431,
-   "display": "€61,776 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 7261.378596,
+   "display": "€65,891 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_minerals": {
-   "date": "2026-09-01",
-   "raw": 497.150763,
-   "display": "€5,594 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 467.954373,
+   "display": "€5,569 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_metals": {
-   "date": "2026-09-01",
-   "raw": 3476.466249,
-   "display": "€38,739 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3625.212398,
+   "display": "€38,842 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_wood_paper": {
-   "date": "2026-09-01",
-   "raw": 1035.990499,
-   "display": "€12,161 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1050.617666,
+   "display": "€12,150 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_chemicals": {
-   "date": "2026-09-01",
-   "raw": 2903.523586,
-   "display": "€33,528 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3136.191077,
+   "display": "€33,771 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_pharma": {
-   "date": "2026-09-01",
-   "raw": 2372.077622,
-   "display": "€23,338 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2160.035829,
+   "display": "€23,442 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_plastics": {
-   "date": "2026-09-01",
-   "raw": 1951.880812,
-   "display": "€22,397 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1979.72034,
+   "display": "€22,471 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_textiles": {
-   "date": "2026-09-01",
-   "raw": 3296.454732,
-   "display": "€35,760 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3336.061587,
+   "display": "€35,938 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_machinery": {
-   "date": "2026-09-01",
-   "raw": 4143.978756,
-   "display": "€47,109 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4258.179267,
+   "display": "€47,271 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_electrical": {
-   "date": "2026-09-01",
-   "raw": 4382.872904,
-   "display": "€45,846 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4524.259281,
+   "display": "€46,188 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_vehicles": {
-   "date": "2026-09-01",
-   "raw": 4930.20996,
-   "display": "€54,167 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4848.020787,
+   "display": "€54,315 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_other_transport": {
-   "date": "2026-09-01",
-   "raw": 374.517658,
-   "display": "€6,202 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 355.460469,
+   "display": "€6,012 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_other": {
-   "date": "2026-09-01",
-   "raw": 2639.741925,
-   "display": "€32,011 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2921.383864,
+   "display": "€32,107 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_eu": {
-   "date": "2026-09-01",
-   "raw": 23059.75175,
-   "display": "€253,735 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 23131.74205,
+   "display": "€255,073 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_non_eu": {
-   "date": "2026-09-01",
-   "raw": 12489.08963,
-   "display": "€151,612 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 13406.6455,
+   "display": "€151,642 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_france": {
-   "date": "2026-09-01",
-   "raw": 5119.426589,
-   "display": "€58,437 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 5101.537209,
+   "display": "€58,484 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_germany": {
-   "date": "2026-09-01",
-   "raw": 3431.086369,
-   "display": "€41,271 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3546.902364,
+   "display": "€41,314 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_portugal": {
-   "date": "2026-09-01",
-   "raw": 3630.04029,
-   "display": "€38,366 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3751.375422,
+   "display": "€38,753 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_italy": {
-   "date": "2026-09-01",
-   "raw": 3345.71787,
-   "display": "€34,886 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3153.721953,
+   "display": "€35,107 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_netherlands": {
-   "date": "2026-09-01",
-   "raw": 1418.220214,
-   "display": "€13,633 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1363.004455,
+   "display": "€13,921 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_belgium": {
-   "date": "2026-09-01",
-   "raw": 1115.539258,
-   "display": "€11,990 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 985.901385,
+   "display": "€11,923 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_poland": {
-   "date": "2026-09-01",
-   "raw": 958.580612,
-   "display": "€10,996 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1011.051387,
+   "display": "€11,033 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_uk": {
-   "date": "2026-09-01",
-   "raw": 2002.136357,
-   "display": "€25,569 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2222.167948,
+   "display": "€25,661 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_switzerland": {
-   "date": "2026-09-01",
-   "raw": 368.721059,
-   "display": "€4,797 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 348.505788,
+   "display": "€4,681 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_turkey": {
-   "date": "2026-09-01",
-   "raw": 778.671411,
-   "display": "€9,516 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 823.327007,
+   "display": "€9,471 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_us": {
-   "date": "2026-09-01",
-   "raw": 1496.686223,
-   "display": "€17,748 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1547.549894,
+   "display": "€17,908 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_mexico": {
-   "date": "2026-09-01",
-   "raw": 424.073531,
-   "display": "€5,619 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 507.219873,
+   "display": "€5,598 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_brazil": {
-   "date": "2026-09-01",
-   "raw": 276.069525,
-   "display": "€3,282 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 239.423691,
+   "display": "€3,201 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_china": {
-   "date": "2026-09-01",
-   "raw": 531.665951,
-   "display": "€8,048 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 532.863287,
+   "display": "€7,992 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_japan": {
-   "date": "2026-09-01",
-   "raw": 150.393963,
-   "display": "€2,390 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 163.644558,
+   "display": "€2,278 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_india": {
-   "date": "2026-09-01",
-   "raw": 171.688827,
-   "display": "€1,985 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 211.091316,
+   "display": "€2,012 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_morocco": {
-   "date": "2026-09-01",
-   "raw": 1009.04133,
-   "display": "€12,652 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1194.752821,
+   "display": "€12,922 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_algeria": {
-   "date": "2026-09-01",
-   "raw": 200.512748,
-   "display": "€2,387 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 272.060383,
+   "display": "€2,472 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_nigeria": {
-   "date": "2026-09-01",
-   "raw": 24.234232,
-   "display": "€354 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 26.164535,
+   "display": "€346 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_eu": {
-   "date": "2026-09-01",
-   "raw": 23796.08352,
-   "display": "€266,815 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 24089.88699,
+   "display": "€267,137 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_non_eu": {
-   "date": "2026-09-01",
-   "raw": 19944.88631,
-   "display": "€214,907 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 21212.83504,
+   "display": "€219,787 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_france": {
-   "date": "2026-09-01",
-   "raw": 4266.743371,
-   "display": "€46,783 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4243.442322,
+   "display": "€46,894 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_germany": {
-   "date": "2026-09-01",
-   "raw": 5214.093836,
-   "display": "€60,057 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 5291.350578,
+   "display": "€59,890 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_portugal": {
-   "date": "2026-09-01",
-   "raw": 1776.480557,
-   "display": "€19,541 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1762.501911,
+   "display": "€19,569 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_italy": {
-   "date": "2026-09-01",
-   "raw": 3109.018451,
-   "display": "€36,953 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3408.360376,
+   "display": "€37,051 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_netherlands": {
-   "date": "2026-09-01",
-   "raw": 3330.15674,
-   "display": "€35,160 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3178.450369,
+   "display": "€35,411 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_belgium": {
-   "date": "2026-09-01",
-   "raw": 1550.552256,
-   "display": "€17,316 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1529.903354,
+   "display": "€17,194 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_poland": {
-   "date": "2026-09-01",
-   "raw": 951.013116,
-   "display": "€10,717 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 1035.548554,
+   "display": "€10,764 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_uk": {
-   "date": "2026-09-01",
-   "raw": 915.138754,
-   "display": "€11,600 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 894.794934,
+   "display": "€11,496 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_switzerland": {
-   "date": "2026-09-01",
-   "raw": 282.471724,
-   "display": "€3,853 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 403.774641,
+   "display": "€3,855 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_turkey": {
-   "date": "2026-09-01",
-   "raw": 835.899056,
-   "display": "€10,199 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 894.269316,
+   "display": "€10,212 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_us": {
-   "date": "2026-09-01",
-   "raw": 2925.834649,
-   "display": "€26,524 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3275.95335,
+   "display": "€27,644 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_mexico": {
-   "date": "2026-09-01",
-   "raw": 481.139271,
-   "display": "€5,543 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 233.697602,
+   "display": "€5,455 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_brazil": {
-   "date": "2026-09-01",
-   "raw": 899.842233,
-   "display": "€8,068 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 835.700645,
+   "display": "€8,363 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_china": {
-   "date": "2026-09-01",
-   "raw": 4709.038763,
-   "display": "€47,864 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4575.936162,
+   "display": "€48,715 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_japan": {
-   "date": "2026-09-01",
-   "raw": 478.388744,
-   "display": "€4,687 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 435.279506,
+   "display": "€4,758 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_india": {
-   "date": "2026-09-01",
-   "raw": 534.845442,
-   "display": "€5,630 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 520.853467,
+   "display": "€5,691 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_morocco": {
-   "date": "2026-09-01",
-   "raw": 843.451309,
-   "display": "€10,520 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 888.747826,
+   "display": "€10,599 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_algeria": {
-   "date": "2026-09-01",
-   "raw": 546.086243,
-   "display": "€6,405 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 907.214259,
+   "display": "€6,976 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_imp_nigeria": {
-   "date": "2026-09-01",
-   "raw": 839.337775,
-   "display": "€5,807 mn 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 889.050224,
+   "display": "€6,581 mn 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "svc_exp_transport": {
@@ -6203,66 +6203,66 @@
    "flash": false
   },
   "youth_unemp_es": {
-   "date": "2026-09-01",
-   "raw": 22.8,
-   "display": "22.8%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 23.3,
+   "display": "23.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_fr": {
-   "date": "2026-09-01",
-   "raw": 21.9,
-   "display": "21.9%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 21.5,
+   "display": "21.5%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_de": {
-   "date": "2026-09-01",
-   "raw": 7.5,
-   "display": "7.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 7.6,
+   "display": "7.6%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_it": {
-   "date": "2026-09-01",
-   "raw": 19.9,
-   "display": "19.9%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 21.8,
+   "display": "21.8%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_pt": {
-   "date": "2026-09-01",
-   "raw": 19.1,
-   "display": "19.1%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 19.3,
+   "display": "19.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_pl": {
-   "date": "2026-09-01",
-   "raw": 11.3,
-   "display": "11.3%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 12.3,
+   "display": "12.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_uk": {
-   "date": "2026-07-01",
-   "raw": 15.6,
-   "display": "15.6%",
-   "period": "Jul 2026",
+   "date": "2026-08-01",
+   "raw": 15.1,
+   "display": "15.1%",
+   "period": "Aug 2026",
    "flash": false
   },
   "youth_unemp_us": {
-   "date": "2026-09-01",
-   "raw": 9.9,
-   "display": "9.9%",
-   "period": "Sep 2026",
+   "date": "2026-11-01",
+   "raw": 9.3,
+   "display": "9.3%",
+   "period": "Nov 2026",
    "flash": false
   },
   "youth_unemp_ca": {
-   "date": "2026-09-01",
-   "raw": 13.0,
-   "display": "13.0%",
-   "period": "Sep 2026",
+   "date": "2026-11-01",
+   "raw": 13.4,
+   "display": "13.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "youth_unemp_ea": {
@@ -7253,17 +7253,17 @@
    "flash": false
   },
   "youth_unemp_nl": {
-   "date": "2026-09-01",
-   "raw": 8.8,
-   "display": "8.8%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 9.2,
+   "display": "9.2%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_jp": {
-   "date": "2026-09-01",
-   "raw": 3.5,
-   "display": "3.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3.2,
+   "display": "3.2%",
+   "period": "Oct 2026",
    "flash": false
   },
   "emp_rate_nl": {
@@ -7282,8 +7282,8 @@
   },
   "gdp_growth_jp": {
    "date": "2026-07-01",
-   "raw": 1.156133449,
-   "display": "1.2%",
+   "raw": 1.112350793,
+   "display": "1.1%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -7443,50 +7443,50 @@
   },
   "real_hpi_jp": {
    "date": "2025-10-01",
-   "raw": 118.8405957,
-   "display": "2.2% y/y",
+   "raw": 119.1042926,
+   "display": "2.3% y/y",
    "period": "Q4 2025",
    "flash": false
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9756357,
-   "display": "129.0",
+   "raw": 128.9095447,
+   "display": "128.9",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
-   "date": "2026-07-01",
-   "raw": 103.7915117,
-   "display": "103.8",
-   "period": "Q3 2026",
+   "date": "2026-04-01",
+   "raw": 104.9325961,
+   "display": "104.9",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_de": {
    "date": "2026-04-01",
-   "raw": 84.67323943,
+   "raw": 84.67372629,
    "display": "84.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986428,
+   "raw": 88.97986391,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
-   "date": "2026-04-01",
-   "raw": 140.6177294,
-   "display": "140.6",
-   "period": "Q2 2026",
+   "date": "2025-10-01",
+   "raw": 141.406982,
+   "display": "141.4",
+   "period": "Q4 2025",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 143.9320103,
-   "display": "143.9",
+   "raw": 144.7124029,
+   "display": "144.7",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,22 +7505,22 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-07-01",
-   "raw": 109.3034207,
-   "display": "109.3",
-   "period": "Q3 2026",
+   "date": "2026-04-01",
+   "raw": 109.7514297,
+   "display": "109.8",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 137.728834,
-   "display": "137.7",
+   "raw": 138.3562509,
+   "display": "138.4",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28683395,
+   "raw": 88.28122733,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
@@ -7541,7 +7541,7 @@
   },
   "price_rent_de": {
    "date": "2026-04-01",
-   "raw": 110.6900683,
+   "raw": 110.6856717,
    "display": "110.7",
    "period": "Q2 2026",
    "flash": false
@@ -8919,51 +8919,51 @@
    "flash": false
   },
   "petrol_price": {
-   "date": "2026-12-07",
-   "raw": 1.462660495,
-   "display": "1.463 €/l",
-   "period": "7 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 1.445259349,
+   "display": "1.445 €/l",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "diesel_price": {
-   "date": "2026-12-07",
-   "raw": 1.69502499,
-   "display": "1.695 €/l",
-   "period": "7 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 1.659969331,
+   "display": "1.660 €/l",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "petrol_price_pretax": {
-   "date": "2026-12-07",
-   "raw": 0.9361203255,
-   "display": "0.936 €/l",
-   "period": "7 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 0.9217392135,
+   "display": "0.922 €/l",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "diesel_price_pretax": {
-   "date": "2026-12-07",
-   "raw": 1.221847098,
-   "display": "1.222 €/l",
-   "period": "7 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 1.192875479,
+   "display": "1.193 €/l",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "petrol_price_ea": {
-   "date": "2026-12-07",
-   "raw": 1.822470022,
-   "display": "1.822 €/l",
-   "period": "7 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 1.805046453,
+   "display": "1.805 €/l",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "diesel_price_ea": {
-   "date": "2026-12-07",
-   "raw": 1.997787172,
-   "display": "1.998 €/l",
-   "period": "7 Dec 2026",
+   "date": "2026-12-14",
+   "raw": 1.957552878,
+   "display": "1.958 €/l",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "vacancies_eurostat": {
    "date": "2026-07-01",
-   "raw": 148.944,
-   "display": "148.9k",
+   "raw": 154.792,
+   "display": "154.8k",
    "period": "Q3 2026",
    "flash": false
   },
@@ -8989,52 +8989,52 @@
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-14",
-   "raw": 1878.0,
-   "display": "1,878.00",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 1863.0,
+   "display": "1,863.00",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-14",
-   "raw": 1458.9,
-   "display": "1,458.9",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 1433.2,
+   "display": "1,433.2",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-14",
-   "raw": 3275.1,
-   "display": "3,275.1",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 3276.3,
+   "display": "3,276.3",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-14",
-   "raw": 7404.7,
-   "display": "7,404.7",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 7400.9,
+   "display": "7,400.9",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-14",
-   "raw": 2663.0,
-   "display": "2,663.0",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 2655.4,
+   "display": "2,655.4",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-14",
-   "raw": 2016.8,
-   "display": "2,016.8",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 2002.8,
+   "display": "2,002.8",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-14",
-   "raw": 709.9,
-   "display": "709.9",
-   "period": "14 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 713.4,
+   "display": "713.4",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -19314,8 +19314,750 @@
    "page": "housing.html",
    "text": "House price to income ratio, Canada for Q3 2026 revised to 137.7, from 138.4.",
    "at": "2026-12-16T08:17:27+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "vacancies_eurostat",
+   "page": "labour.html",
+   "text": "Job vacancies (Eurostat, from 2001) for Q3 2026 revised to 154.8k, from 148.9k.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price",
+   "page": "inflation.html",
+   "text": "Diesel: −2.1% since the last update, to 1.660 €/l.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price_pretax",
+   "page": "inflation.html",
+   "text": "Diesel before taxes: −2.4% since the last update, to 1.193 €/l.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price_ea",
+   "page": "inflation.html",
+   "text": "Diesel, euro area: −2.0% since the last update, to 1.958 €/l.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_growth_jp",
+   "page": "international.html",
+   "text": "Real GDP growth, Japan for Q3 2026 revised to 1.1%, from 1.2%.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_ca",
+   "page": "international.html",
+   "text": "Unemployment rate, Canada: 6.4% in Nov 2026, after 6.7% in Oct 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_es",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Spain: 23.3% in Oct 2026, after 22.8% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_fr",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), France: 21.5% in Oct 2026, after 21.9% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_de",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Germany: 7.6% in Oct 2026, after 7.5% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_it",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Italy: 21.8% in Oct 2026, after 19.9% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_nl",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Netherlands: 9.2% in Oct 2026, after 8.8% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_pt",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Portugal: 19.3% in Oct 2026, after 19.1% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_pl",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Poland: 12.3% in Oct 2026, after 11.3% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_uk",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), United Kingdom: 15.1% in Aug 2026, after 15.6% in Jul 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_us",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), United States: 9.3% in Nov 2026, after 9.9% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_ca",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Canada: 13.4% in Nov 2026, after 13.0% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_jp",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Japan: 3.2% in Oct 2026, after 3.5% in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "real_hpi_jp",
+   "page": "housing.html",
+   "text": "Real house prices, Japan for Q4 2025 revised to 2.3% y/y, from 2.2% y/y.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 128.9, from 129.0.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 144.7, from 143.9.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 138.4, from 137.7.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_per_head_baleares",
+   "page": "regions.html",
+   "text": "GDP per head, Illes Balears for 2025 revised to 113, from 112.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_per_head_canarias",
+   "page": "regions.html",
+   "text": "GDP per head, Canarias for 2025 revised to 80, from 79.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_per_head_castilla_leon",
+   "page": "regions.html",
+   "text": "GDP per head, Castilla y León for 2025 revised to 95, from 94.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_per_head_cataluna",
+   "page": "regions.html",
+   "text": "GDP per head, Cataluña for 2025 revised to 115, from 114.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_total",
+   "page": "international.html",
+   "text": "Goods exports (Comext): €406,715 mn 12-mo total in Oct 2026, after €405,347 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_total",
+   "page": "international.html",
+   "text": "Goods imports (Comext): €486,923 mn 12-mo total in Oct 2026, after €481,722 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_bal_total",
+   "page": "international.html",
+   "text": "Goods trade balance (Comext): −€80,209 mn 12-mo total in Oct 2026, after −€76,375 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_meat_fish",
+   "page": "international.html",
+   "text": "Goods exports, meat, fish and dairy: €20,466 mn 12-mo total in Oct 2026, after €20,607 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_fruit_veg",
+   "page": "international.html",
+   "text": "Goods exports, fruit and vegetables: €28,318 mn 12-mo total in Oct 2026, after €28,299 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_fats",
+   "page": "international.html",
+   "text": "Goods exports, olive oil and other fats: €7,608 mn 12-mo total in Oct 2026, after €7,596 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_drinks",
+   "page": "international.html",
+   "text": "Goods exports, drinks and tobacco: €6,637 mn 12-mo total in Oct 2026, after €6,658 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_other_food",
+   "page": "international.html",
+   "text": "Goods exports, other food and feed: €15,759 mn 12-mo total in Oct 2026, after €15,840 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_energy",
+   "page": "international.html",
+   "text": "Goods exports, energy products: €32,052 mn 12-mo total in Oct 2026, after €30,576 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_minerals",
+   "page": "international.html",
+   "text": "Goods exports, stone, ceramics and glass: €10,263 mn 12-mo total in Oct 2026, after €10,273 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_metals",
+   "page": "international.html",
+   "text": "Goods exports, metals and ores: €36,763 mn 12-mo total in Oct 2026, after €36,684 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_wood_paper",
+   "page": "international.html",
+   "text": "Goods exports, leather, wood and paper: €11,101 mn 12-mo total in Oct 2026, after €11,134 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_chemicals",
+   "page": "international.html",
+   "text": "Goods exports, chemicals: €33,906 mn 12-mo total in Oct 2026, after €33,588 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_pharma",
+   "page": "international.html",
+   "text": "Goods exports, pharmaceuticals: €18,579 mn 12-mo total in Oct 2026, after €18,828 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_plastics",
+   "page": "international.html",
+   "text": "Goods exports, plastics and rubber: €19,120 mn 12-mo total in Oct 2026, after €19,047 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_textiles",
+   "page": "international.html",
+   "text": "Goods exports, textiles, clothing and footwear: €24,262 mn 12-mo total in Oct 2026, after €24,060 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_machinery",
+   "page": "international.html",
+   "text": "Goods exports, machinery: €29,923 mn 12-mo total in Oct 2026, after €29,823 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_electrical",
+   "page": "international.html",
+   "text": "Goods exports, electrical equipment and electronics: €24,078 mn 12-mo total in Oct 2026, after €23,946 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_vehicles",
+   "page": "international.html",
+   "text": "Goods exports, vehicles and parts: €55,038 mn 12-mo total in Oct 2026, after €55,182 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_other_transport",
+   "page": "international.html",
+   "text": "Goods exports, aircraft, ships and trains: €7,829 mn 12-mo total in Oct 2026, after €8,190 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_other",
+   "page": "international.html",
+   "text": "Goods exports, other goods: €25,015 mn 12-mo total in Oct 2026, after €25,016 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_meat_fish",
+   "page": "international.html",
+   "text": "Goods imports, meat, fish and dairy: €18,575 mn 12-mo total in Oct 2026, after €18,702 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_fruit_veg",
+   "page": "international.html",
+   "text": "Goods imports, fruit and vegetables: €11,075 mn 12-mo total in Oct 2026, after €11,042 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_fats",
+   "page": "international.html",
+   "text": "Goods imports, olive oil and other fats: €6,268 mn 12-mo total in Oct 2026, after €6,241 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_drinks",
+   "page": "international.html",
+   "text": "Goods imports, drinks and tobacco: €4,897 mn 12-mo total in Oct 2026, after €4,862 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_other_food",
+   "page": "international.html",
+   "text": "Goods imports, other food and feed: €22,142 mn 12-mo total in Oct 2026, after €22,246 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_energy",
+   "page": "international.html",
+   "text": "Goods imports, energy products: €65,891 mn 12-mo total in Oct 2026, after €61,776 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_minerals",
+   "page": "international.html",
+   "text": "Goods imports, stone, ceramics and glass: €5,569 mn 12-mo total in Oct 2026, after €5,594 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_metals",
+   "page": "international.html",
+   "text": "Goods imports, metals and ores: €38,842 mn 12-mo total in Oct 2026, after €38,739 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_wood_paper",
+   "page": "international.html",
+   "text": "Goods imports, leather, wood and paper: €12,150 mn 12-mo total in Oct 2026, after €12,161 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_chemicals",
+   "page": "international.html",
+   "text": "Goods imports, chemicals: €33,771 mn 12-mo total in Oct 2026, after €33,528 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_pharma",
+   "page": "international.html",
+   "text": "Goods imports, pharmaceuticals: €23,442 mn 12-mo total in Oct 2026, after €23,338 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_plastics",
+   "page": "international.html",
+   "text": "Goods imports, plastics and rubber: €22,471 mn 12-mo total in Oct 2026, after €22,397 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_textiles",
+   "page": "international.html",
+   "text": "Goods imports, textiles, clothing and footwear: €35,938 mn 12-mo total in Oct 2026, after €35,760 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_machinery",
+   "page": "international.html",
+   "text": "Goods imports, machinery: €47,271 mn 12-mo total in Oct 2026, after €47,109 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_electrical",
+   "page": "international.html",
+   "text": "Goods imports, electrical equipment and electronics: €46,188 mn 12-mo total in Oct 2026, after €45,846 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_vehicles",
+   "page": "international.html",
+   "text": "Goods imports, vehicles and parts: €54,315 mn 12-mo total in Oct 2026, after €54,167 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_other_transport",
+   "page": "international.html",
+   "text": "Goods imports, aircraft, ships and trains: €6,012 mn 12-mo total in Oct 2026, after €6,202 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_other",
+   "page": "international.html",
+   "text": "Goods imports, other goods: €32,107 mn 12-mo total in Oct 2026, after €32,011 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_eu",
+   "page": "international.html",
+   "text": "Goods exports to the EU: €255,073 mn 12-mo total in Oct 2026, after €253,735 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_non_eu",
+   "page": "international.html",
+   "text": "Goods exports to countries outside the EU: €151,642 mn 12-mo total in Oct 2026, after €151,612 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_france",
+   "page": "international.html",
+   "text": "Goods exports to France: €58,484 mn 12-mo total in Oct 2026, after €58,437 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_germany",
+   "page": "international.html",
+   "text": "Goods exports to Germany: €41,314 mn 12-mo total in Oct 2026, after €41,271 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_portugal",
+   "page": "international.html",
+   "text": "Goods exports to Portugal: €38,753 mn 12-mo total in Oct 2026, after €38,366 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_italy",
+   "page": "international.html",
+   "text": "Goods exports to Italy: €35,107 mn 12-mo total in Oct 2026, after €34,886 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_netherlands",
+   "page": "international.html",
+   "text": "Goods exports to the Netherlands: €13,921 mn 12-mo total in Oct 2026, after €13,633 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_belgium",
+   "page": "international.html",
+   "text": "Goods exports to Belgium: €11,923 mn 12-mo total in Oct 2026, after €11,990 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_poland",
+   "page": "international.html",
+   "text": "Goods exports to Poland: €11,033 mn 12-mo total in Oct 2026, after €10,996 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_uk",
+   "page": "international.html",
+   "text": "Goods exports to the United Kingdom: €25,661 mn 12-mo total in Oct 2026, after €25,569 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_switzerland",
+   "page": "international.html",
+   "text": "Goods exports to Switzerland: €4,681 mn 12-mo total in Oct 2026, after €4,797 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_turkey",
+   "page": "international.html",
+   "text": "Goods exports to Türkiye: €9,471 mn 12-mo total in Oct 2026, after €9,516 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_us",
+   "page": "international.html",
+   "text": "Goods exports to the United States: €17,908 mn 12-mo total in Oct 2026, after €17,748 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_mexico",
+   "page": "international.html",
+   "text": "Goods exports to Mexico: €5,598 mn 12-mo total in Oct 2026, after €5,619 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_brazil",
+   "page": "international.html",
+   "text": "Goods exports to Brazil: €3,201 mn 12-mo total in Oct 2026, after €3,282 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_china",
+   "page": "international.html",
+   "text": "Goods exports to China: €7,992 mn 12-mo total in Oct 2026, after €8,048 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_japan",
+   "page": "international.html",
+   "text": "Goods exports to Japan: €2,278 mn 12-mo total in Oct 2026, after €2,390 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_india",
+   "page": "international.html",
+   "text": "Goods exports to India: €2,012 mn 12-mo total in Oct 2026, after €1,985 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_morocco",
+   "page": "international.html",
+   "text": "Goods exports to Morocco: €12,922 mn 12-mo total in Oct 2026, after €12,652 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_algeria",
+   "page": "international.html",
+   "text": "Goods exports to Algeria: €2,472 mn 12-mo total in Oct 2026, after €2,387 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_exp_nigeria",
+   "page": "international.html",
+   "text": "Goods exports to Nigeria: €346 mn 12-mo total in Oct 2026, after €354 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_eu",
+   "page": "international.html",
+   "text": "Goods imports from the EU: €267,137 mn 12-mo total in Oct 2026, after €266,815 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_non_eu",
+   "page": "international.html",
+   "text": "Goods imports from countries outside the EU: €219,787 mn 12-mo total in Oct 2026, after €214,907 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_france",
+   "page": "international.html",
+   "text": "Goods imports from France: €46,894 mn 12-mo total in Oct 2026, after €46,783 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_germany",
+   "page": "international.html",
+   "text": "Goods imports from Germany: €59,890 mn 12-mo total in Oct 2026, after €60,057 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_portugal",
+   "page": "international.html",
+   "text": "Goods imports from Portugal: €19,569 mn 12-mo total in Oct 2026, after €19,541 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_italy",
+   "page": "international.html",
+   "text": "Goods imports from Italy: €37,051 mn 12-mo total in Oct 2026, after €36,953 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_netherlands",
+   "page": "international.html",
+   "text": "Goods imports from the Netherlands: €35,411 mn 12-mo total in Oct 2026, after €35,160 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_belgium",
+   "page": "international.html",
+   "text": "Goods imports from Belgium: €17,194 mn 12-mo total in Oct 2026, after €17,316 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_poland",
+   "page": "international.html",
+   "text": "Goods imports from Poland: €10,764 mn 12-mo total in Oct 2026, after €10,717 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_uk",
+   "page": "international.html",
+   "text": "Goods imports from the United Kingdom: €11,496 mn 12-mo total in Oct 2026, after €11,600 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_switzerland",
+   "page": "international.html",
+   "text": "Goods imports from Switzerland: €3,855 mn 12-mo total in Oct 2026, after €3,853 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_turkey",
+   "page": "international.html",
+   "text": "Goods imports from Türkiye: €10,212 mn 12-mo total in Oct 2026, after €10,199 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_us",
+   "page": "international.html",
+   "text": "Goods imports from the United States: €27,644 mn 12-mo total in Oct 2026, after €26,524 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_mexico",
+   "page": "international.html",
+   "text": "Goods imports from Mexico: €5,455 mn 12-mo total in Oct 2026, after €5,543 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_brazil",
+   "page": "international.html",
+   "text": "Goods imports from Brazil: €8,363 mn 12-mo total in Oct 2026, after €8,068 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_china",
+   "page": "international.html",
+   "text": "Goods imports from China: €48,715 mn 12-mo total in Oct 2026, after €47,864 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_japan",
+   "page": "international.html",
+   "text": "Goods imports from Japan: €4,758 mn 12-mo total in Oct 2026, after €4,687 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_india",
+   "page": "international.html",
+   "text": "Goods imports from India: €5,691 mn 12-mo total in Oct 2026, after €5,630 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_morocco",
+   "page": "international.html",
+   "text": "Goods imports from Morocco: €10,599 mn 12-mo total in Oct 2026, after €10,520 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_algeria",
+   "page": "international.html",
+   "text": "Goods imports from Algeria: €6,976 mn 12-mo total in Oct 2026, after €6,405 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "trade_imp_nigeria",
+   "page": "international.html",
+   "text": "Goods imports from Nigeria: €6,581 mn 12-mo total in Oct 2026, after €5,807 mn 12-mo total in Sep 2026.",
+   "at": "2026-12-16T19:29:54+00:00"
   }
  ],
- "updated_at": "2026-12-16T08:17:27+00:00",
+ "updated_at": "2026-12-16T19:29:54+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
