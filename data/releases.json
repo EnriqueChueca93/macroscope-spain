@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-16",
-   "raw": 198.3652083,
-   "display": "198 €/MWh",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 198.6960417,
+   "display": "199 €/MWh",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-15",
-   "raw": 820.899032,
-   "display": "820.9 GWh",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 793.525138,
+   "display": "793.5 GWh",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -869,17 +869,17 @@
    "flash": false
   },
   "brent_usd": {
-   "date": "2026-12-08",
-   "raw": 101.36,
-   "display": "$101.4",
-   "period": "8 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 83.33,
+   "display": "$83.3",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "brent_eur": {
-   "date": "2026-12-08",
-   "raw": 93.453808,
-   "display": "93.5 €/bbl",
-   "period": "8 Dec 2026",
+   "date": "2026-12-15",
+   "raw": 77.639057,
+   "display": "77.6 €/bbl",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "gas_eu": {
@@ -7443,8 +7443,8 @@
   },
   "real_hpi_jp": {
    "date": "2025-10-01",
-   "raw": 119.1042926,
-   "display": "2.3% y/y",
+   "raw": 118.8405957,
+   "display": "2.2% y/y",
    "period": "Q4 2025",
    "flash": false
   },
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-16",
-   "raw": 7.65118058,
+   "date": "2026-12-17",
+   "raw": 7.64844273,
    "display": "7.65 years",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -20056,8 +20056,36 @@
    "page": "international.html",
    "text": "Goods imports from Nigeria: €6,581 mn 12-mo total in Oct 2026, after €5,807 mn 12-mo total in Sep 2026.",
    "at": "2026-12-16T19:29:54+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_demand",
+   "page": "activity.html",
+   "text": "Electricity demand: −3.3% since the last update, to 793.5 GWh.",
+   "at": "2026-12-16T23:40:31+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "brent_usd",
+   "page": "financial.html",
+   "text": "Brent crude: −17.8% since the last update, to $83.3.",
+   "at": "2026-12-16T23:40:31+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "brent_eur",
+   "page": "financial.html",
+   "text": "Brent crude in euros: −16.9% since the last update, to 77.6 €/bbl.",
+   "at": "2026-12-16T23:40:31+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "real_hpi_jp",
+   "page": "housing.html",
+   "text": "Real house prices, Japan for Q4 2025 revised to 2.2% y/y, from 2.3% y/y.",
+   "at": "2026-12-16T23:40:31+00:00"
   }
  ],
- "updated_at": "2026-12-16T19:29:54+00:00",
+ "updated_at": "2026-12-16T23:40:31+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
