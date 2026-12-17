@@ -253,38 +253,38 @@
    "flash": false
   },
   "wage_cost": {
-   "date": "2026-04-01",
-   "raw": 2512.68,
-   "display": "4.0% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2345.02,
+   "display": "3.4% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "wage_cost_ordinary": {
-   "date": "2026-04-01",
-   "raw": 2114.64,
-   "display": "3.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2145.1,
+   "display": "3.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "wage_cost_hour": {
-   "date": "2026-04-01",
-   "raw": 19.42,
-   "display": "4.7% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 19.24,
+   "display": "2.6% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "labour_cost": {
-   "date": "2026-04-01",
-   "raw": 3388.15,
-   "display": "4.0% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3219.28,
+   "display": "3.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "lci_wages": {
-   "date": "2026-04-01",
-   "raw": 121.0,
-   "display": "4.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 120.5,
+   "display": "3.4% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "compensation_per_employee": {
@@ -372,10 +372,10 @@
    "flash": false
   },
   "real_wage": {
-   "date": "2026-04-01",
-   "raw": 2436.089351,
-   "display": "0.7% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2243.930912,
+   "display": "−0.8% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "ppi": {
@@ -401,14 +401,14 @@
   },
   "hicp_index": {
    "date": "2026-11-01",
-   "raw": 105.13,
+   "raw": 105.09,
    "display": "4.1% y/y",
    "period": "Nov 2026",
    "flash": false
   },
   "hicp_core_index": {
    "date": "2026-11-01",
-   "raw": 104.03,
+   "raw": 104.06,
    "display": "3.0% y/y",
    "period": "Nov 2026",
    "flash": false
@@ -450,8 +450,8 @@
   },
   "electricity_demand": {
    "date": "2026-12-16",
-   "raw": 793.525138,
-   "display": "793.5 GWh",
+   "raw": 828.227199,
+   "display": "828.2 GWh",
    "period": "16 Dec 2026",
    "flash": false
   },
@@ -652,143 +652,143 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "estr": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "raw": 2.443,
    "display": "2.443%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_3m": {
-   "date": "2026-12-15",
-   "raw": 2.888850449,
-   "display": "2.89%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_6m": {
-   "date": "2026-12-15",
-   "raw": 2.983968084,
-   "display": "2.98%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_9m": {
-   "date": "2026-12-15",
-   "raw": 3.004190246,
-   "display": "3.00%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_1y": {
-   "date": "2026-12-15",
-   "raw": 2.984825661,
-   "display": "2.98%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_2y": {
-   "date": "2026-12-15",
-   "raw": 2.843362039,
-   "display": "2.84%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_3y": {
-   "date": "2026-12-15",
-   "raw": 2.827275407,
-   "display": "2.83%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "euribor_3m": {
-   "date": "2026-12-15",
-   "raw": 2.941,
-   "display": "2.941%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "euribor_12m": {
-   "date": "2026-12-15",
-   "raw": 3.306,
-   "display": "3.306%",
-   "period": "15 Dec 2026",
-   "flash": false
-  },
-  "es_12m_bill": {
-   "date": "2026-12-14",
-   "raw": 3.024,
-   "display": "3.02%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "es_3y": {
-   "date": "2026-12-14",
-   "raw": 3.148,
-   "display": "3.15%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "es_5y": {
-   "date": "2026-12-14",
-   "raw": 3.276,
-   "display": "3.28%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "es_10y": {
-   "date": "2026-12-14",
-   "raw": 3.675,
-   "display": "3.67%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "es_15y": {
-   "date": "2026-12-14",
-   "raw": 3.971,
-   "display": "3.97%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "es_30y": {
-   "date": "2026-12-14",
-   "raw": 4.292,
-   "display": "4.29%",
-   "period": "14 Dec 2026",
-   "flash": false
-  },
-  "de_10y": {
-   "date": "2026-12-16",
-   "raw": 3.17,
-   "display": "3.17%",
    "period": "16 Dec 2026",
    "flash": false
   },
-  "aaa_1y": {
-   "date": "2026-12-15",
-   "raw": 2.932554232,
+  "aaa_fwd_3m": {
+   "date": "2026-12-16",
+   "raw": 2.864758172,
+   "display": "2.86%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_6m": {
+   "date": "2026-12-16",
+   "raw": 2.953121374,
+   "display": "2.95%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_9m": {
+   "date": "2026-12-16",
+   "raw": 2.959015256,
+   "display": "2.96%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_1y": {
+   "date": "2026-12-16",
+   "raw": 2.925632093,
    "display": "2.93%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_2y": {
+   "date": "2026-12-16",
+   "raw": 2.769983026,
+   "display": "2.77%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_3y": {
+   "date": "2026-12-16",
+   "raw": 2.783372566,
+   "display": "2.78%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "euribor_3m": {
+   "date": "2026-12-16",
+   "raw": 2.951,
+   "display": "2.951%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "euribor_12m": {
+   "date": "2026-12-16",
+   "raw": 3.323,
+   "display": "3.323%",
+   "period": "16 Dec 2026",
+   "flash": false
+  },
+  "es_12m_bill": {
+   "date": "2026-12-15",
+   "raw": 3.019,
+   "display": "3.02%",
    "period": "15 Dec 2026",
+   "flash": false
+  },
+  "es_3y": {
+   "date": "2026-12-15",
+   "raw": 3.128,
+   "display": "3.13%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "es_5y": {
+   "date": "2026-12-15",
+   "raw": 3.276,
+   "display": "3.28%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "es_10y": {
+   "date": "2026-12-15",
+   "raw": 3.654,
+   "display": "3.65%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "es_15y": {
+   "date": "2026-12-15",
+   "raw": 3.98,
+   "display": "3.98%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "es_30y": {
+   "date": "2026-12-15",
+   "raw": 4.282,
+   "display": "4.28%",
+   "period": "15 Dec 2026",
+   "flash": false
+  },
+  "de_10y": {
+   "date": "2026-12-17",
+   "raw": 3.21,
+   "display": "3.21%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_1y": {
+   "date": "2026-12-16",
+   "raw": 2.896065513,
+   "display": "2.90%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
@@ -806,66 +806,66 @@
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-15",
-   "raw": 3.158852837,
-   "display": "3.16%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3.15237353,
+   "display": "3.15%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-15",
-   "raw": 3.378395377,
+   "date": "2026-12-16",
+   "raw": 3.381680958,
    "display": "3.38%",
-   "period": "15 Dec 2026",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-15",
-   "raw": 3.566245032,
-   "display": "3.57%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3.558448643,
+   "display": "3.56%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-15",
-   "raw": 54.7,
+   "date": "2026-12-16",
+   "raw": 54.8,
    "display": "55 bp",
-   "period": "15 Dec 2026",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-15",
-   "raw": 18878.0,
-   "display": "18,878",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 18644.0,
+   "display": "18,644",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-16",
-   "raw": 1.0704,
-   "display": "1.0704",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 1.0711,
+   "display": "1.0711",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-16",
-   "raw": 0.83885,
-   "display": "0.8388",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 0.83848,
+   "display": "0.8385",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-16",
-   "raw": 0.9326,
-   "display": "0.9326",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 0.9302,
+   "display": "0.9302",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-16",
-   "raw": 173.42,
-   "display": "173.42",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 172.65,
+   "display": "172.65",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -996,8 +996,8 @@
   },
   "hicp_fr": {
    "date": "2026-11-01",
-   "raw": 3.2,
-   "display": "3.2%",
+   "raw": 3.1,
+   "display": "3.1%",
    "period": "Nov 2026",
    "flash": false
   },
@@ -1163,10 +1163,10 @@
    "flash": false
   },
   "us_fed_funds": {
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "raw": 4.125,
    "display": "4.125%",
-   "period": "10 Dec 2026",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "unemployment_andalucia": {
@@ -1660,10 +1660,10 @@
    "flash": false
   },
   "vacancies": {
-   "date": "2026-04-01",
-   "raw": 151.736,
-   "display": "151.7k",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 154.42,
+   "display": "154.4k",
+   "period": "Q3 2026",
    "flash": false
   },
   "gold": {
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-12-15",
-   "raw": 0.006707229055,
+   "date": "2026-12-16",
+   "raw": 0.007259816936,
    "display": "0.007",
-   "period": "15 Dec 2026",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-12-15",
-   "raw": 0.01272763815,
-   "display": "0.013",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 0.009719486086,
+   "display": "0.010",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -1786,17 +1786,17 @@
    "flash": false
   },
   "policy_rate_uk": {
-   "date": "2026-12-09",
+   "date": "2026-12-14",
    "raw": 4.0,
    "display": "4.00%",
-   "period": "9 Dec 2026",
+   "period": "14 Dec 2026",
    "flash": false
   },
   "policy_rate_ca": {
-   "date": "2026-12-08",
-   "raw": 2.5,
-   "display": "2.50%",
-   "period": "8 Dec 2026",
+   "date": "2026-12-11",
+   "raw": 2.75,
+   "display": "2.75%",
+   "period": "11 Dec 2026",
    "flash": false
   },
   "fc_oecd_gdp": {
@@ -2045,52 +2045,52 @@
    "flash": false
   },
   "hicp_wmedian": {
-   "date": "2026-10-01",
-   "raw": 3.122831367,
-   "display": "3.1%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3.211009174,
+   "display": "3.2%",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_trim10": {
-   "date": "2026-10-01",
-   "raw": 3.805052755,
-   "display": "3.8%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3.412389108,
+   "display": "3.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_trim30": {
-   "date": "2026-10-01",
-   "raw": 3.228513777,
-   "display": "3.2%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3.146040926,
+   "display": "3.1%",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_share_above2": {
-   "date": "2026-10-01",
-   "raw": 66.9346122,
-   "display": "66.9%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 66.09509618,
+   "display": "66.1%",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_share_above5": {
-   "date": "2026-10-01",
-   "raw": 19.12417491,
-   "display": "19.1%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 18.79151669,
+   "display": "18.8%",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_wmedian_euro_area": {
-   "date": "2026-10-01",
-   "raw": 2.737009123,
-   "display": "2.7%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2.580326248,
+   "display": "2.6%",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_trim30_euro_area": {
-   "date": "2026-10-01",
-   "raw": 2.527064862,
-   "display": "2.5%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 2.412711359,
+   "display": "2.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "taxes_production_annual": {
@@ -2417,7 +2417,7 @@
   },
   "hicp_core_np_index": {
    "date": "2026-11-01",
-   "raw": 103.65,
+   "raw": 103.68,
    "display": "2.7% y/y",
    "period": "Nov 2026",
    "flash": false
@@ -4579,150 +4579,150 @@
    "flash": false
   },
   "hours_etcl": {
-   "date": "2026-04-01",
-   "raw": 129.4,
-   "display": "127.5 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 121.9,
+   "display": "127.7 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_sick": {
-   "date": "2026-04-01",
-   "raw": 8.5,
-   "display": "8.3 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 8.2,
+   "display": "8.4 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_overtime": {
-   "date": "2026-04-01",
-   "raw": 0.7,
+   "date": "2026-07-01",
+   "raw": 0.8,
    "display": "0.8 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_mining": {
-   "date": "2026-04-01",
-   "raw": 143.1,
-   "display": "140.8 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 132.4,
+   "display": "140.0 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_manufacturing": {
-   "date": "2026-04-01",
-   "raw": 140.4,
-   "display": "136.9 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 125.4,
+   "display": "136.6 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_energy": {
-   "date": "2026-04-01",
-   "raw": 139.9,
-   "display": "135.7 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 126.3,
+   "display": "135.9 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_water": {
-   "date": "2026-04-01",
-   "raw": 130.1,
-   "display": "127.1 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 122.2,
+   "display": "127.6 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_construction": {
-   "date": "2026-04-01",
-   "raw": 144.2,
-   "display": "141.5 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 135.2,
+   "display": "141.9 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_trade": {
-   "date": "2026-04-01",
-   "raw": 132.4,
-   "display": "131.5 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 126.7,
+   "display": "131.7 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_transport": {
-   "date": "2026-04-01",
-   "raw": 137.6,
-   "display": "134.9 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 128.9,
+   "display": "135.2 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_hospitality": {
-   "date": "2026-04-01",
-   "raw": 120.7,
+   "date": "2026-07-01",
+   "raw": 123.9,
    "display": "120.0 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_information": {
-   "date": "2026-04-01",
-   "raw": 145.2,
-   "display": "142.2 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 133.0,
+   "display": "142.3 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_finance": {
-   "date": "2026-04-01",
-   "raw": 140.3,
-   "display": "136.1 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 124.0,
+   "display": "136.2 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_real_estate": {
-   "date": "2026-04-01",
-   "raw": 139.7,
-   "display": "135.8 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 125.7,
+   "display": "136.0 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_professional": {
-   "date": "2026-04-01",
-   "raw": 140.7,
-   "display": "137.1 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 126.4,
+   "display": "137.2 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_administrative": {
-   "date": "2026-04-01",
-   "raw": 118.9,
-   "display": "117.1 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 114.3,
+   "display": "117.5 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_public_admin": {
-   "date": "2026-04-01",
-   "raw": 131.6,
+   "date": "2026-07-01",
+   "raw": 122.9,
    "display": "130.0 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_education": {
-   "date": "2026-04-01",
-   "raw": 112.4,
-   "display": "110.5 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 108.8,
+   "display": "111.9 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_health": {
-   "date": "2026-04-01",
-   "raw": 118.6,
-   "display": "116.8 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 108.8,
+   "display": "116.9 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_arts": {
-   "date": "2026-04-01",
-   "raw": 102.6,
-   "display": "102.3 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 106.7,
+   "display": "103.0 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "hours_other_services": {
-   "date": "2026-04-01",
-   "raw": 124.6,
-   "display": "122.0 hours 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 117.0,
+   "display": "122.4 hours 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_mining": {
@@ -4733,10 +4733,10 @@
    "flash": false
   },
   "vacancies_manufacturing": {
-   "date": "2026-04-01",
-   "raw": 10.391,
-   "display": "10.9k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 8.733,
+   "display": "10.6k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_energy": {
@@ -4754,45 +4754,45 @@
    "flash": false
   },
   "vacancies_construction": {
-   "date": "2026-04-01",
-   "raw": 7.224,
-   "display": "7.5k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 8.531,
+   "display": "8.1k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_trade": {
-   "date": "2026-04-01",
-   "raw": 14.413,
-   "display": "14.9k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 17.028,
+   "display": "15.7k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_transport": {
-   "date": "2026-04-01",
-   "raw": 6.037,
-   "display": "6.2k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 5.793,
+   "display": "6.4k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_hospitality": {
-   "date": "2026-04-01",
-   "raw": 10.62,
-   "display": "9.5k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 10.975,
+   "display": "10.2k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_information": {
-   "date": "2026-04-01",
-   "raw": 4.729,
-   "display": "6.8k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 5.427,
+   "display": "6.2k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_finance": {
-   "date": "2026-04-01",
-   "raw": 1.641,
-   "display": "1.9k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1.496,
+   "display": "1.8k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_real_estate": {
@@ -4803,206 +4803,206 @@
    "flash": false
   },
   "vacancies_professional": {
-   "date": "2026-04-01",
-   "raw": 9.478,
-   "display": "9.7k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 7.151,
+   "display": "8.9k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_administrative": {
-   "date": "2026-04-01",
-   "raw": 11.378,
-   "display": "10.6k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 11.198,
+   "display": "11.0k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_public_admin": {
-   "date": "2026-04-01",
-   "raw": 51.835,
+   "date": "2026-07-01",
+   "raw": 54.371,
    "display": "52.5k 4-qtr avg.",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_education": {
-   "date": "2026-04-01",
-   "raw": 5.979,
-   "display": "5.0k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 6.763,
+   "display": "5.4k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_health": {
-   "date": "2026-04-01",
-   "raw": 11.235,
-   "display": "13.4k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 10.952,
+   "display": "12.6k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_arts": {
-   "date": "2026-04-01",
-   "raw": 3.131,
-   "display": "2.3k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2.052,
+   "display": "2.4k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "vacancies_other_services": {
-   "date": "2026-04-01",
-   "raw": 1.434,
-   "display": "1.8k 4-qtr avg.",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1.411,
+   "display": "1.7k 4-qtr avg.",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_mining": {
-   "date": "2026-04-01",
-   "raw": 3590.52,
+   "date": "2026-07-01",
+   "raw": 3336.32,
    "display": "1.1% y/y",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_manufacturing": {
-   "date": "2026-04-01",
-   "raw": 2833.11,
-   "display": "3.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2662.03,
+   "display": "3.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_energy": {
-   "date": "2026-04-01",
-   "raw": 5377.66,
-   "display": "−10.1% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 4553.77,
+   "display": "2.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_water": {
-   "date": "2026-04-01",
-   "raw": 2594.94,
-   "display": "2.4% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2346.07,
+   "display": "0.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_construction": {
-   "date": "2026-04-01",
-   "raw": 2433.29,
-   "display": "4.8% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2205.15,
+   "display": "4.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_trade": {
-   "date": "2026-04-01",
-   "raw": 2166.12,
-   "display": "1.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2038.47,
+   "display": "3.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_transport": {
-   "date": "2026-04-01",
-   "raw": 2472.84,
-   "display": "2.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2385.11,
+   "display": "2.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hospitality": {
-   "date": "2026-04-01",
-   "raw": 1473.54,
-   "display": "3.4% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1532.43,
+   "display": "3.8% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_information": {
-   "date": "2026-04-01",
-   "raw": 3784.86,
-   "display": "5.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3716.74,
+   "display": "0.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_finance": {
-   "date": "2026-04-01",
-   "raw": 4800.76,
-   "display": "4.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 4123.18,
+   "display": "4.1% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_real_estate": {
-   "date": "2026-04-01",
-   "raw": 2669.81,
-   "display": "7.8% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2474.44,
+   "display": "2.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_professional": {
-   "date": "2026-04-01",
-   "raw": 3092.75,
-   "display": "1.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3124.93,
+   "display": "4.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_administrative": {
-   "date": "2026-04-01",
-   "raw": 1729.67,
-   "display": "6.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1705.99,
+   "display": "3.6% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_public_admin": {
-   "date": "2026-04-01",
-   "raw": 3313.66,
-   "display": "8.4% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2714.12,
+   "display": "4.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_education": {
-   "date": "2026-04-01",
-   "raw": 2595.39,
-   "display": "9.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2492.4,
+   "display": "7.7% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_health": {
-   "date": "2026-04-01",
-   "raw": 2738.03,
-   "display": "4.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2344.51,
+   "display": "2.8% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_arts": {
-   "date": "2026-04-01",
-   "raw": 1674.55,
-   "display": "1.7% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1682.98,
+   "display": "2.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_other_services": {
-   "date": "2026-04-01",
-   "raw": 1822.58,
-   "display": "6.0% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1780.38,
+   "display": "6.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "ere_total": {
-   "date": "2026-09-01",
-   "raw": 6.703,
-   "display": "112.0k 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 7.756,
+   "display": "109.3k 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "ere_dismissals": {
-   "date": "2026-09-01",
-   "raw": 1.506,
-   "display": "42.3k 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 2.542,
+   "display": "41.8k 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "ere_suspensions": {
-   "date": "2026-09-01",
-   "raw": 3.653,
-   "display": "62.1k 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 4.795,
+   "display": "60.0k 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "ere_reductions": {
-   "date": "2026-09-01",
-   "raw": 1.544,
-   "display": "7.7k 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 0.419,
+   "display": "7.6k 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "trade_exp_total": {
@@ -5846,255 +5846,255 @@
    "flash": false
   },
   "pay_regular_mining": {
-   "date": "2026-04-01",
-   "raw": 3037.37,
-   "display": "3.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3012.86,
+   "display": "0.7% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_manufacturing": {
-   "date": "2026-04-01",
-   "raw": 2364.21,
-   "display": "3.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2366.22,
+   "display": "3.1% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_energy": {
-   "date": "2026-04-01",
-   "raw": 3930.61,
-   "display": "−5.1% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3970.53,
+   "display": "−0.6% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_water": {
-   "date": "2026-04-01",
-   "raw": 2132.53,
-   "display": "4.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2121.92,
+   "display": "3.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_construction": {
-   "date": "2026-04-01",
-   "raw": 2041.8,
-   "display": "4.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2048.2,
+   "display": "4.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_trade": {
-   "date": "2026-04-01",
-   "raw": 1871.13,
-   "display": "0.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1859.4,
+   "display": "2.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_transport": {
-   "date": "2026-04-01",
-   "raw": 2143.58,
-   "display": "2.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2173.87,
+   "display": "1.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_hospitality": {
-   "date": "2026-04-01",
-   "raw": 1378.02,
-   "display": "3.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1448.33,
+   "display": "3.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_information": {
-   "date": "2026-04-01",
-   "raw": 3301.07,
-   "display": "3.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3367.1,
+   "display": "3.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_finance": {
-   "date": "2026-04-01",
-   "raw": 3754.23,
-   "display": "3.9% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 3766.64,
+   "display": "4.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_real_estate": {
-   "date": "2026-04-01",
-   "raw": 2275.21,
-   "display": "5.9% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2255.1,
+   "display": "3.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_professional": {
-   "date": "2026-04-01",
-   "raw": 2691.76,
-   "display": "4.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2715.84,
+   "display": "4.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_administrative": {
-   "date": "2026-04-01",
-   "raw": 1567.83,
-   "display": "6.1% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1568.56,
+   "display": "3.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_public_admin": {
-   "date": "2026-04-01",
-   "raw": 2506.26,
-   "display": "3.8% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2542.98,
+   "display": "3.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_education": {
-   "date": "2026-04-01",
-   "raw": 2160.45,
-   "display": "8.7% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2336.21,
+   "display": "7.7% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_health": {
-   "date": "2026-04-01",
-   "raw": 2146.03,
-   "display": "4.0% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 2171.69,
+   "display": "4.1% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_arts": {
-   "date": "2026-04-01",
-   "raw": 1478.48,
-   "display": "1.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1563.25,
+   "display": "1.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_regular_other_services": {
-   "date": "2026-04-01",
-   "raw": 1670.17,
-   "display": "7.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 1685.78,
+   "display": "6.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_mining": {
-   "date": "2026-04-01",
-   "raw": 25.09,
-   "display": "2.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 25.2,
+   "display": "3.4% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_manufacturing": {
-   "date": "2026-04-01",
-   "raw": 20.17,
-   "display": "3.8% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 21.22,
+   "display": "3.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_energy": {
-   "date": "2026-04-01",
-   "raw": 38.43,
-   "display": "−10.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 36.05,
+   "display": "1.7% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_water": {
-   "date": "2026-04-01",
-   "raw": 19.95,
-   "display": "2.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 19.21,
+   "display": "−0.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_construction": {
-   "date": "2026-04-01",
-   "raw": 16.88,
-   "display": "5.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 16.31,
+   "display": "3.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_trade": {
-   "date": "2026-04-01",
-   "raw": 16.36,
-   "display": "2.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 16.09,
+   "display": "2.5% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_transport": {
-   "date": "2026-04-01",
-   "raw": 17.97,
-   "display": "3.0% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 18.5,
+   "display": "0.9% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_hospitality": {
-   "date": "2026-04-01",
-   "raw": 12.21,
-   "display": "4.3% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 12.37,
+   "display": "3.8% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_information": {
-   "date": "2026-04-01",
-   "raw": 26.06,
-   "display": "5.6% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 27.95,
+   "display": "0.4% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_finance": {
-   "date": "2026-04-01",
-   "raw": 34.22,
-   "display": "5.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 33.25,
+   "display": "3.8% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_real_estate": {
-   "date": "2026-04-01",
-   "raw": 19.11,
-   "display": "6.9% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 19.68,
+   "display": "2.1% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_professional": {
-   "date": "2026-04-01",
-   "raw": 21.98,
-   "display": "1.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 24.72,
+   "display": "4.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_administrative": {
-   "date": "2026-04-01",
-   "raw": 14.54,
-   "display": "7.1% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 14.92,
+   "display": "2.3% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_public_admin": {
-   "date": "2026-04-01",
-   "raw": 25.18,
-   "display": "9.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 22.08,
+   "display": "4.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_education": {
-   "date": "2026-04-01",
-   "raw": 23.09,
-   "display": "8.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 22.92,
+   "display": "2.1% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_health": {
-   "date": "2026-04-01",
-   "raw": 23.1,
-   "display": "5.2% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 21.55,
+   "display": "2.2% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_arts": {
-   "date": "2026-04-01",
-   "raw": 16.32,
-   "display": "2.5% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 15.77,
+   "display": "−0.1% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "pay_hour_other_services": {
-   "date": "2026-04-01",
-   "raw": 14.63,
-   "display": "5.4% y/y",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 15.22,
+   "display": "5.0% y/y",
+   "period": "Q3 2026",
    "flash": false
   },
   "gdp_growth_pl": {
@@ -6105,17 +6105,17 @@
    "flash": false
   },
   "hicp_pl": {
-   "date": "2026-10-01",
+   "date": "2026-11-01",
    "raw": 3.7,
    "display": "3.7%",
-   "period": "Oct 2026",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp_core_pl": {
-   "date": "2026-10-01",
-   "raw": 2.8,
-   "display": "2.8%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3.2,
+   "display": "3.2%",
+   "period": "Nov 2026",
    "flash": false
   },
   "unemployment_pl": {
@@ -6133,10 +6133,10 @@
    "flash": false
   },
   "policy_rate_pl": {
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "raw": 3.75,
    "display": "3.75%",
-   "period": "10 Dec 2026",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "gdp_level_de": {
@@ -6414,8 +6414,8 @@
   },
   "hicp_nl": {
    "date": "2026-11-01",
-   "raw": 3.0,
-   "display": "3.0%",
+   "raw": 2.9,
+   "display": "2.9%",
    "period": "Nov 2026",
    "flash": false
   },
@@ -6462,10 +6462,10 @@
    "flash": false
   },
   "policy_rate_jp": {
-   "date": "2026-12-10",
+   "date": "2026-12-15",
    "raw": 1.25,
    "display": "1.25%",
-   "period": "10 Dec 2026",
+   "period": "15 Dec 2026",
    "flash": false
   },
   "gdp_level_nl": {
@@ -8989,52 +8989,52 @@
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-15",
-   "raw": 1863.0,
-   "display": "1,863.00",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 1840.0,
+   "display": "1,840.00",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-15",
-   "raw": 1433.2,
-   "display": "1,433.2",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 1411.5,
+   "display": "1,411.5",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-15",
-   "raw": 3276.3,
-   "display": "3,276.3",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3241.8,
+   "display": "3,241.8",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-15",
-   "raw": 7400.9,
-   "display": "7,400.9",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 7334.4,
+   "display": "7,334.4",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-15",
-   "raw": 2655.4,
-   "display": "2,655.4",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 2627.9,
+   "display": "2,627.9",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-15",
-   "raw": 2002.8,
-   "display": "2,002.8",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 1970.6,
+   "display": "1,970.6",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-15",
-   "raw": 713.4,
-   "display": "713.4",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 708.1,
+   "display": "708.1",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -9571,8 +9571,8 @@
   },
   "gdppc_pps_es": {
    "date": "2025-01-01",
-   "raw": 92.0,
-   "display": "92",
+   "raw": 93.0,
+   "display": "93",
    "period": "2025",
    "flash": false
   },
@@ -20084,8 +20084,799 @@
    "page": "housing.html",
    "text": "Real house prices, Japan for Q4 2025 revised to 2.2% y/y, from 2.3% y/y.",
    "at": "2026-12-16T23:40:31+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies",
+   "page": "labour.html",
+   "text": "Job vacancies: 154.4k in Q3 2026, after 151.7k in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "wage_cost",
+   "page": "wages.html",
+   "text": "Wage cost per worker: 3.4% y/y in Q3 2026, after 4.0% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "wage_cost_ordinary",
+   "page": "wages.html",
+   "text": "Ordinary wage cost per worker: 3.5% y/y in Q3 2026, after 3.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "wage_cost_hour",
+   "page": "wages.html",
+   "text": "Wage cost per hour: 2.6% y/y in Q3 2026, after 4.7% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "labour_cost",
+   "page": "wages.html",
+   "text": "Total labour cost per worker: 3.5% y/y in Q3 2026, after 4.0% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "lci_wages",
+   "page": "wages.html",
+   "text": "Labour cost index, wages and salaries (SA): 3.4% y/y in Q3 2026, after 4.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "real_wage",
+   "page": "wages.html",
+   "text": "Real wage cost per worker: −0.8% y/y in Q3 2026, after 0.7% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_wmedian",
+   "page": "inflation.html",
+   "text": "Weighted median inflation (HICP): 3.2% in Nov 2026, after 3.1% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_trim10",
+   "page": "inflation.html",
+   "text": "Trimmed mean inflation, 10% (HICP): 3.4% in Nov 2026, after 3.8% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_trim30",
+   "page": "inflation.html",
+   "text": "Trimmed mean inflation, 30% (HICP): 3.1% in Nov 2026, after 3.2% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_share_above2",
+   "page": "inflation.html",
+   "text": "Share of the HICP basket with inflation above 2%: 66.1% in Nov 2026, after 66.9% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_share_above5",
+   "page": "inflation.html",
+   "text": "Share of the HICP basket with inflation above 5%: 18.8% in Nov 2026, after 19.1% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_wmedian_euro_area",
+   "page": "inflation.html",
+   "text": "Weighted median inflation, euro area (HICP): 2.6% in Nov 2026, after 2.7% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_trim30_euro_area",
+   "page": "inflation.html",
+   "text": "Trimmed mean inflation, 30%, euro area (HICP): 2.4% in Nov 2026, after 2.5% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "hicp_fr",
+   "page": "international.html",
+   "text": "HICP inflation, France for Nov 2026 revised to 3.1%, from 3.2%.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "hicp_nl",
+   "page": "international.html",
+   "text": "HICP inflation, Netherlands for Nov 2026 revised to 2.9%, from 3.0%.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_pl",
+   "page": "international.html",
+   "text": "HICP inflation, Poland: 3.7% in Nov 2026, after 3.7% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hicp_core_pl",
+   "page": "international.html",
+   "text": "Core HICP inflation, Poland: 3.2% in Nov 2026, after 2.8% in Oct 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "policy_rate_ca",
+   "page": "international.html",
+   "text": "Policy rate, Canada: +25 bp since the last update, to 2.75%.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdppc_pps_es",
+   "page": "gdp.html",
+   "text": "GDP per head in purchasing power, Spain (EU = 100) for 2025 revised to 93, from 92.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_etcl",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month: 127.7 hours 4-qtr avg. in Q3 2026, after 127.5 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_sick",
+   "page": "labour.html",
+   "text": "Hours lost to sick leave per worker a month: 8.4 hours 4-qtr avg. in Q3 2026, after 8.3 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_overtime",
+   "page": "labour.html",
+   "text": "Overtime hours per worker a month: 0.8 hours 4-qtr avg. in Q3 2026, after 0.8 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_mining",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, mining and quarrying: 140.0 hours 4-qtr avg. in Q3 2026, after 140.8 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_manufacturing",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, manufacturing: 136.6 hours 4-qtr avg. in Q3 2026, after 136.9 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_energy",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, electricity and gas: 135.9 hours 4-qtr avg. in Q3 2026, after 135.7 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_water",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, water and waste: 127.6 hours 4-qtr avg. in Q3 2026, after 127.1 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_construction",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, construction: 141.9 hours 4-qtr avg. in Q3 2026, after 141.5 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_trade",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, wholesale and retail trade: 131.7 hours 4-qtr avg. in Q3 2026, after 131.5 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_transport",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, transport and storage: 135.2 hours 4-qtr avg. in Q3 2026, after 134.9 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_hospitality",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, accommodation and food services: 120.0 hours 4-qtr avg. in Q3 2026, after 120.0 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_information",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, information and communication: 142.3 hours 4-qtr avg. in Q3 2026, after 142.2 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_finance",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, finance and insurance: 136.2 hours 4-qtr avg. in Q3 2026, after 136.1 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_real_estate",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, real estate: 136.0 hours 4-qtr avg. in Q3 2026, after 135.8 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_professional",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, professional, scientific and technical: 137.2 hours 4-qtr avg. in Q3 2026, after 137.1 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_administrative",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, administrative and support services: 117.5 hours 4-qtr avg. in Q3 2026, after 117.1 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_public_admin",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, public administration and defence: 130.0 hours 4-qtr avg. in Q3 2026, after 130.0 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_education",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, education: 111.9 hours 4-qtr avg. in Q3 2026, after 110.5 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_health",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, health and social work: 116.9 hours 4-qtr avg. in Q3 2026, after 116.8 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_arts",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, arts, entertainment and recreation: 103.0 hours 4-qtr avg. in Q3 2026, after 102.3 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hours_other_services",
+   "page": "labour.html",
+   "text": "Hours worked per worker a month, other services: 122.4 hours 4-qtr avg. in Q3 2026, after 122.0 hours 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_manufacturing",
+   "page": "labour.html",
+   "text": "Job vacancies, manufacturing: 10.6k 4-qtr avg. in Q3 2026, after 10.9k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_construction",
+   "page": "labour.html",
+   "text": "Job vacancies, construction: 8.1k 4-qtr avg. in Q3 2026, after 7.5k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_trade",
+   "page": "labour.html",
+   "text": "Job vacancies, wholesale and retail trade: 15.7k 4-qtr avg. in Q3 2026, after 14.9k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_transport",
+   "page": "labour.html",
+   "text": "Job vacancies, transport and storage: 6.4k 4-qtr avg. in Q3 2026, after 6.2k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_hospitality",
+   "page": "labour.html",
+   "text": "Job vacancies, accommodation and food services: 10.2k 4-qtr avg. in Q3 2026, after 9.5k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_information",
+   "page": "labour.html",
+   "text": "Job vacancies, information and communication: 6.2k 4-qtr avg. in Q3 2026, after 6.8k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_finance",
+   "page": "labour.html",
+   "text": "Job vacancies, finance and insurance: 1.8k 4-qtr avg. in Q3 2026, after 1.9k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_professional",
+   "page": "labour.html",
+   "text": "Job vacancies, professional, scientific and technical: 8.9k 4-qtr avg. in Q3 2026, after 9.7k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_administrative",
+   "page": "labour.html",
+   "text": "Job vacancies, administrative and support services: 11.0k 4-qtr avg. in Q3 2026, after 10.6k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_public_admin",
+   "page": "labour.html",
+   "text": "Job vacancies, public administration and defence: 52.5k 4-qtr avg. in Q3 2026, after 52.5k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_education",
+   "page": "labour.html",
+   "text": "Job vacancies, education: 5.4k 4-qtr avg. in Q3 2026, after 5.0k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_health",
+   "page": "labour.html",
+   "text": "Job vacancies, health and social work: 12.6k 4-qtr avg. in Q3 2026, after 13.4k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_arts",
+   "page": "labour.html",
+   "text": "Job vacancies, arts, entertainment and recreation: 2.4k 4-qtr avg. in Q3 2026, after 2.3k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "vacancies_other_services",
+   "page": "labour.html",
+   "text": "Job vacancies, other services: 1.7k 4-qtr avg. in Q3 2026, after 1.8k 4-qtr avg. in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_mining",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, mining and quarrying: 1.1% y/y in Q3 2026, after 1.1% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_manufacturing",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, manufacturing: 3.2% y/y in Q3 2026, after 3.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_energy",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, electricity and gas: 2.3% y/y in Q3 2026, after −10.1% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_water",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, water and waste: 0.9% y/y in Q3 2026, after 2.4% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_construction",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, construction: 4.3% y/y in Q3 2026, after 4.8% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_trade",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, wholesale and retail trade: 3.2% y/y in Q3 2026, after 1.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_transport",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, transport and storage: 2.0% y/y in Q3 2026, after 2.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hospitality",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, accommodation and food services: 3.8% y/y in Q3 2026, after 3.4% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_information",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, information and communication: 0.9% y/y in Q3 2026, after 5.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_finance",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, finance and insurance: 4.1% y/y in Q3 2026, after 4.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_real_estate",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, real estate: 2.5% y/y in Q3 2026, after 7.8% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_professional",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, professional, scientific and technical: 4.2% y/y in Q3 2026, after 1.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_administrative",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, administrative and support services: 3.6% y/y in Q3 2026, after 6.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_public_admin",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, public administration and defence: 4.2% y/y in Q3 2026, after 8.4% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_education",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, education: 7.7% y/y in Q3 2026, after 9.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_health",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, health and social work: 2.8% y/y in Q3 2026, after 4.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_arts",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, arts, entertainment and recreation: 2.2% y/y in Q3 2026, after 1.7% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_other_services",
+   "page": "wages.html",
+   "text": "Wage cost per worker a month, other services: 6.5% y/y in Q3 2026, after 6.0% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_mining",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, mining and quarrying: 0.7% y/y in Q3 2026, after 3.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_manufacturing",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, manufacturing: 3.1% y/y in Q3 2026, after 3.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_energy",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, electricity and gas: −0.6% y/y in Q3 2026, after −5.1% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_water",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, water and waste: 3.9% y/y in Q3 2026, after 4.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_construction",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, construction: 4.0% y/y in Q3 2026, after 4.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_trade",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, wholesale and retail trade: 2.3% y/y in Q3 2026, after 0.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_transport",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, transport and storage: 1.9% y/y in Q3 2026, after 2.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_hospitality",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, accommodation and food services: 3.9% y/y in Q3 2026, after 3.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_information",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, information and communication: 3.2% y/y in Q3 2026, after 3.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_finance",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, finance and insurance: 4.3% y/y in Q3 2026, after 3.9% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_real_estate",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, real estate: 3.5% y/y in Q3 2026, after 5.9% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_professional",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, professional, scientific and technical: 4.0% y/y in Q3 2026, after 4.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_administrative",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, administrative and support services: 3.3% y/y in Q3 2026, after 6.1% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_public_admin",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, public administration and defence: 3.9% y/y in Q3 2026, after 3.8% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_education",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, education: 7.7% y/y in Q3 2026, after 8.7% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_health",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, health and social work: 4.1% y/y in Q3 2026, after 4.0% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_arts",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, arts, entertainment and recreation: 1.9% y/y in Q3 2026, after 1.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_regular_other_services",
+   "page": "wages.html",
+   "text": "Regular pay per worker a month, other services: 6.3% y/y in Q3 2026, after 7.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_mining",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, mining and quarrying: 3.4% y/y in Q3 2026, after 2.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_manufacturing",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, manufacturing: 3.9% y/y in Q3 2026, after 3.8% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_energy",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, electricity and gas: 1.7% y/y in Q3 2026, after −10.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_water",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, water and waste: −0.5% y/y in Q3 2026, after 2.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_construction",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, construction: 3.0% y/y in Q3 2026, after 5.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_trade",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, wholesale and retail trade: 2.5% y/y in Q3 2026, after 2.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_transport",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, transport and storage: 0.9% y/y in Q3 2026, after 3.0% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_hospitality",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, accommodation and food services: 3.8% y/y in Q3 2026, after 4.3% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_information",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, information and communication: 0.4% y/y in Q3 2026, after 5.6% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_finance",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, finance and insurance: 3.8% y/y in Q3 2026, after 5.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_real_estate",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, real estate: 2.1% y/y in Q3 2026, after 6.9% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_professional",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, professional, scientific and technical: 4.0% y/y in Q3 2026, after 1.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_administrative",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, administrative and support services: 2.3% y/y in Q3 2026, after 7.1% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_public_admin",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, public administration and defence: 4.0% y/y in Q3 2026, after 9.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_education",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, education: 2.1% y/y in Q3 2026, after 8.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_health",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, health and social work: 2.2% y/y in Q3 2026, after 5.2% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_arts",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, arts, entertainment and recreation: −0.1% y/y in Q3 2026, after 2.5% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "pay_hour_other_services",
+   "page": "wages.html",
+   "text": "Wage cost per hour worked, other services: 5.0% y/y in Q3 2026, after 5.4% y/y in Q2 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ere_total",
+   "page": "labour.html",
+   "text": "Workers affected by collective dismissals and temporary layoffs: 109.3k 12-mo total in Oct 2026, after 112.0k 12-mo total in Sep 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ere_dismissals",
+   "page": "labour.html",
+   "text": "Workers affected by collective dismissals: 41.8k 12-mo total in Oct 2026, after 42.3k 12-mo total in Sep 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ere_suspensions",
+   "page": "labour.html",
+   "text": "Workers affected by contract suspensions (ERTE): 60.0k 12-mo total in Oct 2026, after 62.1k 12-mo total in Sep 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ere_reductions",
+   "page": "labour.html",
+   "text": "Workers affected by cuts in working hours (ERTE): 7.6k 12-mo total in Oct 2026, after 7.7k 12-mo total in Sep 2026.",
+   "at": "2026-12-17T15:52:50+00:00"
   }
  ],
- "updated_at": "2026-12-16T23:40:31+00:00",
+ "updated_at": "2026-12-17T15:52:50+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
