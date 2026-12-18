@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-17",
-   "raw": 198.6960417,
-   "display": "199 €/MWh",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 173.6707292,
+   "display": "174 €/MWh",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-16",
-   "raw": 828.227199,
-   "display": "828.2 GWh",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 832.928979,
+   "display": "832.9 GWh",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -568,24 +568,24 @@
    "flash": false
   },
   "mortgages_homes": {
-   "date": "2026-09-01",
-   "raw": 46469.0,
-   "display": "2.3% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 41626.0,
+   "display": "−19.6% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "mortgage_lending_homes": {
-   "date": "2026-09-01",
-   "raw": 8287.835,
-   "display": "6.1% y/y",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 7371.656,
+   "display": "−15.9% y/y",
+   "period": "Oct 2026",
    "flash": false
   },
   "average_mortgage": {
-   "date": "2026-09-01",
-   "raw": 178351.912,
-   "display": "€178,352",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 177092.5864,
+   "display": "€177,093",
+   "period": "Oct 2026",
    "flash": false
   },
   "home_permits": {
@@ -652,220 +652,220 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "17 Dec 2026",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "17 Dec 2026",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "raw": 2.9,
+   "display": "2.90%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "estr": {
+   "date": "2026-12-17",
+   "raw": 2.443,
+   "display": "2.443%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_3m": {
+   "date": "2026-12-17",
+   "raw": 2.910476833,
+   "display": "2.91%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_6m": {
+   "date": "2026-12-17",
+   "raw": 3.021881567,
+   "display": "3.02%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_9m": {
+   "date": "2026-12-17",
+   "raw": 3.053550823,
+   "display": "3.05%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_1y": {
+   "date": "2026-12-17",
+   "raw": 3.041520502,
+   "display": "3.04%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_2y": {
+   "date": "2026-12-17",
+   "raw": 2.904853625,
    "display": "2.90%",
    "period": "17 Dec 2026",
    "flash": false
   },
-  "estr": {
-   "date": "2026-12-16",
-   "raw": 2.443,
-   "display": "2.443%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_3m": {
-   "date": "2026-12-16",
-   "raw": 2.864758172,
-   "display": "2.86%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_6m": {
-   "date": "2026-12-16",
-   "raw": 2.953121374,
-   "display": "2.95%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_9m": {
-   "date": "2026-12-16",
-   "raw": 2.959015256,
-   "display": "2.96%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_1y": {
-   "date": "2026-12-16",
-   "raw": 2.925632093,
-   "display": "2.93%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_2y": {
-   "date": "2026-12-16",
-   "raw": 2.769983026,
-   "display": "2.77%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
   "aaa_fwd_3y": {
-   "date": "2026-12-16",
-   "raw": 2.783372566,
-   "display": "2.78%",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 2.881848394,
+   "display": "2.88%",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "euribor_3m": {
-   "date": "2026-12-16",
-   "raw": 2.951,
-   "display": "2.951%",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 2.932,
+   "display": "2.932%",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "euribor_12m": {
-   "date": "2026-12-16",
-   "raw": 3.323,
-   "display": "3.323%",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 3.331,
+   "display": "3.331%",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "es_12m_bill": {
-   "date": "2026-12-15",
-   "raw": 3.019,
-   "display": "3.02%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3.013,
+   "display": "3.01%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "es_3y": {
-   "date": "2026-12-15",
-   "raw": 3.128,
+   "date": "2026-12-16",
+   "raw": 3.129,
    "display": "3.13%",
-   "period": "15 Dec 2026",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-12-15",
-   "raw": 3.276,
-   "display": "3.28%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3.213,
+   "display": "3.21%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-12-15",
-   "raw": 3.654,
-   "display": "3.65%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3.641,
+   "display": "3.64%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-12-15",
-   "raw": 3.98,
-   "display": "3.98%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 3.942,
+   "display": "3.94%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-12-15",
-   "raw": 4.282,
-   "display": "4.28%",
-   "period": "15 Dec 2026",
+   "date": "2026-12-16",
+   "raw": 4.273,
+   "display": "4.27%",
+   "period": "16 Dec 2026",
    "flash": false
   },
   "de_10y": {
+   "date": "2026-12-18",
+   "raw": 3.25,
+   "display": "3.25%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "aaa_1y": {
    "date": "2026-12-17",
-   "raw": 3.21,
+   "raw": 2.967275427,
+   "display": "2.97%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_3y": {
+   "date": "2026-12-17",
+   "raw": 2.939951064,
+   "display": "2.94%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_5y": {
+   "date": "2026-12-17",
+   "raw": 2.957871167,
+   "display": "2.96%",
+   "period": "17 Dec 2026",
+   "flash": false
+  },
+  "aaa_10y": {
+   "date": "2026-12-17",
+   "raw": 3.21392501,
    "display": "3.21%",
    "period": "17 Dec 2026",
    "flash": false
   },
-  "aaa_1y": {
-   "date": "2026-12-16",
-   "raw": 2.896065513,
-   "display": "2.90%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_3y": {
-   "date": "2026-12-16",
-   "raw": 2.832362755,
-   "display": "2.83%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_5y": {
-   "date": "2026-12-16",
-   "raw": 2.8671269,
-   "display": "2.87%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
-  "aaa_10y": {
-   "date": "2026-12-16",
-   "raw": 3.15237353,
-   "display": "3.15%",
-   "period": "16 Dec 2026",
-   "flash": false
-  },
   "aaa_15y": {
-   "date": "2026-12-16",
-   "raw": 3.381680958,
-   "display": "3.38%",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 3.434674073,
+   "display": "3.43%",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-16",
-   "raw": 3.558448643,
-   "display": "3.56%",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 3.601849754,
+   "display": "3.60%",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "raw": 54.8,
    "display": "55 bp",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-16",
-   "raw": 18644.0,
-   "display": "18,644",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 18838.0,
+   "display": "18,838",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-17",
-   "raw": 1.0711,
-   "display": "1.0711",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 1.0704,
+   "display": "1.0704",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-17",
-   "raw": 0.83848,
-   "display": "0.8385",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 0.83648,
+   "display": "0.8365",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-17",
-   "raw": 0.9302,
-   "display": "0.9302",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 0.9293,
+   "display": "0.9293",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-17",
-   "raw": 172.65,
-   "display": "172.65",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 172.87,
+   "display": "172.87",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -1688,17 +1688,17 @@
    "flash": false
   },
   "ciss_es": {
-   "date": "2026-12-16",
-   "raw": 0.007259816936,
+   "date": "2026-12-17",
+   "raw": 0.006803425205,
    "display": "0.007",
-   "period": "16 Dec 2026",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "ciss_ea": {
-   "date": "2026-12-16",
-   "raw": 0.009719486086,
-   "display": "0.010",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 0.0153345625,
+   "display": "0.015",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "npl_ratio": {
@@ -1892,22 +1892,22 @@
   },
   "fc_bde_inflation": {
    "date": "2027-01-01",
-   "raw": 3.7,
-   "display": "3.7%",
+   "raw": 3.2,
+   "display": "3.2%",
    "period": "2027",
    "flash": false
   },
   "fc_bde_unemployment": {
    "date": "2027-01-01",
-   "raw": 9.7,
-   "display": "9.7%",
+   "raw": 10.1,
+   "display": "10.1%",
    "period": "2027",
    "flash": false
   },
   "fc_bde_balance": {
    "date": "2027-01-01",
-   "raw": -2.2,
-   "display": "−2.2% of GDP",
+   "raw": -2.3,
+   "display": "−2.3% of GDP",
    "period": "2027",
    "flash": false
   },
@@ -6427,10 +6427,10 @@
    "flash": false
   },
   "unemployment_nl": {
-   "date": "2026-10-01",
-   "raw": 4.0,
-   "display": "4.0%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 4.2,
+   "display": "4.2%",
+   "period": "Nov 2026",
    "flash": false
   },
   "bond10_nl": {
@@ -7596,31 +7596,31 @@
    "flash": false
   },
   "home_starts": {
-   "date": "2026-06-01",
-   "raw": 16367.0,
-   "display": "149,516 homes 12-mo total",
-   "period": "Jun 2026",
+   "date": "2026-09-01",
+   "raw": 13069.0,
+   "display": "161,930 homes 12-mo total",
+   "period": "Sep 2026",
    "flash": false
   },
   "home_starts_free": {
-   "date": "2026-06-01",
-   "raw": 10369.0,
-   "display": "128,301 homes 12-mo total",
-   "period": "Jun 2026",
+   "date": "2026-09-01",
+   "raw": 10458.0,
+   "display": "137,571 homes 12-mo total",
+   "period": "Sep 2026",
    "flash": false
   },
   "home_starts_protected": {
-   "date": "2026-06-01",
-   "raw": 5998.0,
-   "display": "21,215 homes 12-mo total",
-   "period": "Jun 2026",
+   "date": "2026-09-01",
+   "raw": 2611.0,
+   "display": "24,359 homes 12-mo total",
+   "period": "Sep 2026",
    "flash": false
   },
   "protected_share": {
-   "date": "2026-06-01",
-   "raw": 14.19,
-   "display": "14.2%",
-   "period": "Jun 2026",
+   "date": "2026-09-01",
+   "raw": 15.04,
+   "display": "15.0%",
+   "period": "Sep 2026",
    "flash": false
   },
   "households": {
@@ -7638,38 +7638,38 @@
    "flash": false
   },
   "home_sales_new": {
-   "date": "2026-09-01",
-   "raw": 12145.0,
-   "display": "150,858 homes 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 11665.0,
+   "display": "148,349 homes 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "home_sales_used": {
-   "date": "2026-09-01",
-   "raw": 42403.0,
-   "display": "541,321 homes 12-mo total",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 40507.0,
+   "display": "528,780 homes 12-mo total",
+   "period": "Oct 2026",
    "flash": false
   },
   "notary_sales": {
-   "date": "2026-04-01",
-   "raw": 182637.0,
-   "display": "724,863 homes 4-qtr total",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 155450.0,
+   "display": "708,619 homes 4-qtr total",
+   "period": "Q3 2026",
    "flash": false
   },
   "notary_sales_new": {
-   "date": "2026-04-01",
-   "raw": 19440.0,
-   "display": "70,551 homes 4-qtr total",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 17191.0,
+   "display": "72,436 homes 4-qtr total",
+   "period": "Q3 2026",
    "flash": false
   },
   "notary_sales_used": {
-   "date": "2026-04-01",
-   "raw": 163197.0,
-   "display": "654,312 homes 4-qtr total",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 138259.0,
+   "display": "636,183 homes 4-qtr total",
+   "period": "Q3 2026",
    "flash": false
   },
   "mortgage_ltv": {
@@ -7708,17 +7708,17 @@
    "flash": false
   },
   "property_credit_gdp": {
-   "date": "2026-04-01",
-   "raw": 28.48,
-   "display": "28.5% of GDP",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 28.24,
+   "display": "28.2% of GDP",
+   "period": "Q3 2026",
    "flash": false
   },
   "developer_credit_gdp": {
-   "date": "2026-04-01",
+   "date": "2026-07-01",
    "raw": 5.59,
    "display": "5.6% of GDP",
-   "period": "Q2 2026",
+   "period": "Q3 2026",
    "flash": false
   },
   "housing_wealth": {
@@ -8968,73 +8968,73 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "17 Dec 2026",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "17 Dec 2026",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-17",
-   "raw": 7.64844273,
+   "date": "2026-12-18",
+   "raw": 7.645704879,
    "display": "7.65 years",
-   "period": "17 Dec 2026",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-16",
-   "raw": 1840.0,
-   "display": "1,840.00",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 1861.0,
+   "display": "1,861.00",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-16",
-   "raw": 1411.5,
-   "display": "1,411.5",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 1435.0,
+   "display": "1,435.0",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-16",
-   "raw": 3241.8,
-   "display": "3,241.8",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 3281.7,
+   "display": "3,281.7",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-16",
-   "raw": 7334.4,
-   "display": "7,334.4",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 7378.1,
+   "display": "7,378.1",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-16",
-   "raw": 2627.9,
-   "display": "2,627.9",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 2633.3,
+   "display": "2,633.3",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-16",
-   "raw": 1970.6,
-   "display": "1,970.6",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 1959.4,
+   "display": "1,959.4",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-16",
-   "raw": 708.1,
-   "display": "708.1",
-   "period": "16 Dec 2026",
+   "date": "2026-12-17",
+   "raw": 714.5,
+   "display": "714.5",
+   "period": "17 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -20924,8 +20924,162 @@
    "page": "housing.html",
    "text": "House price to income ratio, Canada for Q3 2026 revised to 137.7, from 138.4.",
    "at": "2026-12-17T21:40:14+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): −12.6% since the last update, to 174 €/MWh.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "mortgages_homes",
+   "page": "housing.html",
+   "text": "Mortgages on homes: −19.6% y/y in Oct 2026, after 2.3% y/y in Sep 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "mortgage_lending_homes",
+   "page": "housing.html",
+   "text": "Mortgage lending on homes: −15.9% y/y in Oct 2026, after 6.1% y/y in Sep 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "average_mortgage",
+   "page": "housing.html",
+   "text": "Average mortgage on a home: €177,093 in Oct 2026, after €178,352 in Sep 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "aaa_fwd_1y",
+   "page": "ecb.html",
+   "text": "Euro area AAA forward rate, 1 year ahead: +12 bp since the last update, to 3.04%.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "aaa_fwd_2y",
+   "page": "ecb.html",
+   "text": "Euro area AAA forward rate, 2 years ahead: +13 bp since the last update, to 2.90%.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "aaa_3y",
+   "page": "financial.html",
+   "text": "Euro area AAA 3-year yield: +11 bp since the last update, to 2.94%.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_nl",
+   "page": "international.html",
+   "text": "Unemployment rate, Netherlands: 4.2% in Nov 2026, after 4.0% in Oct 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "home_starts",
+   "page": "housing.html",
+   "text": "Homes started: 161,930 homes 12-mo total in Sep 2026, after 149,516 homes 12-mo total in Jun 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "home_starts_free",
+   "page": "housing.html",
+   "text": "Homes started, free-market: 137,571 homes 12-mo total in Sep 2026, after 128,301 homes 12-mo total in Jun 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "home_starts_protected",
+   "page": "housing.html",
+   "text": "Homes started, protected: 24,359 homes 12-mo total in Sep 2026, after 21,215 homes 12-mo total in Jun 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "protected_share",
+   "page": "housing.html",
+   "text": "Protected homes, share of homes started: 15.0% in Sep 2026, after 14.2% in Jun 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "home_sales_new",
+   "page": "housing.html",
+   "text": "Home sales, new homes: 148,349 homes 12-mo total in Oct 2026, after 150,858 homes 12-mo total in Sep 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "home_sales_used",
+   "page": "housing.html",
+   "text": "Home sales, second-hand homes: 528,780 homes 12-mo total in Oct 2026, after 541,321 homes 12-mo total in Sep 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "notary_sales",
+   "page": "housing.html",
+   "text": "Home sales before notaries: 708,619 homes 4-qtr total in Q3 2026, after 724,863 homes 4-qtr total in Q2 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "notary_sales_new",
+   "page": "housing.html",
+   "text": "Home sales before notaries, new homes: 72,436 homes 4-qtr total in Q3 2026, after 70,551 homes 4-qtr total in Q2 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "notary_sales_used",
+   "page": "housing.html",
+   "text": "Home sales before notaries, second-hand homes: 636,183 homes 4-qtr total in Q3 2026, after 654,312 homes 4-qtr total in Q2 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "property_credit_gdp",
+   "page": "housing.html",
+   "text": "Credit secured on property, % of GDP: 28.2% of GDP in Q3 2026, after 28.5% of GDP in Q2 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "developer_credit_gdp",
+   "page": "housing.html",
+   "text": "Property-secured credit to builders and developers, % of GDP: 5.6% of GDP in Q3 2026, after 5.6% of GDP in Q2 2026.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "fc_bde_inflation",
+   "page": "analysis.html",
+   "text": "Banco de España projection, inflation for 2027 revised to 3.2%, from 3.7%.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "fc_bde_unemployment",
+   "page": "analysis.html",
+   "text": "Banco de España projection, unemployment rate for 2027 revised to 10.1%, from 9.7%.",
+   "at": "2026-12-18T15:49:46+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "fc_bde_balance",
+   "page": "analysis.html",
+   "text": "Banco de España projection, government budget balance for 2027 revised to −2.3% of GDP, from −2.2% of GDP.",
+   "at": "2026-12-18T15:49:46+00:00"
   }
  ],
- "updated_at": "2026-12-17T21:40:14+00:00",
+ "updated_at": "2026-12-18T15:49:46+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
