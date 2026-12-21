@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-21",
-   "raw": 145.776875,
-   "display": "146 €/MWh",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 116.9539583,
+   "display": "117 €/MWh",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-20",
-   "raw": 661.279821,
-   "display": "661.3 GWh",
-   "period": "20 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 766.435676,
+   "display": "766.4 GWh",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -799,10 +799,10 @@
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-17",
-   "raw": 2.957871167,
-   "display": "2.96%",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 2.971437191,
+   "display": "2.97%",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
@@ -813,10 +813,10 @@
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-17",
-   "raw": 3.434674073,
-   "display": "3.43%",
-   "period": "17 Dec 2026",
+   "date": "2026-12-18",
+   "raw": 3.458632884,
+   "display": "3.46%",
+   "period": "18 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
@@ -855,10 +855,10 @@
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-18",
-   "raw": 0.9293,
-   "display": "0.9293",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 0.9277,
+   "display": "0.9277",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "eurjpy": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "21 Dec 2026",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "21 Dec 2026",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-21",
-   "raw": 7.637491327,
-   "display": "7.64 years",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 7.634753476,
+   "display": "7.63 years",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -21610,8 +21610,22 @@
    "page": "housing.html",
    "text": "House price to income ratio, Canada for Q3 2026 revised to 137.7, from 138.4.",
    "at": "2026-12-21T19:04:11+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): −19.8% since the last update, to 117 €/MWh.",
+   "at": "2026-12-21T23:54:07+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_demand",
+   "page": "activity.html",
+   "text": "Electricity demand: +15.9% since the last update, to 766.4 GWh.",
+   "at": "2026-12-21T23:54:07+00:00"
   }
  ],
- "updated_at": "2026-12-21T19:04:11+00:00",
+ "updated_at": "2026-12-21T23:54:07+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
