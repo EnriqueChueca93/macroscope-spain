@@ -1,14 +1,14 @@
 {
  "latest": {
-  "fingerprint": "6b4f4ef6660b",
+  "fingerprint": "a96e8094cf27",
   "as_of": {
-   "letras": "2026-12-04",
-   "bonds": "2026-11-30"
+   "letras": "2026-12-11",
+   "bonds": "2026-12-15"
   },
   "checked_by": "AI check (Claude)",
-  "checked_at": "2026-12-04",
+  "checked_at": "2026-12-20",
   "checked_against": "the Tesoro's page",
-  "note": "All 79 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 67 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (82,248.6 and 1,451,208.2 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 28 Nov: the Letra due 4 Dec 2026 matured, a new one due 10 Dec 2027 was issued and another grew, and the 8 inflation-linked bonds were revalued at month end."
+  "note": "All 79 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 67 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (84,642.2 and 1,455,293.6 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 4 Dec, two Letras and three bonds (one inflation-linked) grew with new issues."
  },
  "history": [
   {
@@ -76,6 +76,17 @@
    "checked_at": "2026-12-04",
    "checked_against": "the Tesoro's page",
    "note": "All 79 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 67 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (82,248.6 and 1,451,208.2 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 28 Nov: the Letra due 4 Dec 2026 matured, a new one due 10 Dec 2027 was issued and another grew, and the 8 inflation-linked bonds were revalued at month end."
+  },
+  {
+   "fingerprint": "a96e8094cf27",
+   "as_of": {
+    "letras": "2026-12-11",
+    "bonds": "2026-12-15"
+   },
+   "checked_by": "AI check (Claude)",
+   "checked_at": "2026-12-20",
+   "checked_against": "the Tesoro's page",
+   "note": "All 79 securities re-read independently from the page: the 12 Letras (maturity, amount) and the 67 Bonos and Obligaciones (type, coupon, maturity, amount, inflation-linked and green flags); totals (84,642.2 and 1,455,293.6 million euros) and each indexed amount (face value times coefficient) agree. Since the edition checked on 4 Dec, two Letras and three bonds (one inflation-linked) grew with new issues."
   }
  ]
 }

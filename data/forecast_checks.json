@@ -21,25 +21,25 @@
   "checked_against": "AIReF's own report on the 2027 budgets of 4 Nov 2026: its macro table (Recuadro 1, Cuadro RE_1.1, 'AIReF oct-26') for GDP, CPI and unemployment, and page 25 for the deficit; all eight figures agree, as does the FUNCAS Panel's row for AIReF"
  },
  "bde": {
-  "fingerprint": "15db2e861654",
-  "published": "2026-10-09",
+  "fingerprint": "e329b95cab3d",
+  "published": "2026-12-18",
   "checked_by": "AI check (Claude)",
-  "checked_at": "2026-11-01 05:11",
+  "checked_at": "2026-12-21 02:34",
   "values": {
    "2026": {
     "gdp": 2.6,
-    "inflation": 3.9,
-    "unemployment": 10.0,
-    "balance": -2.6
+    "inflation": 3.8,
+    "unemployment": 10.2,
+    "balance": -2.7
    },
    "2027": {
     "gdp": 2.2,
-    "inflation": 3.7,
-    "unemployment": 9.7,
-    "balance": -2.2
+    "inflation": 3.2,
+    "unemployment": 10.1,
+    "balance": -2.3
    }
   },
-  "checked_against": "the projections table on the bank's report page of 9 Oct 2026, read separately"
+  "checked_against": "the projections table on the bank's report page of 18 Dec 2026, read separately: GDP, HICP, unemployment and the general government balance for 2026 and 2027 all agree, and its listed revisions match the October figures checked before"
  },
  "ec": {
   "fingerprint": "d08ac18d8f0f",
