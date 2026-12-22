@@ -450,8 +450,8 @@
   },
   "electricity_demand": {
    "date": "2026-12-21",
-   "raw": 766.435676,
-   "display": "766.4 GWh",
+   "raw": 789.788106,
+   "display": "789.8 GWh",
    "period": "21 Dec 2026",
    "flash": false
   },
@@ -652,45 +652,45 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "raw": 2.5,
    "display": "2.50%",
-   "period": "21 Dec 2026",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "raw": 2.65,
    "display": "2.65%",
-   "period": "21 Dec 2026",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "21 Dec 2026",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "estr": {
-   "date": "2026-12-18",
-   "raw": 2.447,
-   "display": "2.447%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 2.445,
+   "display": "2.445%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-12-18",
-   "raw": 2.888959619,
+   "date": "2026-12-21",
+   "raw": 2.894134641,
    "display": "2.89%",
-   "period": "18 Dec 2026",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-12-18",
-   "raw": 3.010165069,
+   "date": "2026-12-21",
+   "raw": 3.005541294,
    "display": "3.01%",
-   "period": "18 Dec 2026",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
@@ -708,10 +708,10 @@
    "flash": false
   },
   "aaa_fwd_2y": {
-   "date": "2026-12-18",
-   "raw": 2.923133283,
-   "display": "2.92%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 2.95573929,
+   "display": "2.96%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3y": {
@@ -722,94 +722,94 @@
    "flash": false
   },
   "euribor_3m": {
-   "date": "2026-12-18",
-   "raw": 2.931,
-   "display": "2.931%",
-   "period": "18 Dec 2026",
-   "flash": false
-  },
-  "euribor_12m": {
-   "date": "2026-12-18",
-   "raw": 3.348,
-   "display": "3.348%",
-   "period": "18 Dec 2026",
-   "flash": false
-  },
-  "es_12m_bill": {
-   "date": "2026-12-17",
-   "raw": 3.007,
-   "display": "3.01%",
-   "period": "17 Dec 2026",
-   "flash": false
-  },
-  "es_3y": {
-   "date": "2026-12-17",
-   "raw": 3.101,
-   "display": "3.10%",
-   "period": "17 Dec 2026",
-   "flash": false
-  },
-  "es_5y": {
-   "date": "2026-12-17",
-   "raw": 3.186,
-   "display": "3.19%",
-   "period": "17 Dec 2026",
-   "flash": false
-  },
-  "es_10y": {
-   "date": "2026-12-17",
-   "raw": 3.661,
-   "display": "3.66%",
-   "period": "17 Dec 2026",
-   "flash": false
-  },
-  "es_15y": {
-   "date": "2026-12-17",
-   "raw": 3.947,
-   "display": "3.95%",
-   "period": "17 Dec 2026",
-   "flash": false
-  },
-  "es_30y": {
-   "date": "2026-12-17",
-   "raw": 4.29,
-   "display": "4.29%",
-   "period": "17 Dec 2026",
-   "flash": false
-  },
-  "de_10y": {
    "date": "2026-12-21",
-   "raw": 3.28,
-   "display": "3.28%",
+   "raw": 2.915,
+   "display": "2.915%",
    "period": "21 Dec 2026",
    "flash": false
   },
-  "aaa_1y": {
+  "euribor_12m": {
+   "date": "2026-12-21",
+   "raw": 3.368,
+   "display": "3.368%",
+   "period": "21 Dec 2026",
+   "flash": false
+  },
+  "es_12m_bill": {
    "date": "2026-12-18",
-   "raw": 2.95471657,
-   "display": "2.95%",
+   "raw": 3.038,
+   "display": "3.04%",
    "period": "18 Dec 2026",
+   "flash": false
+  },
+  "es_3y": {
+   "date": "2026-12-18",
+   "raw": 3.106,
+   "display": "3.11%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "es_5y": {
+   "date": "2026-12-18",
+   "raw": 3.279,
+   "display": "3.28%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "es_10y": {
+   "date": "2026-12-18",
+   "raw": 3.703,
+   "display": "3.70%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "es_15y": {
+   "date": "2026-12-18",
+   "raw": 3.979,
+   "display": "3.98%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "es_30y": {
+   "date": "2026-12-18",
+   "raw": 4.343,
+   "display": "4.34%",
+   "period": "18 Dec 2026",
+   "flash": false
+  },
+  "de_10y": {
+   "date": "2026-12-22",
+   "raw": 3.31,
+   "display": "3.31%",
+   "period": "22 Dec 2026",
+   "flash": false
+  },
+  "aaa_1y": {
+   "date": "2026-12-21",
+   "raw": 2.958033992,
+   "display": "2.96%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-12-18",
-   "raw": 2.946780682,
-   "display": "2.95%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 2.966911645,
+   "display": "2.97%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-18",
-   "raw": 2.971437191,
-   "display": "2.97%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 2.996513749,
+   "display": "3.00%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-18",
-   "raw": 3.235353582,
-   "display": "3.24%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3.255836178,
+   "display": "3.26%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
@@ -827,17 +827,17 @@
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-18",
-   "raw": 55.3,
-   "display": "55 bp",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 54.5,
+   "display": "54 bp",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-18",
-   "raw": 19004.0,
-   "display": "19,004",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 19139.0,
+   "display": "19,139",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "eurusd": {
@@ -8989,52 +8989,52 @@
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-18",
-   "raw": 1877.0,
-   "display": "1,877.00",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1891.0,
+   "display": "1,891.00",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-18",
-   "raw": 1446.8,
-   "display": "1,446.8",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1470.4,
+   "display": "1,470.4",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-18",
-   "raw": 3309.9,
-   "display": "3,309.9",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3311.0,
+   "display": "3,311.0",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-18",
-   "raw": 7477.4,
-   "display": "7,477.4",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 7456.7,
+   "display": "7,456.7",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-18",
-   "raw": 2636.6,
-   "display": "2,636.6",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 2666.7,
+   "display": "2,666.7",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-18",
-   "raw": 1976.9,
-   "display": "1,976.9",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1976.7,
+   "display": "1,976.7",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-18",
-   "raw": 722.1,
-   "display": "722.1",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 724.5,
+   "display": "724.5",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -21626,6 +21626,6 @@
    "at": "2026-12-21T23:54:07+00:00"
   }
  ],
- "updated_at": "2026-12-21T23:54:07+00:00",
+ "updated_at": "2026-12-22T16:49:41+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
