@@ -715,10 +715,10 @@
    "flash": false
   },
   "aaa_fwd_3y": {
-   "date": "2026-12-18",
-   "raw": 2.903953413,
-   "display": "2.90%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 2.942691471,
+   "display": "2.94%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "euribor_3m": {
@@ -820,10 +820,10 @@
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-18",
-   "raw": 3.617184756,
-   "display": "3.62%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3.643178404,
+   "display": "3.64%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "risk_premium": {
@@ -841,31 +841,31 @@
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-21",
-   "raw": 1.0707,
-   "display": "1.0707",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 1.069,
+   "display": "1.0690",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-21",
-   "raw": 0.83743,
-   "display": "0.8374",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 0.83609,
+   "display": "0.8361",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-21",
-   "raw": 0.9277,
-   "display": "0.9277",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 0.9247,
+   "display": "0.9247",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-21",
-   "raw": 173.05,
-   "display": "173.05",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 172.84,
+   "display": "172.84",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -1751,10 +1751,10 @@
    "flash": false
   },
   "core_cpi_uk": {
-   "date": "2026-10-01",
-   "raw": 3.1,
-   "display": "3.1%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 3.0,
+   "display": "3.0%",
+   "period": "Nov 2026",
    "flash": false
   },
   "unemployment_uk": {
@@ -1765,10 +1765,10 @@
    "flash": false
   },
   "unemployment_ca": {
-   "date": "2026-10-01",
-   "raw": 6.7,
-   "display": "6.7%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 6.4,
+   "display": "6.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "bond10_uk": {
@@ -6203,66 +6203,66 @@
    "flash": false
   },
   "youth_unemp_es": {
-   "date": "2026-09-01",
-   "raw": 22.8,
-   "display": "22.8%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 23.3,
+   "display": "23.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_fr": {
-   "date": "2026-09-01",
-   "raw": 21.9,
-   "display": "21.9%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 21.5,
+   "display": "21.5%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_de": {
-   "date": "2026-09-01",
-   "raw": 7.5,
-   "display": "7.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 7.6,
+   "display": "7.6%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_it": {
-   "date": "2026-09-01",
-   "raw": 19.9,
-   "display": "19.9%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 21.8,
+   "display": "21.8%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_pt": {
-   "date": "2026-09-01",
-   "raw": 19.1,
-   "display": "19.1%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 19.3,
+   "display": "19.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_pl": {
-   "date": "2026-09-01",
-   "raw": 11.3,
-   "display": "11.3%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 12.3,
+   "display": "12.3%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_uk": {
-   "date": "2026-07-01",
-   "raw": 15.6,
-   "display": "15.6%",
-   "period": "Jul 2026",
+   "date": "2026-08-01",
+   "raw": 15.1,
+   "display": "15.1%",
+   "period": "Aug 2026",
    "flash": false
   },
   "youth_unemp_us": {
-   "date": "2026-09-01",
-   "raw": 9.9,
-   "display": "9.9%",
-   "period": "Sep 2026",
+   "date": "2026-11-01",
+   "raw": 9.3,
+   "display": "9.3%",
+   "period": "Nov 2026",
    "flash": false
   },
   "youth_unemp_ca": {
-   "date": "2026-09-01",
-   "raw": 13.0,
-   "display": "13.0%",
-   "period": "Sep 2026",
+   "date": "2026-11-01",
+   "raw": 13.4,
+   "display": "13.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "youth_unemp_ea": {
@@ -7253,17 +7253,17 @@
    "flash": false
   },
   "youth_unemp_nl": {
-   "date": "2026-09-01",
-   "raw": 8.8,
-   "display": "8.8%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 9.2,
+   "display": "9.2%",
+   "period": "Oct 2026",
    "flash": false
   },
   "youth_unemp_jp": {
-   "date": "2026-09-01",
-   "raw": 3.5,
-   "display": "3.5%",
-   "period": "Sep 2026",
+   "date": "2026-10-01",
+   "raw": 3.2,
+   "display": "3.2%",
+   "period": "Oct 2026",
    "flash": false
   },
   "emp_rate_nl": {
@@ -7282,8 +7282,8 @@
   },
   "gdp_growth_jp": {
    "date": "2026-07-01",
-   "raw": 1.156133449,
-   "display": "1.2%",
+   "raw": 1.112350793,
+   "display": "1.1%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -7450,43 +7450,43 @@
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9756357,
-   "display": "129.0",
+   "raw": 128.9095447,
+   "display": "128.9",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
-   "date": "2026-07-01",
-   "raw": 103.7915117,
-   "display": "103.8",
-   "period": "Q3 2026",
+   "date": "2026-04-01",
+   "raw": 104.9325961,
+   "display": "104.9",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_de": {
    "date": "2026-04-01",
-   "raw": 84.67323943,
+   "raw": 84.67372629,
    "display": "84.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986428,
+   "raw": 88.97986391,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
-   "date": "2026-04-01",
-   "raw": 140.6177294,
-   "display": "140.6",
-   "period": "Q2 2026",
+   "date": "2025-10-01",
+   "raw": 141.406982,
+   "display": "141.4",
+   "period": "Q4 2025",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 143.9320103,
-   "display": "143.9",
+   "raw": 144.7124029,
+   "display": "144.7",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,50 +7505,50 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-07-01",
-   "raw": 109.3034207,
-   "display": "109.3",
-   "period": "Q3 2026",
+   "date": "2026-04-01",
+   "raw": 109.7514297,
+   "display": "109.8",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 137.728834,
-   "display": "137.7",
+   "raw": 138.3562509,
+   "display": "138.4",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28683395,
+   "raw": 88.28122733,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
   },
   "price_rent_es": {
    "date": "2026-04-01",
-   "raw": 169.0562508,
-   "display": "169.1",
+   "raw": 169.0405622,
+   "display": "169.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_rent_fr": {
    "date": "2026-07-01",
-   "raw": 125.691203,
+   "raw": 125.6832261,
    "display": "125.7",
    "period": "Q3 2026",
    "flash": false
   },
   "price_rent_de": {
    "date": "2026-04-01",
-   "raw": 110.6900683,
+   "raw": 110.6856717,
    "display": "110.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_rent_it": {
    "date": "2025-10-01",
-   "raw": 93.38480515,
+   "raw": 93.3936016,
    "display": "93.4",
    "period": "Q4 2025",
    "flash": false
@@ -7562,7 +7562,7 @@
   },
   "price_rent_pt": {
    "date": "2026-04-01",
-   "raw": 154.8223876,
+   "raw": 154.8196962,
    "display": "154.8",
    "period": "Q2 2026",
    "flash": false
@@ -7576,23 +7576,23 @@
   },
   "price_rent_uk": {
    "date": "2026-04-01",
-   "raw": 130.8650977,
+   "raw": 130.8678361,
    "display": "130.9",
    "period": "Q2 2026",
    "flash": false
   },
   "price_rent_ca": {
    "date": "2026-07-01",
-   "raw": 158.0452553,
+   "raw": 158.0315248,
    "display": "158.0",
    "period": "Q3 2026",
    "flash": false
   },
   "price_rent_jp": {
-   "date": "2025-10-01",
-   "raw": 109.4123741,
-   "display": "109.4",
-   "period": "Q4 2025",
+   "date": "2026-04-01",
+   "raw": 110.6558965,
+   "display": "110.7",
+   "period": "Q2 2026",
    "flash": false
   },
   "home_starts": {
@@ -21624,8 +21624,141 @@
    "page": "activity.html",
    "text": "Electricity demand: +15.9% since the last update, to 766.4 GWh.",
    "at": "2026-12-21T23:54:07+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_growth_jp",
+   "page": "international.html",
+   "text": "Real GDP growth, Japan for Q3 2026 revised to 1.1%, from 1.2%.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "core_cpi_uk",
+   "page": "international.html",
+   "text": "Core CPI inflation, United Kingdom: 3.0% in Nov 2026, after 3.1% in Oct 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_ca",
+   "page": "international.html",
+   "text": "Unemployment rate, Canada: 6.4% in Nov 2026, after 6.7% in Oct 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_es",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Spain: 23.3% in Oct 2026, after 22.8% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_fr",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), France: 21.5% in Oct 2026, after 21.9% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_de",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Germany: 7.6% in Oct 2026, after 7.5% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_it",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Italy: 21.8% in Oct 2026, after 19.9% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_nl",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Netherlands: 9.2% in Oct 2026, after 8.8% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_pt",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Portugal: 19.3% in Oct 2026, after 19.1% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_pl",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Poland: 12.3% in Oct 2026, after 11.3% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_uk",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), United Kingdom: 15.1% in Aug 2026, after 15.6% in Jul 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_us",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), United States: 9.3% in Nov 2026, after 9.9% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_ca",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Canada: 13.4% in Nov 2026, after 13.0% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "youth_unemp_jp",
+   "page": "international.html",
+   "text": "Youth unemployment rate (15-24), Japan: 3.2% in Oct 2026, after 3.5% in Sep 2026.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 128.9, from 129.0.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 144.7, from 143.9.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 138.4, from 137.7.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_rent_es",
+   "page": "housing.html",
+   "text": "House price to rent ratio, Spain for Q2 2026 revised to 169.0, from 169.1.",
+   "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_rent_jp",
+   "page": "housing.html",
+   "text": "House price to rent ratio, Japan: 110.7 in Q2 2026, after 109.4 in Q4 2025.",
+   "at": "2026-12-22T22:42:01+00:00"
   }
  ],
- "updated_at": "2026-12-22T16:49:41+00:00",
+ "updated_at": "2026-12-22T22:42:01+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
