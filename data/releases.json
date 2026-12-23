@@ -2,155 +2,155 @@
  "state": {
   "gdp": {
    "date": "2026-07-01",
-   "raw": 127.1709,
-   "display": "0.6% q/q",
+   "raw": 127.2724,
+   "display": "0.7% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "domestic_demand": {
    "date": "2026-07-01",
-   "raw": 125.3525,
+   "raw": 125.4331,
    "display": "0.6% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "consumption_households": {
    "date": "2026-07-01",
-   "raw": 125.8189,
-   "display": "0.6% q/q",
+   "raw": 126.0754,
+   "display": "0.8% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "consumption_government": {
    "date": "2026-07-01",
-   "raw": 118.5105,
-   "display": "0.9% q/q",
+   "raw": 119.0045,
+   "display": "1.1% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "investment": {
    "date": "2026-07-01",
-   "raw": 130.3331,
+   "raw": 130.4512,
    "display": "0.7% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "exports": {
    "date": "2026-07-01",
-   "raw": 145.6509,
-   "display": "1.3% q/q",
+   "raw": 145.928,
+   "display": "1.4% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "imports": {
    "date": "2026-07-01",
-   "raw": 141.1412,
-   "display": "1.1% q/q",
+   "raw": 141.3623,
+   "display": "1.2% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "investment_construction": {
    "date": "2026-07-01",
-   "raw": 124.5348,
+   "raw": 124.2907,
    "display": "1.0% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "investment_housing": {
    "date": "2026-07-01",
-   "raw": 120.3058,
+   "raw": 120.1427,
    "display": "0.8% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "investment_equipment": {
    "date": "2026-07-01",
-   "raw": 124.1103,
+   "raw": 124.5652,
    "display": "0.2% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "exports_goods": {
    "date": "2026-07-01",
-   "raw": 113.4059,
-   "display": "1.1% q/q",
+   "raw": 113.8656,
+   "display": "1.4% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "exports_services": {
    "date": "2026-07-01",
-   "raw": 267.8518,
-   "display": "1.5% q/q",
+   "raw": 267.423,
+   "display": "1.6% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "contrib_domestic_qq": {
    "date": "2026-07-01",
-   "raw": 0.5331,
-   "display": "0.5 pp",
+   "raw": 0.5578,
+   "display": "0.6 pp",
    "period": "Q3 2026",
    "flash": false
   },
   "contrib_external_qq": {
    "date": "2026-07-01",
-   "raw": 0.1016,
+   "raw": 0.1427,
    "display": "0.1 pp",
    "period": "Q3 2026",
    "flash": false
   },
   "contrib_domestic_yy": {
    "date": "2026-07-01",
-   "raw": 2.6453,
-   "display": "2.6 pp",
+   "raw": 2.7091,
+   "display": "2.7 pp",
    "period": "Q3 2026",
    "flash": false
   },
   "contrib_external_yy": {
    "date": "2026-07-01",
-   "raw": 0.0178,
+   "raw": 0.036,
    "display": "0.0 pp",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_agriculture": {
    "date": "2026-07-01",
-   "raw": 128.1056,
-   "display": "1.5% q/q",
+   "raw": 128.1262,
+   "display": "1.4% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_industry": {
    "date": "2026-07-01",
-   "raw": 116.4638,
-   "display": "0.7% q/q",
+   "raw": 116.2959,
+   "display": "0.6% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_construction": {
    "date": "2026-07-01",
-   "raw": 116.3183,
+   "raw": 116.2185,
    "display": "0.0% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_services": {
    "date": "2026-07-01",
-   "raw": 131.3359,
-   "display": "0.7% q/q",
+   "raw": 131.6101,
+   "display": "0.9% q/q",
    "period": "Q3 2026",
    "flash": false
   },
   "gdp_nominal": {
    "date": "2026-07-01",
-   "raw": 448442.0,
-   "display": "5.9% y/y",
+   "raw": 449396.0,
+   "display": "6.1% y/y",
    "period": "Q3 2026",
    "flash": false
   },
   "gdp_deflator": {
    "date": "2026-07-01",
-   "raw": 3526.294144,
-   "display": "3.1% y/y",
+   "raw": 3530.977651,
+   "display": "3.3% y/y",
    "period": "Q3 2026",
    "flash": false
   },
@@ -163,22 +163,22 @@
   },
   "productivity_fte": {
    "date": "2026-07-01",
-   "raw": 1.078,
-   "display": "1.1%",
+   "raw": 1.1586,
+   "display": "1.2%",
    "period": "Q3 2026",
    "flash": false
   },
   "productivity_hour": {
    "date": "2026-07-01",
-   "raw": 0.4207,
-   "display": "0.4%",
+   "raw": 0.5009,
+   "display": "0.5%",
    "period": "Q3 2026",
    "flash": false
   },
   "unit_labour_cost": {
    "date": "2026-07-01",
-   "raw": 2.8224,
-   "display": "2.8%",
+   "raw": 2.6357,
+   "display": "2.6%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -289,8 +289,8 @@
   },
   "compensation_per_employee": {
    "date": "2026-07-01",
-   "raw": 3.9308,
-   "display": "3.9%",
+   "raw": 3.8248,
+   "display": "3.8%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -379,10 +379,10 @@
    "flash": false
   },
   "ppi": {
-   "date": "2026-10-01",
-   "raw": 150.287,
-   "display": "19.9% y/y",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 149.245,
+   "display": "19.6% y/y",
+   "period": "Nov 2026",
    "flash": false
   },
   "hicp": {
@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-22",
-   "raw": 116.9539583,
-   "display": "117 €/MWh",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 140.9740625,
+   "display": "141 €/MWh",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-21",
-   "raw": 789.788106,
-   "display": "789.8 GWh",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 771.858351,
+   "display": "771.9 GWh",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -505,10 +505,10 @@
    "flash": false
   },
   "hotel_nights_foreign": {
-   "date": "2026-10-01",
-   "raw": 1.2,
-   "display": "1.2%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": -1.54,
+   "display": "−1.5%",
+   "period": "Nov 2026",
    "flash": false
   },
   "tourism_receipts": {
@@ -589,10 +589,10 @@
    "flash": false
   },
   "home_permits": {
-   "date": "2026-07-01",
-   "raw": 14445.0,
-   "display": "3.3% y/y",
-   "period": "Jul 2026",
+   "date": "2026-09-01",
+   "raw": 13246.0,
+   "display": "31.4% y/y",
+   "period": "Sep 2026",
    "flash": false
   },
   "government_debt": {
@@ -652,220 +652,220 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-22",
-   "raw": 2.5,
-   "display": "2.50%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 2.75,
+   "display": "2.75%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-22",
-   "raw": 2.65,
-   "display": "2.65%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 2.9,
+   "display": "2.90%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
+   "date": "2026-12-23",
+   "raw": 3.15,
+   "display": "3.15%",
+   "period": "23 Dec 2026",
+   "flash": false
+  },
+  "estr": {
    "date": "2026-12-22",
-   "raw": 2.9,
+   "raw": 2.446,
+   "display": "2.446%",
+   "period": "22 Dec 2026",
+   "flash": false
+  },
+  "aaa_fwd_3m": {
+   "date": "2026-12-22",
+   "raw": 2.897153239,
    "display": "2.90%",
    "period": "22 Dec 2026",
    "flash": false
   },
-  "estr": {
-   "date": "2026-12-21",
-   "raw": 2.445,
-   "display": "2.445%",
-   "period": "21 Dec 2026",
-   "flash": false
-  },
-  "aaa_fwd_3m": {
-   "date": "2026-12-21",
-   "raw": 2.894134641,
-   "display": "2.89%",
-   "period": "21 Dec 2026",
-   "flash": false
-  },
   "aaa_fwd_6m": {
-   "date": "2026-12-21",
-   "raw": 3.005541294,
-   "display": "3.01%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.018476311,
+   "display": "3.02%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-12-18",
-   "raw": 3.050310884,
-   "display": "3.05%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.067119325,
+   "display": "3.07%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-12-18",
-   "raw": 3.045196535,
-   "display": "3.05%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.073386793,
+   "display": "3.07%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
-   "date": "2026-12-21",
-   "raw": 2.95573929,
-   "display": "2.96%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 2.984695519,
+   "display": "2.98%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3y": {
-   "date": "2026-12-21",
-   "raw": 2.942691471,
-   "display": "2.94%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 2.969126376,
+   "display": "2.97%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "euribor_3m": {
-   "date": "2026-12-21",
-   "raw": 2.915,
-   "display": "2.915%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 2.939,
+   "display": "2.939%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "euribor_12m": {
-   "date": "2026-12-21",
-   "raw": 3.368,
-   "display": "3.368%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.352,
+   "display": "3.352%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "es_12m_bill": {
-   "date": "2026-12-18",
-   "raw": 3.038,
-   "display": "3.04%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3.047,
+   "display": "3.05%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "es_3y": {
-   "date": "2026-12-18",
-   "raw": 3.106,
-   "display": "3.11%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3.141,
+   "display": "3.14%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "es_5y": {
-   "date": "2026-12-18",
-   "raw": 3.279,
-   "display": "3.28%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3.314,
+   "display": "3.31%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "es_10y": {
-   "date": "2026-12-18",
-   "raw": 3.703,
-   "display": "3.70%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 3.737,
+   "display": "3.74%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "es_15y": {
-   "date": "2026-12-18",
-   "raw": 3.979,
-   "display": "3.98%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 4.053,
+   "display": "4.05%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "es_30y": {
-   "date": "2026-12-18",
-   "raw": 4.343,
-   "display": "4.34%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 4.356,
+   "display": "4.36%",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "de_10y": {
-   "date": "2026-12-22",
-   "raw": 3.31,
-   "display": "3.31%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.32,
+   "display": "3.32%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-12-21",
-   "raw": 2.958033992,
-   "display": "2.96%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 2.968913976,
+   "display": "2.97%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-12-21",
-   "raw": 2.966911645,
-   "display": "2.97%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 2.989098289,
+   "display": "2.99%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-21",
-   "raw": 2.996513749,
-   "display": "3.00%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.01959695,
+   "display": "3.02%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-21",
-   "raw": 3.255836178,
-   "display": "3.26%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.279834271,
+   "display": "3.28%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-18",
-   "raw": 3.458632884,
-   "display": "3.46%",
-   "period": "18 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.502221316,
+   "display": "3.50%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-21",
-   "raw": 3.643178404,
-   "display": "3.64%",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3.665045628,
+   "display": "3.67%",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "risk_premium": {
-   "date": "2026-12-21",
-   "raw": 54.5,
-   "display": "54 bp",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 55.9,
+   "display": "56 bp",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "ibex35": {
-   "date": "2026-12-21",
-   "raw": 19139.0,
-   "display": "19,139",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 19300.0,
+   "display": "19,300",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-22",
-   "raw": 1.069,
-   "display": "1.0690",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 1.0678,
+   "display": "1.0678",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-22",
-   "raw": 0.83609,
-   "display": "0.8361",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 0.8367,
+   "display": "0.8367",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-22",
-   "raw": 0.9247,
-   "display": "0.9247",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 0.9249,
+   "display": "0.9249",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-22",
-   "raw": 172.84,
-   "display": "172.84",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 172.73,
+   "display": "172.73",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -1751,10 +1751,10 @@
    "flash": false
   },
   "core_cpi_uk": {
-   "date": "2026-11-01",
-   "raw": 3.0,
-   "display": "3.0%",
-   "period": "Nov 2026",
+   "date": "2026-10-01",
+   "raw": 3.1,
+   "display": "3.1%",
+   "period": "Oct 2026",
    "flash": false
   },
   "unemployment_uk": {
@@ -1765,10 +1765,10 @@
    "flash": false
   },
   "unemployment_ca": {
-   "date": "2026-11-01",
-   "raw": 6.4,
-   "display": "6.4%",
-   "period": "Nov 2026",
+   "date": "2026-10-01",
+   "raw": 6.7,
+   "display": "6.7%",
+   "period": "Oct 2026",
    "flash": false
   },
   "bond10_uk": {
@@ -5805,43 +5805,43 @@
   },
   "deflator_exports": {
    "date": "2026-07-01",
-   "raw": 136.083,
-   "display": "4.6% y/y",
+   "raw": 136.794,
+   "display": "5.1% y/y",
    "period": "Q3 2026",
    "flash": false
   },
   "deflator_imports": {
    "date": "2026-07-01",
-   "raw": 133.935,
-   "display": "6.5% y/y",
+   "raw": 133.504,
+   "display": "6.2% y/y",
    "period": "Q3 2026",
    "flash": false
   },
   "deflator_exports_goods": {
    "date": "2026-07-01",
-   "raw": 140.432,
-   "display": "5.5% y/y",
+   "raw": 141.491,
+   "display": "6.3% y/y",
    "period": "Q3 2026",
    "flash": false
   },
   "deflator_imports_goods": {
    "date": "2026-07-01",
-   "raw": 134.345,
-   "display": "7.2% y/y",
+   "raw": 133.849,
+   "display": "6.8% y/y",
    "period": "Q3 2026",
    "flash": false
   },
   "terms_of_trade": {
    "date": "2026-07-01",
-   "raw": 101.603763,
-   "display": "101.6",
+   "raw": 102.464346,
+   "display": "102.5",
    "period": "Q3 2026",
    "flash": false
   },
   "terms_of_trade_goods": {
    "date": "2026-07-01",
-   "raw": 104.530872,
-   "display": "104.5",
+   "raw": 105.709419,
+   "display": "105.7",
    "period": "Q3 2026",
    "flash": false
   },
@@ -6203,66 +6203,66 @@
    "flash": false
   },
   "youth_unemp_es": {
-   "date": "2026-10-01",
-   "raw": 23.3,
-   "display": "23.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 22.8,
+   "display": "22.8%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_fr": {
-   "date": "2026-10-01",
-   "raw": 21.5,
-   "display": "21.5%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 21.9,
+   "display": "21.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_de": {
-   "date": "2026-10-01",
-   "raw": 7.6,
-   "display": "7.6%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 7.5,
+   "display": "7.5%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_it": {
-   "date": "2026-10-01",
-   "raw": 21.8,
-   "display": "21.8%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 19.9,
+   "display": "19.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_pt": {
-   "date": "2026-10-01",
-   "raw": 19.3,
-   "display": "19.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 19.1,
+   "display": "19.1%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_pl": {
-   "date": "2026-10-01",
-   "raw": 12.3,
-   "display": "12.3%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 11.3,
+   "display": "11.3%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_uk": {
-   "date": "2026-08-01",
-   "raw": 15.1,
-   "display": "15.1%",
-   "period": "Aug 2026",
+   "date": "2026-07-01",
+   "raw": 15.6,
+   "display": "15.6%",
+   "period": "Jul 2026",
    "flash": false
   },
   "youth_unemp_us": {
-   "date": "2026-11-01",
-   "raw": 9.3,
-   "display": "9.3%",
-   "period": "Nov 2026",
+   "date": "2026-09-01",
+   "raw": 9.9,
+   "display": "9.9%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_ca": {
-   "date": "2026-11-01",
-   "raw": 13.4,
-   "display": "13.4%",
-   "period": "Nov 2026",
+   "date": "2026-09-01",
+   "raw": 13.0,
+   "display": "13.0%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_ea": {
@@ -7253,17 +7253,17 @@
    "flash": false
   },
   "youth_unemp_nl": {
-   "date": "2026-10-01",
-   "raw": 9.2,
-   "display": "9.2%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 8.8,
+   "display": "8.8%",
+   "period": "Sep 2026",
    "flash": false
   },
   "youth_unemp_jp": {
-   "date": "2026-10-01",
-   "raw": 3.2,
-   "display": "3.2%",
-   "period": "Oct 2026",
+   "date": "2026-09-01",
+   "raw": 3.5,
+   "display": "3.5%",
+   "period": "Sep 2026",
    "flash": false
   },
   "emp_rate_nl": {
@@ -7282,8 +7282,8 @@
   },
   "gdp_growth_jp": {
    "date": "2026-07-01",
-   "raw": 1.112350793,
-   "display": "1.1%",
+   "raw": 1.156133449,
+   "display": "1.2%",
    "period": "Q3 2026",
    "flash": false
   },
@@ -7450,43 +7450,43 @@
   },
   "price_income_es": {
    "date": "2026-04-01",
-   "raw": 128.9095447,
-   "display": "128.9",
+   "raw": 128.9756357,
+   "display": "129.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_fr": {
-   "date": "2026-04-01",
-   "raw": 104.9325961,
-   "display": "104.9",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 103.7915117,
+   "display": "103.8",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_de": {
    "date": "2026-04-01",
-   "raw": 84.67372629,
+   "raw": 84.67323943,
    "display": "84.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_it": {
    "date": "2026-04-01",
-   "raw": 88.97986391,
+   "raw": 88.97986428,
    "display": "89.0",
    "period": "Q2 2026",
    "flash": false
   },
   "price_income_nl": {
-   "date": "2025-10-01",
-   "raw": 141.406982,
-   "display": "141.4",
-   "period": "Q4 2025",
+   "date": "2026-04-01",
+   "raw": 140.6177294,
+   "display": "140.6",
+   "period": "Q2 2026",
    "flash": false
   },
   "price_income_pt": {
    "date": "2026-04-01",
-   "raw": 144.7124029,
-   "display": "144.7",
+   "raw": 143.9320103,
+   "display": "143.9",
    "period": "Q2 2026",
    "flash": false
   },
@@ -7505,50 +7505,50 @@
    "flash": false
   },
   "price_income_us": {
-   "date": "2026-04-01",
-   "raw": 109.7514297,
-   "display": "109.8",
-   "period": "Q2 2026",
+   "date": "2026-07-01",
+   "raw": 109.3034207,
+   "display": "109.3",
+   "period": "Q3 2026",
    "flash": false
   },
   "price_income_ca": {
    "date": "2026-07-01",
-   "raw": 138.3562509,
-   "display": "138.4",
+   "raw": 137.728834,
+   "display": "137.7",
    "period": "Q3 2026",
    "flash": false
   },
   "price_income_jp": {
    "date": "2025-10-01",
-   "raw": 88.28122733,
+   "raw": 88.28683395,
    "display": "88.3",
    "period": "Q4 2025",
    "flash": false
   },
   "price_rent_es": {
    "date": "2026-04-01",
-   "raw": 169.0405622,
-   "display": "169.0",
+   "raw": 169.0562508,
+   "display": "169.1",
    "period": "Q2 2026",
    "flash": false
   },
   "price_rent_fr": {
    "date": "2026-07-01",
-   "raw": 125.6832261,
+   "raw": 125.691203,
    "display": "125.7",
    "period": "Q3 2026",
    "flash": false
   },
   "price_rent_de": {
    "date": "2026-04-01",
-   "raw": 110.6856717,
+   "raw": 110.6900683,
    "display": "110.7",
    "period": "Q2 2026",
    "flash": false
   },
   "price_rent_it": {
    "date": "2025-10-01",
-   "raw": 93.3936016,
+   "raw": 93.38480515,
    "display": "93.4",
    "period": "Q4 2025",
    "flash": false
@@ -7562,7 +7562,7 @@
   },
   "price_rent_pt": {
    "date": "2026-04-01",
-   "raw": 154.8196962,
+   "raw": 154.8223876,
    "display": "154.8",
    "period": "Q2 2026",
    "flash": false
@@ -7576,23 +7576,23 @@
   },
   "price_rent_uk": {
    "date": "2026-04-01",
-   "raw": 130.8678361,
+   "raw": 130.8650977,
    "display": "130.9",
    "period": "Q2 2026",
    "flash": false
   },
   "price_rent_ca": {
    "date": "2026-07-01",
-   "raw": 158.0315248,
+   "raw": 158.0452553,
    "display": "158.0",
    "period": "Q3 2026",
    "flash": false
   },
   "price_rent_jp": {
-   "date": "2026-04-01",
-   "raw": 110.6558965,
-   "display": "110.7",
-   "period": "Q2 2026",
+   "date": "2025-10-01",
+   "raw": 109.4123741,
+   "display": "109.4",
+   "period": "Q4 2025",
    "flash": false
   },
   "home_starts": {
@@ -8968,73 +8968,73 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "22 Dec 2026",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "22 Dec 2026",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-22",
-   "raw": 7.634753476,
+   "date": "2026-12-23",
+   "raw": 7.632015625,
    "display": "7.63 years",
-   "period": "22 Dec 2026",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "madrid_general": {
-   "date": "2026-12-21",
-   "raw": 1891.0,
-   "display": "1,891.00",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 1908.0,
+   "display": "1,908.00",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_financials": {
-   "date": "2026-12-21",
-   "raw": 1470.4,
-   "display": "1,470.4",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 1485.2,
+   "display": "1,485.2",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_energy": {
-   "date": "2026-12-21",
-   "raw": 3311.0,
-   "display": "3,311.0",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 3342.6,
+   "display": "3,342.6",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_consumer_goods": {
-   "date": "2026-12-21",
-   "raw": 7456.7,
-   "display": "7,456.7",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 7499.2,
+   "display": "7,499.2",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_industry": {
-   "date": "2026-12-21",
-   "raw": 2666.7,
-   "display": "2,666.7",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 2687.5,
+   "display": "2,687.5",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_consumer_services": {
-   "date": "2026-12-21",
-   "raw": 1976.7,
-   "display": "1,976.7",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 1977.6,
+   "display": "1,977.6",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "madrid_tech": {
-   "date": "2026-12-21",
-   "raw": 724.5,
-   "display": "724.5",
-   "period": "21 Dec 2026",
+   "date": "2026-12-22",
+   "raw": 730.6,
+   "display": "730.6",
+   "period": "22 Dec 2026",
    "flash": false
   },
   "ms_nfa": {
@@ -9214,197 +9214,197 @@
   },
   "cons_hh_npish": {
    "date": "2026-07-01",
-   "raw": 125.9585,
-   "display": "126.0",
+   "raw": 126.2178,
+   "display": "126.2",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_cons_hh_npish": {
    "date": "2026-07-01",
-   "raw": 250954.0,
-   "display": "€250,954 mn",
+   "raw": 251300.0,
+   "display": "€251,300 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_cons_government": {
    "date": "2026-07-01",
-   "raw": 85646.0,
-   "display": "€85,646 mn",
+   "raw": 85696.0,
+   "display": "€85,696 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gfcf": {
    "date": "2026-07-01",
-   "raw": 95583.0,
-   "display": "€95,583 mn",
+   "raw": 95429.0,
+   "display": "€95,429 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_exports": {
    "date": "2026-07-01",
-   "raw": 165842.0,
-   "display": "€165,842 mn",
+   "raw": 167027.0,
+   "display": "€167,027 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_imports": {
    "date": "2026-07-01",
-   "raw": 152184.0,
-   "display": "€152,184 mn",
+   "raw": 151932.0,
+   "display": "€151,932 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_trade": {
    "date": "2026-07-01",
-   "raw": 148.4669,
-   "display": "148.5",
+   "raw": 148.1125,
+   "display": "148.1",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_information": {
    "date": "2026-07-01",
-   "raw": 156.9913,
-   "display": "157.0",
+   "raw": 156.6692,
+   "display": "156.7",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_finance": {
    "date": "2026-07-01",
-   "raw": 109.6666,
-   "display": "109.7",
+   "raw": 115.0162,
+   "display": "115.0",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_real_estate": {
    "date": "2026-07-01",
-   "raw": 113.5423,
-   "display": "113.5",
+   "raw": 113.3058,
+   "display": "113.3",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_professional": {
    "date": "2026-07-01",
-   "raw": 161.1743,
-   "display": "161.2",
+   "raw": 160.777,
+   "display": "160.8",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_public": {
    "date": "2026-07-01",
-   "raw": 114.0319,
-   "display": "114.0",
+   "raw": 114.3607,
+   "display": "114.4",
    "period": "Q3 2026",
    "flash": false
   },
   "gva_arts": {
    "date": "2026-07-01",
-   "raw": 122.6563,
-   "display": "122.7",
+   "raw": 122.1237,
+   "display": "122.1",
    "period": "Q3 2026",
    "flash": false
   },
   "net_taxes_products": {
    "date": "2026-07-01",
-   "raw": 120.5159,
-   "display": "120.5",
+   "raw": 119.9965,
+   "display": "120.0",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_agriculture": {
    "date": "2026-07-01",
-   "raw": 12498.0,
-   "display": "€12,498 mn",
+   "raw": 12506.0,
+   "display": "€12,506 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_industry": {
    "date": "2026-07-01",
-   "raw": 63634.0,
-   "display": "€63,634 mn",
+   "raw": 63632.0,
+   "display": "€63,632 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_construction": {
    "date": "2026-07-01",
-   "raw": 24090.0,
-   "display": "€24,090 mn",
+   "raw": 24033.0,
+   "display": "€24,033 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_trade": {
    "date": "2026-07-01",
-   "raw": 100012.0,
-   "display": "€100,012 mn",
+   "raw": 99909.0,
+   "display": "€99,909 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_information": {
    "date": "2026-07-01",
-   "raw": 17636.0,
-   "display": "€17,636 mn",
+   "raw": 17634.0,
+   "display": "€17,634 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_finance": {
    "date": "2026-07-01",
-   "raw": 19071.0,
-   "display": "€19,071 mn",
+   "raw": 20296.0,
+   "display": "€20,296 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_real_estate": {
    "date": "2026-07-01",
-   "raw": 44443.0,
-   "display": "€44,443 mn",
+   "raw": 44379.0,
+   "display": "€44,379 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_professional": {
    "date": "2026-07-01",
-   "raw": 41047.0,
-   "display": "€41,047 mn",
+   "raw": 40990.0,
+   "display": "€40,990 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_public": {
    "date": "2026-07-01",
-   "raw": 68765.0,
-   "display": "€68,765 mn",
+   "raw": 68895.0,
+   "display": "€68,895 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_gva_arts": {
    "date": "2026-07-01",
-   "raw": 15130.0,
-   "display": "€15,130 mn",
+   "raw": 15088.0,
+   "display": "€15,088 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "cp_net_taxes_products": {
    "date": "2026-07-01",
-   "raw": 42116.0,
-   "display": "€42,116 mn",
+   "raw": 42034.0,
+   "display": "€42,034 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "compensation_employees": {
    "date": "2026-07-01",
-   "raw": 218704.0,
-   "display": "€218,704 mn",
+   "raw": 218481.0,
+   "display": "€218,481 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "operating_surplus": {
    "date": "2026-07-01",
-   "raw": 185105.0,
-   "display": "€185,105 mn",
+   "raw": 186298.0,
+   "display": "€186,298 mn",
    "period": "Q3 2026",
    "flash": false
   },
   "net_taxes_production": {
    "date": "2026-07-01",
-   "raw": 44633.0,
-   "display": "€44,633 mn",
+   "raw": 44617.0,
+   "display": "€44,617 mn",
    "period": "Q3 2026",
    "flash": false
   },
@@ -9487,15 +9487,15 @@
   },
   "lp_hour_es": {
    "date": "2026-07-01",
-   "raw": 101.92,
-   "display": "101.9",
+   "raw": 102.001,
+   "display": "102.0",
    "period": "Q3 2026",
    "flash": false
   },
   "ulc_hour_es": {
    "date": "2026-07-01",
-   "raw": 121.434,
-   "display": "121.4",
+   "raw": 121.213,
+   "display": "121.2",
    "period": "Q3 2026",
    "flash": false
   },
@@ -21757,8 +21757,498 @@
    "page": "housing.html",
    "text": "House price to rent ratio, Japan: 110.7 in Q2 2026, after 109.4 in Q4 2025.",
    "at": "2026-12-22T22:42:01+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp",
+   "page": "gdp.html",
+   "text": "Real GDP for Q3 2026 revised to 0.7% q/q, from 0.6% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "consumption_households",
+   "page": "gdp.html",
+   "text": "Household consumption for Q3 2026 revised to 0.8% q/q, from 0.6% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "consumption_government",
+   "page": "gdp.html",
+   "text": "Government consumption for Q3 2026 revised to 1.1% q/q, from 0.9% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "exports",
+   "page": "gdp.html",
+   "text": "Exports for Q3 2026 revised to 1.4% q/q, from 1.3% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "imports",
+   "page": "gdp.html",
+   "text": "Imports for Q3 2026 revised to 1.2% q/q, from 1.1% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "exports_goods",
+   "page": "gdp.html",
+   "text": "Exports of goods for Q3 2026 revised to 1.4% q/q, from 1.1% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "exports_services",
+   "page": "gdp.html",
+   "text": "Exports of services for Q3 2026 revised to 1.6% q/q, from 1.5% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "contrib_domestic_qq",
+   "page": "gdp.html",
+   "text": "Domestic demand, contribution to q/q growth for Q3 2026 revised to 0.6 pp, from 0.5 pp.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "contrib_domestic_yy",
+   "page": "gdp.html",
+   "text": "Domestic demand, contribution to y/y growth for Q3 2026 revised to 2.7 pp, from 2.6 pp.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_agriculture",
+   "page": "gdp.html",
+   "text": "Gross value added, agriculture for Q3 2026 revised to 1.4% q/q, from 1.5% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_industry",
+   "page": "gdp.html",
+   "text": "Gross value added, industry for Q3 2026 revised to 0.6% q/q, from 0.7% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_services",
+   "page": "gdp.html",
+   "text": "Gross value added, services for Q3 2026 revised to 0.9% q/q, from 0.7% q/q.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_nominal",
+   "page": "gdp.html",
+   "text": "Nominal GDP for Q3 2026 revised to 6.1% y/y, from 5.9% y/y.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_deflator",
+   "page": "gdp.html",
+   "text": "GDP deflator for Q3 2026 revised to 3.3% y/y, from 3.1% y/y.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "productivity_fte",
+   "page": "gdp.html",
+   "text": "Productivity per FTE job, y/y for Q3 2026 revised to 1.2%, from 1.1%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "productivity_hour",
+   "page": "gdp.html",
+   "text": "Productivity per hour worked, y/y for Q3 2026 revised to 0.5%, from 0.4%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "unit_labour_cost",
+   "page": "gdp.html",
+   "text": "Unit labour cost, y/y for Q3 2026 revised to 2.6%, from 2.8%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "compensation_per_employee",
+   "page": "wages.html",
+   "text": "Compensation per employee, y/y for Q3 2026 revised to 3.8%, from 3.9%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ppi",
+   "page": "inflation.html",
+   "text": "Producer prices: 19.6% y/y in Nov 2026, after 19.9% y/y in Oct 2026.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): +20.5% since the last update, to 141 €/MWh.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_demand",
+   "page": "activity.html",
+   "text": "Electricity demand: −2.3% since the last update, to 771.9 GWh.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "hotel_nights_foreign",
+   "page": "activity.html",
+   "text": "Hotel nights, foreign residents, y/y: −1.5% in Nov 2026, after 1.2% in Oct 2026.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "home_permits",
+   "page": "housing.html",
+   "text": "Building permits, new homes: 31.4% y/y in Sep 2026, after 3.3% y/y in Jul 2026.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "ecb_deposit_rate",
+   "page": "ecb.html",
+   "text": "ECB deposit rate: +25 bp since the last update, to 2.75%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "ecb_mro_rate",
+   "page": "ecb.html",
+   "text": "ECB main refinancing rate: +25 bp since the last update, to 2.90%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "ecb_mlf_rate",
+   "page": "ecb.html",
+   "text": "ECB marginal lending rate: +25 bp since the last update, to 3.15%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gdp_growth_jp",
+   "page": "international.html",
+   "text": "Real GDP growth, Japan for Q3 2026 revised to 1.2%, from 1.1%.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_es",
+   "page": "housing.html",
+   "text": "House price to income ratio, Spain for Q2 2026 revised to 129.0, from 128.9.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_fr",
+   "page": "housing.html",
+   "text": "House price to income ratio, France: 103.8 in Q3 2026, after 104.9 in Q2 2026.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_nl",
+   "page": "housing.html",
+   "text": "House price to income ratio, Netherlands: 140.6 in Q2 2026, after 141.4 in Q4 2025.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_pt",
+   "page": "housing.html",
+   "text": "House price to income ratio, Portugal for Q2 2026 revised to 143.9, from 144.7.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "price_income_us",
+   "page": "housing.html",
+   "text": "House price to income ratio, United States: 109.3 in Q3 2026, after 109.8 in Q2 2026.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_income_ca",
+   "page": "housing.html",
+   "text": "House price to income ratio, Canada for Q3 2026 revised to 137.7, from 138.4.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "price_rent_es",
+   "page": "housing.html",
+   "text": "House price to rent ratio, Spain for Q2 2026 revised to 169.1, from 169.0.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cons_hh_npish",
+   "page": "gdp.html",
+   "text": "Household and non-profit consumption for Q3 2026 revised to 126.2, from 126.0.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_cons_hh_npish",
+   "page": "gdp.html",
+   "text": "Household and non-profit consumption, current prices for Q3 2026 revised to €251,300 mn, from €250,954 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_cons_government",
+   "page": "gdp.html",
+   "text": "Government consumption, current prices for Q3 2026 revised to €85,696 mn, from €85,646 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gfcf",
+   "page": "gdp.html",
+   "text": "Fixed investment, current prices for Q3 2026 revised to €95,429 mn, from €95,583 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_exports",
+   "page": "gdp.html",
+   "text": "Exports, current prices for Q3 2026 revised to €167,027 mn, from €165,842 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_imports",
+   "page": "gdp.html",
+   "text": "Imports, current prices for Q3 2026 revised to €151,932 mn, from €152,184 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_trade",
+   "page": "gdp.html",
+   "text": "Gross value added, trade, transport and hospitality for Q3 2026 revised to 148.1, from 148.5.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_information",
+   "page": "gdp.html",
+   "text": "Gross value added, information and communication for Q3 2026 revised to 156.7, from 157.0.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_finance",
+   "page": "gdp.html",
+   "text": "Gross value added, finance and insurance for Q3 2026 revised to 115.0, from 109.7.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_real_estate",
+   "page": "gdp.html",
+   "text": "Gross value added, real estate for Q3 2026 revised to 113.3, from 113.5.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_professional",
+   "page": "gdp.html",
+   "text": "Gross value added, professional and administrative services for Q3 2026 revised to 160.8, from 161.2.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_public",
+   "page": "gdp.html",
+   "text": "Gross value added, public administration, education and health for Q3 2026 revised to 114.4, from 114.0.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "gva_arts",
+   "page": "gdp.html",
+   "text": "Gross value added, arts and other services for Q3 2026 revised to 122.1, from 122.7.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "net_taxes_products",
+   "page": "gdp.html",
+   "text": "Taxes less subsidies on products for Q3 2026 revised to 120.0, from 120.5.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_agriculture",
+   "page": "gdp.html",
+   "text": "Gross value added, agriculture, current prices for Q3 2026 revised to €12,506 mn, from €12,498 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_industry",
+   "page": "gdp.html",
+   "text": "Gross value added, industry, current prices for Q3 2026 revised to €63,632 mn, from €63,634 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_construction",
+   "page": "gdp.html",
+   "text": "Gross value added, construction, current prices for Q3 2026 revised to €24,033 mn, from €24,090 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_trade",
+   "page": "gdp.html",
+   "text": "Gross value added, trade, transport and hospitality, current prices for Q3 2026 revised to €99,909 mn, from €100,012 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_information",
+   "page": "gdp.html",
+   "text": "Gross value added, information and communication, current prices for Q3 2026 revised to €17,634 mn, from €17,636 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_finance",
+   "page": "gdp.html",
+   "text": "Gross value added, finance and insurance, current prices for Q3 2026 revised to €20,296 mn, from €19,071 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_real_estate",
+   "page": "gdp.html",
+   "text": "Gross value added, real estate, current prices for Q3 2026 revised to €44,379 mn, from €44,443 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_professional",
+   "page": "gdp.html",
+   "text": "Gross value added, professional and administrative services, current prices for Q3 2026 revised to €40,990 mn, from €41,047 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_public",
+   "page": "gdp.html",
+   "text": "Gross value added, public administration, education and health, current prices for Q3 2026 revised to €68,895 mn, from €68,765 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_gva_arts",
+   "page": "gdp.html",
+   "text": "Gross value added, arts and other services, current prices for Q3 2026 revised to €15,088 mn, from €15,130 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "cp_net_taxes_products",
+   "page": "gdp.html",
+   "text": "Taxes less subsidies on products, current prices for Q3 2026 revised to €42,034 mn, from €42,116 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "compensation_employees",
+   "page": "gdp.html",
+   "text": "Compensation of employees for Q3 2026 revised to €218,481 mn, from €218,704 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "operating_surplus",
+   "page": "gdp.html",
+   "text": "Gross operating surplus and mixed income for Q3 2026 revised to €186,298 mn, from €185,105 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "net_taxes_production",
+   "page": "gdp.html",
+   "text": "Taxes less subsidies on production and imports for Q3 2026 revised to €44,617 mn, from €44,633 mn.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "lp_hour_es",
+   "page": "gdp.html",
+   "text": "Real labour productivity per hour worked, Spain for Q3 2026 revised to 102.0, from 101.9.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "ulc_hour_es",
+   "page": "gdp.html",
+   "text": "Nominal unit labour cost (hours), Spain for Q3 2026 revised to 121.2, from 121.4.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "deflator_exports",
+   "page": "international.html",
+   "text": "Export deflator, goods and services for Q3 2026 revised to 5.1% y/y, from 4.6% y/y.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "deflator_imports",
+   "page": "international.html",
+   "text": "Import deflator, goods and services for Q3 2026 revised to 6.2% y/y, from 6.5% y/y.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "deflator_exports_goods",
+   "page": "international.html",
+   "text": "Export deflator, goods for Q3 2026 revised to 6.3% y/y, from 5.5% y/y.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "deflator_imports_goods",
+   "page": "international.html",
+   "text": "Import deflator, goods for Q3 2026 revised to 6.8% y/y, from 7.2% y/y.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "terms_of_trade",
+   "page": "international.html",
+   "text": "Terms of trade, goods and services for Q3 2026 revised to 102.5, from 101.6.",
+   "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "terms_of_trade_goods",
+   "page": "international.html",
+   "text": "Terms of trade, goods for Q3 2026 revised to 105.7, from 104.5.",
+   "at": "2026-12-23T16:41:40+00:00"
   }
  ],
- "updated_at": "2026-12-22T22:42:01+00:00",
+ "updated_at": "2026-12-23T16:41:40+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
