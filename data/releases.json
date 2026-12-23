@@ -8919,45 +8919,45 @@
    "flash": false
   },
   "petrol_price": {
-   "date": "2026-12-14",
-   "raw": 1.445259349,
-   "display": "1.445 €/l",
-   "period": "14 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1.427885005,
+   "display": "1.428 €/l",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "diesel_price": {
-   "date": "2026-12-14",
-   "raw": 1.659969331,
-   "display": "1.660 €/l",
-   "period": "14 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1.606166552,
+   "display": "1.606 €/l",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "petrol_price_pretax": {
-   "date": "2026-12-14",
-   "raw": 0.9217392135,
-   "display": "0.922 €/l",
-   "period": "14 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 0.9073802525,
+   "display": "0.907 €/l",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "diesel_price_pretax": {
-   "date": "2026-12-14",
-   "raw": 1.192875479,
-   "display": "1.193 €/l",
-   "period": "14 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1.148410373,
+   "display": "1.148 €/l",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "petrol_price_ea": {
-   "date": "2026-12-14",
-   "raw": 1.805046453,
-   "display": "1.805 €/l",
-   "period": "14 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1.796623804,
+   "display": "1.797 €/l",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "diesel_price_ea": {
-   "date": "2026-12-14",
-   "raw": 1.957552878,
-   "display": "1.958 €/l",
-   "period": "14 Dec 2026",
+   "date": "2026-12-21",
+   "raw": 1.925291596,
+   "display": "1.925 €/l",
+   "period": "21 Dec 2026",
    "flash": false
   },
   "vacancies_eurostat": {
@@ -22247,8 +22247,22 @@
    "page": "international.html",
    "text": "Terms of trade, goods for Q3 2026 revised to 105.7, from 104.5.",
    "at": "2026-12-23T16:41:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price",
+   "page": "inflation.html",
+   "text": "Diesel: −3.2% since the last update, to 1.606 €/l.",
+   "at": "2026-12-23T22:20:51+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "diesel_price_pretax",
+   "page": "inflation.html",
+   "text": "Diesel before taxes: −3.7% since the last update, to 1.148 €/l.",
+   "at": "2026-12-23T22:20:51+00:00"
   }
  ],
- "updated_at": "2026-12-23T16:41:40+00:00",
+ "updated_at": "2026-12-23T22:20:51+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
