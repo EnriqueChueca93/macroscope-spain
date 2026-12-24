@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-23",
-   "raw": 140.9740625,
-   "display": "141 €/MWh",
-   "period": "23 Dec 2026",
+   "date": "2026-12-24",
+   "raw": 147.9080208,
+   "display": "148 €/MWh",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-22",
-   "raw": 771.858351,
-   "display": "771.9 GWh",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 755.783695,
+   "display": "755.8 GWh",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -652,73 +652,73 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "raw": 2.75,
    "display": "2.75%",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "raw": 3.15,
    "display": "3.15%",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "estr": {
-   "date": "2026-12-22",
-   "raw": 2.446,
-   "display": "2.446%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 2.697,
+   "display": "2.697%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
-   "date": "2026-12-22",
-   "raw": 2.897153239,
-   "display": "2.90%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 2.912656166,
+   "display": "2.91%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_fwd_6m": {
-   "date": "2026-12-22",
-   "raw": 3.018476311,
-   "display": "3.02%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.047893215,
+   "display": "3.05%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-12-22",
-   "raw": 3.067119325,
-   "display": "3.07%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.101894846,
+   "display": "3.10%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-12-22",
-   "raw": 3.073386793,
-   "display": "3.07%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.108559359,
+   "display": "3.11%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
-   "date": "2026-12-22",
-   "raw": 2.984695519,
-   "display": "2.98%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.006752845,
+   "display": "3.01%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3y": {
-   "date": "2026-12-22",
-   "raw": 2.969126376,
-   "display": "2.97%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 2.98152873,
+   "display": "2.98%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "euribor_3m": {
@@ -792,10 +792,10 @@
    "flash": false
   },
   "aaa_3y": {
-   "date": "2026-12-22",
-   "raw": 2.989098289,
-   "display": "2.99%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.012203222,
+   "display": "3.01%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_5y": {
@@ -806,17 +806,17 @@
    "flash": false
   },
   "aaa_10y": {
-   "date": "2026-12-22",
-   "raw": 3.279834271,
-   "display": "3.28%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.295330108,
+   "display": "3.30%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_15y": {
-   "date": "2026-12-22",
-   "raw": 3.502221316,
-   "display": "3.50%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.517647097,
+   "display": "3.52%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_30y": {
@@ -841,17 +841,17 @@
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-23",
-   "raw": 1.0678,
-   "display": "1.0678",
-   "period": "23 Dec 2026",
+   "date": "2026-12-24",
+   "raw": 1.0695,
+   "display": "1.0695",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-23",
-   "raw": 0.8367,
-   "display": "0.8367",
-   "period": "23 Dec 2026",
+   "date": "2026-12-24",
+   "raw": 0.83718,
+   "display": "0.8372",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "eurchf": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-23",
-   "raw": 7.632015625,
+   "date": "2026-12-24",
+   "raw": 7.629277774,
    "display": "7.63 years",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -22261,8 +22261,29 @@
    "page": "inflation.html",
    "text": "Diesel before taxes: −3.7% since the last update, to 1.148 €/l.",
    "at": "2026-12-23T22:20:51+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): +4.9% since the last update, to 148 €/MWh.",
+   "at": "2026-12-24T16:42:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_demand",
+   "page": "activity.html",
+   "text": "Electricity demand: −2.1% since the last update, to 755.8 GWh.",
+   "at": "2026-12-24T16:42:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "estr",
+   "page": "ecb.html",
+   "text": "€STR: +25 bp since the last update, to 2.697%.",
+   "at": "2026-12-24T16:42:40+00:00"
   }
  ],
- "updated_at": "2026-12-23T22:20:51+00:00",
+ "updated_at": "2026-12-24T16:42:40+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
