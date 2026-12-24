@@ -785,10 +785,10 @@
    "flash": false
   },
   "aaa_1y": {
-   "date": "2026-12-22",
-   "raw": 2.968913976,
-   "display": "2.97%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 2.992481606,
+   "display": "2.99%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_3y": {
@@ -799,10 +799,10 @@
    "flash": false
   },
   "aaa_5y": {
-   "date": "2026-12-22",
-   "raw": 3.01959695,
-   "display": "3.02%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.037527059,
+   "display": "3.04%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "aaa_10y": {
@@ -820,10 +820,10 @@
    "flash": false
   },
   "aaa_30y": {
-   "date": "2026-12-22",
-   "raw": 3.665045628,
-   "display": "3.67%",
-   "period": "22 Dec 2026",
+   "date": "2026-12-23",
+   "raw": 3.678208068,
+   "display": "3.68%",
+   "period": "23 Dec 2026",
    "flash": false
   },
   "risk_premium": {
@@ -855,17 +855,17 @@
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "raw": 0.9249,
    "display": "0.9249",
-   "period": "23 Dec 2026",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-23",
-   "raw": 172.73,
-   "display": "172.73",
-   "period": "23 Dec 2026",
+   "date": "2026-12-24",
+   "raw": 173.21,
+   "display": "173.21",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -22284,6 +22284,6 @@
    "at": "2026-12-24T16:42:40+00:00"
   }
  ],
- "updated_at": "2026-12-24T16:42:40+00:00",
+ "updated_at": "2026-12-24T22:23:51+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
