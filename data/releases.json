@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-24",
-   "raw": 147.9080208,
-   "display": "148 €/MWh",
-   "period": "24 Dec 2026",
+   "date": "2026-12-25",
+   "raw": 112.800625,
+   "display": "113 €/MWh",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -652,24 +652,24 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "raw": 2.75,
    "display": "2.75%",
-   "period": "24 Dec 2026",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "24 Dec 2026",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "raw": 3.15,
    "display": "3.15%",
-   "period": "24 Dec 2026",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "estr": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "24 Dec 2026",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "24 Dec 2026",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-24",
-   "raw": 7.629277774,
+   "date": "2026-12-25",
+   "raw": 7.626539923,
    "display": "7.63 years",
-   "period": "24 Dec 2026",
+   "period": "25 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -22282,8 +22282,15 @@
    "page": "ecb.html",
    "text": "€STR: +25 bp since the last update, to 2.697%.",
    "at": "2026-12-24T16:42:40+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): −23.7% since the last update, to 113 €/MWh.",
+   "at": "2026-12-25T16:47:35+00:00"
   }
  ],
- "updated_at": "2026-12-24T22:23:51+00:00",
+ "updated_at": "2026-12-25T16:47:35+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
