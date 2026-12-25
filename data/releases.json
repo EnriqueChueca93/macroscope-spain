@@ -1758,17 +1758,17 @@
    "flash": false
   },
   "unemployment_uk": {
-   "date": "2026-08-01",
-   "raw": 4.6,
-   "display": "4.6%",
-   "period": "Aug 2026",
+   "date": "2026-09-01",
+   "raw": 4.7,
+   "display": "4.7%",
+   "period": "Sep 2026",
    "flash": false
   },
   "unemployment_ca": {
-   "date": "2026-10-01",
-   "raw": 6.7,
-   "display": "6.7%",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 6.4,
+   "display": "6.4%",
+   "period": "Nov 2026",
    "flash": false
   },
   "bond10_uk": {
@@ -22289,8 +22289,22 @@
    "page": "inflation.html",
    "text": "Electricity price (day-ahead): −23.7% since the last update, to 113 €/MWh.",
    "at": "2026-12-25T16:47:35+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_uk",
+   "page": "international.html",
+   "text": "Unemployment rate, United Kingdom: 4.7% in Sep 2026, after 4.6% in Aug 2026.",
+   "at": "2026-12-25T22:23:29+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "unemployment_ca",
+   "page": "international.html",
+   "text": "Unemployment rate, Canada: 6.4% in Nov 2026, after 6.7% in Oct 2026.",
+   "at": "2026-12-25T22:23:29+00:00"
   }
  ],
- "updated_at": "2026-12-25T16:47:35+00:00",
+ "updated_at": "2026-12-25T22:23:29+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
