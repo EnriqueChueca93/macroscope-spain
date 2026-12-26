@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-25",
-   "raw": 112.800625,
-   "display": "113 €/MWh",
-   "period": "25 Dec 2026",
+   "date": "2026-12-26",
+   "raw": 111.699375,
+   "display": "112 €/MWh",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -652,24 +652,24 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "raw": 2.75,
    "display": "2.75%",
-   "period": "25 Dec 2026",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "25 Dec 2026",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "raw": 3.15,
    "display": "3.15%",
-   "period": "25 Dec 2026",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "estr": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "25 Dec 2026",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "25 Dec 2026",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-25",
-   "raw": 7.626539923,
-   "display": "7.63 years",
-   "period": "25 Dec 2026",
+   "date": "2026-12-26",
+   "raw": 7.623802073,
+   "display": "7.62 years",
+   "period": "26 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -22305,6 +22305,6 @@
    "at": "2026-12-25T22:23:29+00:00"
   }
  ],
- "updated_at": "2026-12-25T22:23:29+00:00",
+ "updated_at": "2026-12-26T15:49:05+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
