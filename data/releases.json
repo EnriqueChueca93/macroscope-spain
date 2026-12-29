@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-28",
-   "raw": 69.86,
-   "display": "70 €/MWh",
-   "period": "28 Dec 2026",
+   "date": "2026-12-29",
+   "raw": 134.8221875,
+   "display": "135 €/MWh",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-27",
-   "raw": 633.935364,
-   "display": "633.9 GWh",
-   "period": "27 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 708.081983,
+   "display": "708.1 GWh",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -652,24 +652,24 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "raw": 2.75,
    "display": "2.75%",
-   "period": "28 Dec 2026",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "28 Dec 2026",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "raw": 3.15,
    "display": "3.15%",
-   "period": "28 Dec 2026",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "estr": {
@@ -694,17 +694,17 @@
    "flash": false
   },
   "aaa_fwd_9m": {
-   "date": "2026-12-23",
-   "raw": 3.101894846,
-   "display": "3.10%",
-   "period": "23 Dec 2026",
+   "date": "2026-12-24",
+   "raw": 3.08748653,
+   "display": "3.09%",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "aaa_fwd_1y": {
-   "date": "2026-12-23",
-   "raw": 3.108559359,
-   "display": "3.11%",
-   "period": "23 Dec 2026",
+   "date": "2026-12-24",
+   "raw": 3.087953923,
+   "display": "3.09%",
+   "period": "24 Dec 2026",
    "flash": false
   },
   "aaa_fwd_2y": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "28 Dec 2026",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "28 Dec 2026",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-28",
-   "raw": 7.618326371,
+   "date": "2026-12-29",
+   "raw": 7.61558852,
    "display": "7.62 years",
-   "period": "28 Dec 2026",
+   "period": "29 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -22975,8 +22975,22 @@
    "page": "financial.html",
    "text": "Deposits of other resident sectors: 1,591,956,342 € thousand in Oct 2026, after 1,608,915,484 € thousand in Sep 2026.",
    "at": "2026-12-28T20:06:54+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): +93.0% since the last update, to 135 €/MWh.",
+   "at": "2026-12-29T01:24:03+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_demand",
+   "page": "activity.html",
+   "text": "Electricity demand: +11.7% since the last update, to 708.1 GWh.",
+   "at": "2026-12-29T01:24:03+00:00"
   }
  ],
- "updated_at": "2026-12-28T20:06:54+00:00",
+ "updated_at": "2026-12-29T01:24:03+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
