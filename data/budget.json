@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T01:23:43+00:00",
+ "fetched_at": "2026-12-29T17:17:30+00:00",
  "levels": {
   "central": {
    "function": {
@@ -33785,169 +33785,169 @@
   "edition": "2025-P",
   "execution": {
    "2026": {
-    "month": 10,
-    "day": 31,
+    "month": 11,
+    "day": 30,
     "policies": {
      "internal": {
-      "final": 80002.6,
-      "obligations": 59114.5,
-      "payments": 56118.5,
+      "final": 80353.9,
+      "obligations": 77841.2,
+      "payments": 75109.5,
       "initial": 60621.3
      },
      "justice": {
-      "final": 2582.9,
-      "obligations": 1933.6,
-      "payments": 1925.6,
+      "final": 2582.3,
+      "obligations": 2138.2,
+      "payments": 2107.5,
       "initial": 2206.8
      },
      "defence": {
-      "final": 21770.4,
-      "obligations": 11108.3,
-      "payments": 10884.4,
+      "final": 21792.5,
+      "obligations": 13055.5,
+      "payments": 12659.0,
       "initial": 12062.2
      },
      "security": {
-      "final": 10646.6,
-      "obligations": 8494.7,
-      "payments": 8463.9,
+      "final": 11623.9,
+      "obligations": 9484.6,
+      "payments": 9356.5,
       "initial": 9791.5
      },
      "foreign": {
-      "final": 1349.3,
-      "obligations": 827.2,
-      "payments": 799.6,
+      "final": 1361.4,
+      "obligations": 959.3,
+      "payments": 912.2,
       "initial": 1293.5
      },
      "pensions": {
-      "final": 24957.5,
-      "obligations": 19525.9,
-      "payments": 19525.8,
+      "final": 24956.7,
+      "obligations": 21334.9,
+      "payments": 21331.1,
       "initial": 20508.6
      },
      "social_services": {
-      "final": 3005.6,
-      "obligations": 1491.8,
-      "payments": 1381.0,
+      "final": 3008.0,
+      "obligations": 1690.2,
+      "payments": 1644.6,
       "initial": 1852.6
      },
      "employment": {
       "final": 1194.9,
-      "obligations": 906.9,
-      "payments": 874.1,
+      "obligations": 910.6,
+      "payments": 908.0,
       "initial": 1268.5
      },
      "housing": {
       "final": 13999.1,
-      "obligations": 1188.4,
-      "payments": 1176.2,
+      "obligations": 1236.9,
+      "payments": 1235.4,
       "initial": 3483.6
      },
      "labour_admin": {
-      "final": 169.9,
-      "obligations": 91.6,
-      "payments": 88.8,
+      "final": 173.6,
+      "obligations": 131.1,
+      "payments": 129.6,
       "initial": 118.9
      },
      "inclusion_admin": {
       "final": 71.9,
-      "obligations": 42.0,
-      "payments": 41.8,
+      "obligations": 47.2,
+      "payments": 47.2,
       "initial": 67.1
      },
      "health": {
-      "final": 1177.8,
-      "obligations": 643.9,
-      "payments": 630.8,
+      "final": 1178.1,
+      "obligations": 787.4,
+      "payments": 783.4,
       "initial": 1119.7
      },
      "education": {
-      "final": 4433.0,
-      "obligations": 2131.4,
-      "payments": 2099.8,
+      "final": 4456.4,
+      "obligations": 2862.6,
+      "payments": 2782.8,
       "initial": 5227.7
      },
      "culture": {
-      "final": 599.0,
-      "obligations": 243.5,
-      "payments": 240.0,
+      "final": 598.4,
+      "obligations": 393.4,
+      "payments": 383.5,
       "initial": 608.2
      },
      "agriculture": {
-      "final": 1950.2,
-      "obligations": 937.8,
-      "payments": 922.7,
+      "final": 2027.4,
+      "obligations": 998.2,
+      "payments": 977.2,
       "initial": 738.8
      },
      "industry": {
-      "final": 17512.8,
-      "obligations": 15558.9,
-      "payments": 14774.7,
+      "final": 17447.3,
+      "obligations": 15921.6,
+      "payments": 15389.8,
       "initial": 5986.2
      },
      "trade": {
-      "final": 1560.1,
-      "obligations": 1160.2,
-      "payments": 563.0,
+      "final": 1634.9,
+      "obligations": 1178.3,
+      "payments": 648.8,
       "initial": 2980.8
      },
      "transport_subsidies": {
-      "final": 4481.2,
-      "obligations": 2403.0,
-      "payments": 2316.9,
+      "final": 4734.3,
+      "obligations": 3132.6,
+      "payments": 2707.8,
       "initial": 3446.3
      },
      "infrastructure": {
-      "final": 10062.9,
-      "obligations": 5358.6,
-      "payments": 5186.6,
+      "final": 10015.9,
+      "obligations": 6014.4,
+      "payments": 5862.4,
       "initial": 10906.1
      },
      "research": {
-      "final": 12189.8,
-      "obligations": 2612.1,
-      "payments": 2556.6,
+      "final": 12102.4,
+      "obligations": 3548.3,
+      "payments": 3522.3,
       "initial": 14084.2
      },
      "other_economic": {
-      "final": 475.7,
-      "obligations": 341.6,
-      "payments": 291.0,
+      "final": 476.8,
+      "obligations": 374.9,
+      "payments": 374.5,
       "initial": 1009.7
      },
      "institutions": {
-      "final": 530.7,
-      "obligations": 457.0,
-      "payments": 456.4,
+      "final": 531.2,
+      "obligations": 478.6,
+      "payments": 477.6,
       "initial": 511.7
      },
      "general_services": {
-      "final": 23894.1,
-      "obligations": 5601.9,
-      "payments": 4898.0,
+      "final": 23507.4,
+      "obligations": 6912.3,
+      "payments": 6348.0,
       "initial": 25514.5
      },
      "tax_admin": {
-      "final": 1961.9,
-      "obligations": 1834.3,
-      "payments": 1830.7,
+      "final": 1962.9,
+      "obligations": 1870.6,
+      "payments": 1869.6,
       "initial": 343.4
      },
      "transfers": {
-      "final": 79425.8,
-      "obligations": 54024.7,
-      "payments": 54023.9,
+      "final": 82366.8,
+      "obligations": 57709.6,
+      "payments": 57705.1,
       "initial": 66273.6
      },
      "debt": {
-      "final": 164045.6,
-      "obligations": 158455.5,
-      "payments": 158433.3,
+      "final": 164105.6,
+      "obligations": 159612.5,
+      "payments": 159594.6,
       "initial": 128796.8
      },
      "TOTAL": {
-      "final": 484051.2,
-      "obligations": 356489.4,
-      "payments": 350504.2,
+      "final": 488263.9,
+      "obligations": 390625.2,
+      "payments": 384867.9,
       "initial": 380822.5
      }
     },
@@ -33955,69 +33955,69 @@
      "chapters": {
       "ch1": {
        "2026": {
-        "final": 22753.4,
-        "committed": 22158.1,
-        "obligations": 18739.9,
-        "payments": 18653.4
+        "final": 23792.2,
+        "committed": 23431.8,
+        "obligations": 20563.1,
+        "payments": 20382.8
        },
        "2025": {
-        "final": 21758.0,
-        "committed": 21150.2,
-        "obligations": 17669.5,
-        "payments": 17495.8
+        "final": 22031.5,
+        "committed": 21740.7,
+        "obligations": 19560.2,
+        "payments": 19227.6
        }
       },
       "ch2": {
        "2026": {
-        "final": 7461.5,
-        "committed": 6409.9,
-        "obligations": 4553.5,
-        "payments": 4211.5
+        "final": 7525.8,
+        "committed": 6639.9,
+        "obligations": 5285.7,
+        "payments": 5152.6
        },
        "2025": {
-        "final": 7369.4,
-        "committed": 5951.7,
-        "obligations": 4197.4,
-        "payments": 4093.9
+        "final": 7296.4,
+        "committed": 6279.1,
+        "obligations": 4971.9,
+        "payments": 4827.6
        }
       },
       "ch3": {
        "2026": {
-        "final": 38406.0,
-        "committed": 36410.7,
-        "obligations": 36070.7,
-        "payments": 36048.4
+        "final": 38459.9,
+        "committed": 38132.6,
+        "obligations": 37948.7,
+        "payments": 37930.8
        },
        "2025": {
         "final": 36108.6,
-        "committed": 34072.8,
-        "obligations": 33516.6,
-        "payments": 33494.2
+        "committed": 35086.6,
+        "obligations": 34769.2,
+        "payments": 33908.7
        }
       },
       "ch4": {
        "2026": {
-        "final": 181476.1,
-        "committed": 153110.1,
-        "obligations": 132381.7,
-        "payments": 130076.6
+        "final": 185048.1,
+        "committed": 158734.5,
+        "obligations": 148860.1,
+        "payments": 146138.8
        },
        "2025": {
-        "final": 161168.0,
-        "committed": 135527.6,
-        "obligations": 120576.5,
-        "payments": 117675.5
+        "final": 165219.9,
+        "committed": 142225.5,
+        "obligations": 134023.3,
+        "payments": 131114.0
        }
       },
       "ch5": {
        "2026": {
-        "final": 413.1,
+        "final": 40.9,
         "committed": 0.0,
         "obligations": 0.0,
         "payments": 0.0
        },
        "2025": {
-        "final": 890.3,
+        "final": 969.9,
         "committed": 0.0,
         "obligations": 0.0,
         "payments": 0.0
@@ -34025,86 +34025,86 @@
       },
       "ch6": {
        "2026": {
-        "final": 19682.3,
-        "committed": 15644.7,
-        "obligations": 8080.1,
-        "payments": 7810.6
+        "final": 19713.8,
+        "committed": 14887.7,
+        "obligations": 9724.3,
+        "payments": 9245.9
        },
        "2025": {
-        "final": 16950.6,
-        "committed": 12722.7,
-        "obligations": 6819.7,
-        "payments": 6239.2
+        "final": 16719.4,
+        "committed": 13359.1,
+        "obligations": 8102.3,
+        "payments": 7648.7
        }
       },
       "ch7": {
        "2026": {
-        "final": 22698.7,
-        "committed": 18586.0,
-        "obligations": 16049.9,
-        "payments": 14642.9
+        "final": 22510.1,
+        "committed": 18611.1,
+        "obligations": 16944.7,
+        "payments": 16143.7
        },
        "2025": {
-        "final": 26598.9,
-        "committed": 15059.7,
-        "obligations": 12054.3,
-        "payments": 10228.1
+        "final": 22679.9,
+        "committed": 16296.3,
+        "obligations": 13726.1,
+        "payments": 11873.4
        }
       },
       "nonfinancial": {
        "2026": {
-        "final": 292891.1,
-        "committed": 252319.4,
-        "obligations": 215875.8,
-        "payments": 211443.5
+        "final": 297090.8,
+        "committed": 260437.5,
+        "obligations": 239326.5,
+        "payments": 234994.5
        },
        "2025": {
-        "final": 270843.8,
-        "committed": 224484.7,
-        "obligations": 194833.9,
-        "payments": 189226.7
+        "final": 271025.7,
+        "committed": 234987.2,
+        "obligations": 215153.0,
+        "payments": 208600.1
        }
       },
       "ch8": {
        "2026": {
-        "final": 63951.5,
-        "committed": 29921.5,
-        "obligations": 17415.2,
-        "payments": 15862.2
+        "final": 63964.5,
+        "committed": 30493.1,
+        "obligations": 28100.1,
+        "payments": 26674.8
        },
        "2025": {
-        "final": 63018.3,
-        "committed": 12486.4,
-        "obligations": 9804.4,
-        "payments": 4550.7
+        "final": 63728.3,
+        "committed": 25796.2,
+        "obligations": 20924.7,
+        "payments": 15294.5
        }
       },
       "ch9": {
        "2026": {
         "final": 127208.6,
-        "committed": 124783.1,
-        "obligations": 123198.5,
-        "payments": 123198.5
+        "committed": 126935.2,
+        "obligations": 123198.6,
+        "payments": 123198.6
        },
        "2025": {
-        "final": 120112.2,
-        "committed": 117686.8,
+        "final": 121514.8,
+        "committed": 121513.8,
         "obligations": 116844.6,
-        "payments": 113994.6
+        "payments": 116844.6
        }
       },
       "total": {
        "2026": {
-        "final": 484051.2,
-        "committed": 407024.0,
-        "obligations": 356489.4,
-        "payments": 350504.2
+        "final": 488263.9,
+        "committed": 417865.8,
+        "obligations": 390625.2,
+        "payments": 384867.9
        },
        "2025": {
-        "final": 453974.3,
-        "committed": 354657.9,
-        "obligations": 321482.9,
-        "payments": 307772.0
+        "final": 456268.8,
+        "committed": 382297.1,
+        "obligations": 352922.3,
+        "payments": 340739.2
        }
       }
      },
@@ -34112,333 +34112,333 @@
       "ch1": {
        "2026": {
         "forecast": 86428.5,
-        "rights": 120327.3,
-        "collected": 112111.8
+        "rights": 130308.8,
+        "collected": 125716.8
        },
        "2025": {
         "forecast": 86428.5,
-        "rights": 102888.4,
-        "collected": 98818.9
+        "rights": 114878.2,
+        "collected": 106765.2
        }
       },
       "irpf": {
        "2026": {
         "forecast": 51629.2,
-        "rights": 68209.6,
-        "collected": 65790.6
+        "rights": 77107.2,
+        "collected": 74801.0
        },
        "2025": {
         "forecast": 51629.2,
-        "rights": 56738.5,
-        "collected": 54651.7
+        "rights": 63987.9,
+        "collected": 61982.1
        }
       },
       "corporate": {
        "2026": {
         "forecast": 28518.6,
-        "rights": 44042.1,
-        "collected": 38321.9
+        "rights": 43994.2,
+        "collected": 41790.4
        },
        "2025": {
         "forecast": 28518.6,
-        "rights": 36935.9,
-        "collected": 35045.5
+        "rights": 40905.3,
+        "collected": 34874.9
        }
       },
       "nonresident": {
        "2026": {
         "forecast": 2681.4,
-        "rights": 4999.9,
-        "collected": 4944.0
+        "rights": 5413.5,
+        "collected": 5367.1
        },
        "2025": {
         "forecast": 2681.4,
-        "rights": 4236.4,
-        "collected": 4173.2
+        "rights": 4379.2,
+        "collected": 4332.2
        }
       },
       "ch2": {
        "2026": {
         "forecast": 57809.2,
-        "rights": 63167.6,
-        "collected": 60077.9
+        "rights": 65938.9,
+        "collected": 63234.8
        },
        "2025": {
         "forecast": 57809.2,
-        "rights": 62450.0,
-        "collected": 59118.6
+        "rights": 64594.4,
+        "collected": 61949.4
        }
       },
       "vat": {
        "2026": {
         "forecast": 42491.5,
-        "rights": 53330.2,
-        "collected": 50349.3
+        "rights": 54771.0,
+        "collected": 52117.1
        },
        "2025": {
         "forecast": 42491.5,
-        "rights": 49270.0,
-        "collected": 46055.8
+        "rights": 50078.8,
+        "collected": 47479.5
        }
       },
       "excise": {
        "2026": {
         "forecast": 9398.7,
-        "rights": 3686.7,
-        "collected": 3622.9
+        "rights": 4130.7,
+        "collected": 4112.1
        },
        "2025": {
         "forecast": 9398.7,
-        "rights": 7820.1,
-        "collected": 7737.2
+        "rights": 8610.3,
+        "collected": 8586.7
        }
       },
       "ch3": {
        "2026": {
         "forecast": 10778.9,
-        "rights": 9775.3,
-        "collected": 6146.5
+        "rights": 10389.6,
+        "collected": 6656.6
        },
        "2025": {
         "forecast": 10778.9,
-        "rights": 9970.3,
-        "collected": 7200.5
+        "rights": 10478.0,
+        "collected": 7622.0
        }
       },
       "ch4": {
        "2026": {
         "forecast": 13556.0,
-        "rights": 7531.2,
-        "collected": 7530.3
+        "rights": 8510.3,
+        "collected": 8510.2
        },
        "2025": {
         "forecast": 13556.0,
-        "rights": 6657.5,
-        "collected": 6657.5
+        "rights": 7798.5,
+        "collected": 7798.5
        }
       },
       "ch5": {
        "2026": {
         "forecast": 6170.9,
-        "rights": 6820.9,
-        "collected": 6816.3
+        "rights": 8611.3,
+        "collected": 8601.1
        },
        "2025": {
         "forecast": 6170.9,
-        "rights": 6573.0,
-        "collected": 6564.1
+        "rights": 7051.8,
+        "collected": 7036.8
        }
       },
       "ch6": {
        "2026": {
         "forecast": 106.2,
-        "rights": 2854.2,
-        "collected": 2840.7
+        "rights": 2945.0,
+        "collected": 2928.8
        },
        "2025": {
         "forecast": 106.2,
-        "rights": 2507.1,
-        "collected": 2492.5
+        "rights": 2555.9,
+        "collected": 2537.8
        }
       },
       "ch7": {
        "2026": {
         "forecast": 14155.1,
-        "rights": 438.5,
-        "collected": 438.5
+        "rights": 5635.0,
+        "collected": 5635.0
        },
        "2025": {
         "forecast": 14155.1,
-        "rights": 184.8,
-        "collected": 184.8
+        "rights": 191.9,
+        "collected": 191.9
        }
       },
       "nonfinancial": {
        "2026": {
         "forecast": 189005.0,
-        "rights": 210914.9,
-        "collected": 195962.0
+        "rights": 232338.8,
+        "collected": 221283.2
        },
        "2025": {
         "forecast": 189005.0,
-        "rights": 191231.0,
-        "collected": 181036.8
+        "rights": 207548.8,
+        "collected": 193901.7
        }
       },
       "ch8": {
        "2026": {
         "forecast": 3539.2,
-        "rights": 6989.2,
-        "collected": 6578.3
+        "rights": 7762.9,
+        "collected": 6954.4
        },
        "2025": {
         "forecast": 3539.2,
-        "rights": 10459.4,
-        "collected": 10314.8
+        "rights": 10575.8,
+        "collected": 10364.9
        }
       },
       "ch9": {
        "2026": {
         "forecast": 0.0,
-        "rights": 162419.0,
-        "collected": 162419.0
+        "rights": 174631.6,
+        "collected": 174631.6
        },
        "2025": {
         "forecast": 0.0,
-        "rights": 173640.3,
-        "collected": 173640.3
+        "rights": 184246.4,
+        "collected": 184246.4
        }
       },
       "total": {
        "2026": {
         "forecast": 192544.2,
-        "rights": 380323.2,
-        "collected": 364959.3
+        "rights": 414733.3,
+        "collected": 402869.3
        },
        "2025": {
         "forecast": 192544.2,
-        "rights": 375330.7,
-        "collected": 364991.9
+        "rights": 402371.0,
+        "collected": 388513.0
        }
       }
      },
      "taxes": {
       "irpf": {
        "2026": {
-        "applied": 134762.6,
-        "pending": 259.9,
-        "regions": 66559.4,
-        "local": 1386.9,
-        "state": 67076.3
+        "applied": 150249.5,
+        "pending": 3.6,
+        "regions": 72767.6,
+        "local": 1585.0,
+        "state": 75900.4
        },
        "2025": {
-        "applied": 119661.0,
-        "pending": 100.2,
-        "regions": 62785.1,
-        "local": 1336.1,
-        "state": 55640.0
+        "applied": 133145.2,
+        "pending": 118.7,
+        "regions": 68581.2,
+        "local": 1522.1,
+        "state": 63160.5
        }
       },
       "corporate": {
        "2026": {
-        "applied": 39000.6,
-        "pending": 3533.3,
+        "applied": 42527.3,
+        "pending": -1.4,
         "regions": 0.0,
         "local": 0.0,
-        "state": 42533.9
+        "state": 42525.9
        },
        "2025": {
-        "applied": 35930.2,
-        "pending": 90.3,
+        "applied": 35826.1,
+        "pending": 58.4,
         "regions": 0.0,
         "local": 0.0,
-        "state": 36020.6
+        "state": 35884.6
        }
       },
       "nonresident": {
        "2026": {
-        "applied": 4972.2,
-        "pending": 76.6,
+        "applied": 5397.3,
+        "pending": -0.0,
         "regions": 0.0,
         "local": 0.0,
-        "state": 5048.8
+        "state": 5397.3
        },
        "2025": {
-        "applied": 4208.2,
-        "pending": 2.8,
+        "applied": 4580.8,
+        "pending": 145.4,
         "regions": 0.0,
         "local": 0.0,
-        "state": 4211.0
+        "state": 4726.2
        }
       },
       "vat": {
        "2026": {
-        "applied": 96215.4,
-        "pending": 15.6,
-        "regions": 44023.4,
-        "local": 917.5,
-        "state": 51290.1
+        "applied": 102507.9,
+        "pending": -20.1,
+        "regions": 48350.3,
+        "local": 1038.9,
+        "state": 53098.5
        },
        "2025": {
-        "applied": 88408.2,
-        "pending": 412.5,
-        "regions": 40630.9,
-        "local": 839.5,
-        "state": 47350.4
+        "applied": 94073.5,
+        "pending": 283.2,
+        "regions": 44717.1,
+        "local": 956.6,
+        "state": 48682.9
        }
       },
       "excise": {
        "2026": {
-        "applied": 16714.7,
-        "pending": 745.1,
-        "regions": 12870.5,
-        "local": 201.1,
-        "state": 4388.1
+        "applied": 18492.1,
+        "pending": 539.4,
+        "regions": 14138.1,
+        "local": 221.5,
+        "state": 4671.9
        },
        "2025": {
-        "applied": 18121.5,
-        "pending": 1109.1,
-        "regions": 10195.3,
-        "local": 175.4,
-        "state": 8860.0
+        "applied": 20145.7,
+        "pending": 1161.9,
+        "regions": 11352.7,
+        "local": 192.3,
+        "state": 9762.6
        }
       },
       "nonfinancial": {
        "2026": {
-        "applied": 325276.7,
-        "pending": 5030.5,
-        "regions": 123453.3,
-        "local": 2505.6,
-        "state": 204348.4
+        "applied": 363040.5,
+        "pending": 851.8,
+        "regions": 135256.0,
+        "local": 2845.5,
+        "state": 225790.8
        },
        "2025": {
-        "applied": 300370.3,
-        "pending": 2159.6,
-        "regions": 113611.3,
-        "local": 2350.9,
-        "state": 186567.6
+        "applied": 325132.2,
+        "pending": 2351.8,
+        "regions": 124651.0,
+        "local": 2671.1,
+        "state": 200161.9
        }
       }
      },
      "cash": {
       "deficit": {
        "2026": {
-        "value": -36752.8
+        "value": -41243.7
        },
        "2025": {
-        "value": -23868.4
+        "value": -33342.3
        }
       },
       "receipts": {
        "2026": {
-        "value": 204348.4
+        "value": 225790.8
        },
        "2025": {
-        "value": 186567.6
+        "value": 200161.9
        }
       },
       "payments": {
        "2026": {
-        "value": -241101.1
+        "value": -267034.6
        },
        "2025": {
-        "value": -210436.0
+        "value": -233504.2
        }
       },
       "assets": {
        "2026": {
-        "value": -56245.6
+        "value": -20084.2
        },
        "2025": {
-        "value": -46196.1
+        "value": -46508.2
        }
       },
       "borrowing": {
        "2026": {
-        "value": -92998.3
+        "value": -61327.9
        },
        "2025": {
-        "value": -70064.4
+        "value": -79850.5
        }
       }
      },
@@ -34452,15 +34452,15 @@
        },
        "Presidency, justice and parliament": {
         "credits": 5.1,
-        "committed": 4.7,
-        "obligations": 4.5,
+        "committed": 5.0,
+        "obligations": 4.8,
         "payments": 4.5
        },
        "Defence": {
         "credits": 84.8,
-        "committed": 59.1,
-        "obligations": 51.7,
-        "payments": 51.0
+        "committed": 56.1,
+        "obligations": 51.9,
+        "payments": 51.9
        },
        "Finance": {
         "credits": 3.2,
@@ -34471,14 +34471,14 @@
        "Interior": {
         "credits": 114.7,
         "committed": 109.8,
-        "obligations": 46.1,
-        "payments": 46.1
+        "obligations": 48.0,
+        "payments": 46.8
        },
        "Transport and sustainable mobility": {
         "credits": 2426.2,
-        "committed": 2280.9,
-        "obligations": 1649.1,
-        "payments": 1624.8
+        "committed": 2229.4,
+        "obligations": 1816.2,
+        "payments": 1750.7
        },
        "Education, vocational training and sport": {
         "credits": 39.6,
@@ -34488,7 +34488,7 @@
        },
        "Labour and social economy": {
         "credits": 149.4,
-        "committed": 70.5,
+        "committed": 69.0,
         "obligations": 50.2,
         "payments": 39.2
        },
@@ -34496,25 +34496,25 @@
         "credits": 982.3,
         "committed": 863.1,
         "obligations": 854.1,
-        "payments": 287.1
+        "payments": 350.1
        },
        "Agriculture, fisheries and food": {
         "credits": 86.5,
-        "committed": 83.3,
+        "committed": 84.7,
         "obligations": 81.6,
         "payments": 81.6
        },
        "Territorial policy and democratic memory": {
         "credits": 124.4,
         "committed": 117.0,
-        "obligations": 34.2,
+        "obligations": 34.8,
         "payments": 34.2
        },
        "Ecological transition": {
         "credits": 726.1,
-        "committed": 706.0,
-        "obligations": 458.7,
-        "payments": 196.0
+        "committed": 536.3,
+        "obligations": 465.3,
+        "payments": 455.0
        },
        "Culture": {
         "credits": 8.6,
@@ -34525,14 +34525,14 @@
        "Housing and urban agenda": {
         "credits": 98.8,
         "committed": 84.4,
-        "obligations": 29.4,
-        "payments": 29.4
+        "obligations": 59.5,
+        "payments": 59.5
        },
        "Health": {
         "credits": 14.9,
         "committed": 13.7,
-        "obligations": 11.5,
-        "payments": 11.5
+        "obligations": 11.8,
+        "payments": 11.6
        },
        "Economy, trade and business": {
         "credits": 15435.2,
@@ -34543,14 +34543,14 @@
        "Science, innovation and universities": {
         "credits": 327.9,
         "committed": 327.9,
-        "obligations": 319.7,
-        "payments": 300.8
+        "obligations": 321.9,
+        "payments": 300.9
        },
        "Social rights, consumer affairs and Agenda 2030": {
         "credits": 3.5,
         "committed": 3.5,
-        "obligations": 1.3,
-        "payments": 1.3
+        "obligations": 1.5,
+        "payments": 1.5
        },
        "Youth and children": {
         "credits": 1.1,
@@ -34560,71 +34560,71 @@
        },
        "Inclusion, Social Security and migration": {
         "credits": 137.7,
-        "committed": 126.4,
-        "obligations": 59.5,
-        "payments": 59.4
+        "committed": 125.3,
+        "obligations": 75.7,
+        "payments": 62.2
        },
        "Digital transformation and civil service": {
         "credits": 604.4,
         "committed": 523.3,
-        "obligations": 521.4,
-        "payments": 500.1
+        "obligations": 522.0,
+        "payments": 500.5
        }
       },
       "total": {
        "credits": 21380.8,
-       "committed": 20860.6,
-       "obligations": 19658.7,
-       "payments": 18752.0
+       "committed": 20635.4,
+       "obligations": 19884.8,
+       "payments": 19235.0
       }
      },
      "transfers": {
       "regions_current": {
        "2026": {
-        "final": 35439.3,
-        "obligations": 15928.7,
-        "payments": 15689.8
+        "final": 35036.7,
+        "obligations": 17633.5,
+        "payments": 17165.3
        },
        "2025": {
-        "final": 33952.0,
-        "obligations": 15206.1,
-        "payments": 15111.6
+        "final": 33952.5,
+        "obligations": 17560.2,
+        "payments": 17475.3
        }
       },
       "regions_capital": {
        "2026": {
-        "final": 3739.6,
-        "obligations": 1587.2,
-        "payments": 1572.7
+        "final": 3679.9,
+        "obligations": 1669.5,
+        "payments": 1656.9
        },
        "2025": {
-        "final": 5665.2,
-        "obligations": 1474.6,
-        "payments": 1436.8
+        "final": 4307.1,
+        "obligations": 1915.7,
+        "payments": 1892.1
        }
       },
       "local_current": {
        "2026": {
-        "final": 28220.9,
-        "obligations": 21390.0,
-        "payments": 21369.6
+        "final": 28276.4,
+        "obligations": 24459.9,
+        "payments": 24452.9
        },
        "2025": {
-        "final": 26868.5,
-        "obligations": 21177.9,
-        "payments": 21177.6
+        "final": 26866.4,
+        "obligations": 23829.6,
+        "payments": 23825.7
        }
       },
       "local_capital": {
        "2026": {
-        "final": 2809.3,
-        "obligations": 1986.8,
-        "payments": 1976.0
+        "final": 2744.2,
+        "obligations": 2140.9,
+        "payments": 2140.5
        },
        "2025": {
-        "final": 3342.4,
-        "obligations": 2154.3,
-        "payments": 2152.4
+        "final": 3343.1,
+        "obligations": 2162.7,
+        "payments": 2159.4
        }
       }
      }
@@ -37374,6 +37374,195 @@
      "borrowing": -92998.3,
      "borrowing_prev": -70064.4,
      "mrr": 19658.7
+    },
+    "11": {
+     "chapters": {
+      "ch1": [
+       23792.2,
+       20563.1,
+       22031.5,
+       19560.2
+      ],
+      "ch2": [
+       7525.8,
+       5285.7,
+       7296.4,
+       4971.9
+      ],
+      "ch3": [
+       38459.9,
+       37948.7,
+       36108.6,
+       34769.2
+      ],
+      "ch4": [
+       185048.1,
+       148860.1,
+       165219.9,
+       134023.3
+      ],
+      "ch5": [
+       40.9,
+       0.0,
+       969.9,
+       0.0
+      ],
+      "ch6": [
+       19713.8,
+       9724.3,
+       16719.4,
+       8102.3
+      ],
+      "ch7": [
+       22510.1,
+       16944.7,
+       22679.9,
+       13726.1
+      ],
+      "nonfinancial": [
+       297090.8,
+       239326.5,
+       271025.7,
+       215153.0
+      ],
+      "ch8": [
+       63964.5,
+       28100.1,
+       63728.3,
+       20924.7
+      ],
+      "ch9": [
+       127208.6,
+       123198.6,
+       121514.8,
+       116844.6
+      ],
+      "total": [
+       488263.9,
+       390625.2,
+       456268.8,
+       352922.3
+      ]
+     },
+     "policies": {
+      "internal": [
+       80353.9,
+       77841.2
+      ],
+      "justice": [
+       2582.3,
+       2138.2
+      ],
+      "defence": [
+       21792.5,
+       13055.5
+      ],
+      "security": [
+       11623.9,
+       9484.6
+      ],
+      "foreign": [
+       1361.4,
+       959.3
+      ],
+      "pensions": [
+       24956.7,
+       21334.9
+      ],
+      "social_services": [
+       3008.0,
+       1690.2
+      ],
+      "employment": [
+       1194.9,
+       910.6
+      ],
+      "housing": [
+       13999.1,
+       1236.9
+      ],
+      "labour_admin": [
+       173.6,
+       131.1
+      ],
+      "inclusion_admin": [
+       71.9,
+       47.2
+      ],
+      "health": [
+       1178.1,
+       787.4
+      ],
+      "education": [
+       4456.4,
+       2862.6
+      ],
+      "culture": [
+       598.4,
+       393.4
+      ],
+      "agriculture": [
+       2027.4,
+       998.2
+      ],
+      "industry": [
+       17447.3,
+       15921.6
+      ],
+      "trade": [
+       1634.9,
+       1178.3
+      ],
+      "transport_subsidies": [
+       4734.3,
+       3132.6
+      ],
+      "infrastructure": [
+       10015.9,
+       6014.4
+      ],
+      "research": [
+       12102.4,
+       3548.3
+      ],
+      "other_economic": [
+       476.8,
+       374.9
+      ],
+      "institutions": [
+       531.2,
+       478.6
+      ],
+      "general_services": [
+       23507.4,
+       6912.3
+      ],
+      "tax_admin": [
+       1962.9,
+       1870.6
+      ],
+      "transfers": [
+       82366.8,
+       57709.6
+      ],
+      "debt": [
+       164105.6,
+       159612.5
+      ],
+      "TOTAL": [
+       488263.9,
+       390625.2
+      ]
+     },
+     "spending": 239326.5,
+     "spending_prev": 215153.0,
+     "revenue": 232338.8,
+     "revenue_prev": 207548.8,
+     "cash": -41243.7,
+     "cash_prev": -33342.3,
+     "borrowing": -61327.9,
+     "borrowing_prev": -79850.5,
+     "mrr": 19884.8
     }
    },
    "2025": {
