@@ -421,10 +421,10 @@
    "flash": false
   },
   "electricity_price": {
-   "date": "2026-12-30",
-   "raw": 161.5783333,
-   "display": "162 €/MWh",
-   "period": "30 Dec 2026",
+   "date": "2026-12-31",
+   "raw": 54.70489583,
+   "display": "55 €/MWh",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "industrial_production": {
@@ -449,10 +449,10 @@
    "flash": false
   },
   "electricity_demand": {
-   "date": "2026-12-29",
-   "raw": 705.28184,
-   "display": "705.3 GWh",
-   "period": "29 Dec 2026",
+   "date": "2026-12-30",
+   "raw": 693.845279,
+   "display": "693.8 GWh",
+   "period": "30 Dec 2026",
    "flash": false
   },
   "electricity_demand_monthly": {
@@ -8919,45 +8919,45 @@
    "flash": false
   },
   "petrol_price": {
-   "date": "2026-12-21",
-   "raw": 1.427885005,
-   "display": "1.428 €/l",
-   "period": "21 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 1.429295788,
+   "display": "1.429 €/l",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "diesel_price": {
-   "date": "2026-12-21",
-   "raw": 1.606166552,
-   "display": "1.606 €/l",
-   "period": "21 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 1.595666371,
+   "display": "1.596 €/l",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "petrol_price_pretax": {
-   "date": "2026-12-21",
-   "raw": 0.9073802525,
-   "display": "0.907 €/l",
-   "period": "21 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 0.9085461885,
+   "display": "0.909 €/l",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "diesel_price_pretax": {
-   "date": "2026-12-21",
-   "raw": 1.148410373,
-   "display": "1.148 €/l",
-   "period": "21 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 1.139732537,
+   "display": "1.140 €/l",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "petrol_price_ea": {
-   "date": "2026-12-21",
-   "raw": 1.796623804,
-   "display": "1.797 €/l",
-   "period": "21 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 1.800829417,
+   "display": "1.801 €/l",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "diesel_price_ea": {
-   "date": "2026-12-21",
-   "raw": 1.925291596,
-   "display": "1.925 €/l",
-   "period": "21 Dec 2026",
+   "date": "2026-12-28",
+   "raw": 1.925849562,
+   "display": "1.926 €/l",
+   "period": "28 Dec 2026",
    "flash": false
   },
   "vacancies_eurostat": {
@@ -8968,24 +8968,24 @@
    "flash": false
   },
   "state_debt_outstanding": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "raw": 1539.9358,
    "display": "€1,539.9 bn",
-   "period": "30 Dec 2026",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "state_debt_avg_coupon": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "raw": 2.368570253,
    "display": "2.37%",
-   "period": "30 Dec 2026",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "state_debt_avg_life": {
-   "date": "2026-12-30",
-   "raw": 7.612850669,
+   "date": "2026-12-31",
+   "raw": 7.610112819,
    "display": "7.61 years",
-   "period": "30 Dec 2026",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "madrid_general": {
@@ -9046,23 +9046,23 @@
   },
   "ms_domestic_claims": {
    "date": "2026-10-01",
-   "raw": 2395.245166,
-   "display": "€2,395.2 bn",
+   "raw": 2399.277166,
+   "display": "€2,399.3 bn",
    "period": "Oct 2026",
    "flash": false
   },
   "ms_net_claims_gg": {
-   "date": "2026-10-01",
-   "raw": 725.319,
-   "display": "€725.3 bn",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 777.569,
+   "display": "€777.6 bn",
+   "period": "Nov 2026",
    "flash": false
   },
   "ms_claims_gg": {
-   "date": "2026-10-01",
-   "raw": 863.958,
-   "display": "€864.0 bn",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 858.482,
+   "display": "€858.5 bn",
+   "period": "Nov 2026",
    "flash": false
   },
   "ms_gov_deposits": {
@@ -9074,7 +9074,7 @@
   },
   "ms_claims_private": {
    "date": "2026-10-01",
-   "raw": 1673.965166,
+   "raw": 1673.958166,
    "display": "€1,674.0 bn",
    "period": "Oct 2026",
    "flash": false
@@ -9094,10 +9094,10 @@
    "flash": false
   },
   "ms_broad_money": {
-   "date": "2026-10-01",
-   "raw": 1964.144,
-   "display": "€1,964.1 bn",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1992.271,
+   "display": "€1,992.3 bn",
+   "period": "Nov 2026",
    "flash": false
   },
   "ms_currency": {
@@ -9108,17 +9108,17 @@
    "flash": false
   },
   "ms_transferable": {
-   "date": "2026-10-01",
-   "raw": 1395.796,
-   "display": "€1,395.8 bn",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 1416.579,
+   "display": "€1,416.6 bn",
+   "period": "Nov 2026",
    "flash": false
   },
   "ms_other_deposits": {
-   "date": "2026-10-01",
-   "raw": 331.75,
-   "display": "€331.8 bn",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 347.257,
+   "display": "€347.3 bn",
+   "period": "Nov 2026",
    "flash": false
   },
   "ms_securities_bm": {
@@ -9136,10 +9136,10 @@
    "flash": false
   },
   "ms_securities_xbm": {
-   "date": "2026-10-01",
-   "raw": 228.41,
-   "display": "€228.4 bn",
-   "period": "Oct 2026",
+   "date": "2026-11-01",
+   "raw": 232.382,
+   "display": "€232.4 bn",
+   "period": "Nov 2026",
    "flash": false
   },
   "ms_equity": {
@@ -9158,7 +9158,7 @@
   },
   "ms_oin": {
    "date": "2026-10-01",
-   "raw": 43.929626,
+   "raw": 43.939626,
    "display": "€43.9 bn",
    "period": "Oct 2026",
    "flash": false
@@ -23458,8 +23458,64 @@
    "page": "ecb.html",
    "text": "Loans to non-financial corporations, y/y: 6.2% in Nov 2026, after 5.6% in Oct 2026.",
    "at": "2026-12-30T17:03:01+00:00"
+  },
+  {
+   "kind": "market",
+   "id": "electricity_price",
+   "page": "inflation.html",
+   "text": "Electricity price (day-ahead): −66.1% since the last update, to 55 €/MWh.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "revision",
+   "id": "ms_domestic_claims",
+   "page": "financial.html",
+   "text": "Domestic claims (monetary survey) for Oct 2026 revised to €2,399.3 bn, from €2,395.2 bn.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_net_claims_gg",
+   "page": "financial.html",
+   "text": "Net claims on general government (monetary survey): €777.6 bn in Nov 2026, after €725.3 bn in Oct 2026.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_claims_gg",
+   "page": "financial.html",
+   "text": "Claims on general government (monetary survey): €858.5 bn in Nov 2026, after €864.0 bn in Oct 2026.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_broad_money",
+   "page": "financial.html",
+   "text": "Broad money (monetary survey): €1,992.3 bn in Nov 2026, after €1,964.1 bn in Oct 2026.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_transferable",
+   "page": "financial.html",
+   "text": "Transferable deposits (monetary survey): €1,416.6 bn in Nov 2026, after €1,395.8 bn in Oct 2026.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_other_deposits",
+   "page": "financial.html",
+   "text": "Other deposits in broad money (monetary survey): €347.3 bn in Nov 2026, after €331.8 bn in Oct 2026.",
+   "at": "2026-12-30T23:03:20+00:00"
+  },
+  {
+   "kind": "release",
+   "id": "ms_securities_xbm",
+   "page": "financial.html",
+   "text": "Debt securities excluded from broad money (monetary survey): €232.4 bn in Nov 2026, after €228.4 bn in Oct 2026.",
+   "at": "2026-12-30T23:03:20+00:00"
   }
  ],
- "updated_at": "2026-12-30T17:03:01+00:00",
+ "updated_at": "2026-12-30T23:03:20+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
