@@ -652,31 +652,31 @@
    "flash": false
   },
   "ecb_deposit_rate": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "raw": 2.75,
    "display": "2.75%",
-   "period": "30 Dec 2026",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "ecb_mro_rate": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "raw": 2.9,
    "display": "2.90%",
-   "period": "30 Dec 2026",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "ecb_mlf_rate": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "raw": 3.15,
    "display": "3.15%",
-   "period": "30 Dec 2026",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "estr": {
-   "date": "2026-12-29",
-   "raw": 2.698,
-   "display": "2.698%",
-   "period": "29 Dec 2026",
+   "date": "2026-12-30",
+   "raw": 2.699,
+   "display": "2.699%",
+   "period": "30 Dec 2026",
    "flash": false
   },
   "aaa_fwd_3m": {
@@ -841,31 +841,31 @@
    "flash": false
   },
   "eurusd": {
-   "date": "2026-12-30",
-   "raw": 1.0597,
-   "display": "1.0597",
-   "period": "30 Dec 2026",
+   "date": "2026-12-31",
+   "raw": 1.0585,
+   "display": "1.0585",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "eurgbp": {
-   "date": "2026-12-30",
-   "raw": 0.83448,
-   "display": "0.8345",
-   "period": "30 Dec 2026",
+   "date": "2026-12-31",
+   "raw": 0.833,
+   "display": "0.8330",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "eurchf": {
-   "date": "2026-12-30",
-   "raw": 0.921,
-   "display": "0.9210",
-   "period": "30 Dec 2026",
+   "date": "2026-12-31",
+   "raw": 0.9209,
+   "display": "0.9209",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "eurjpy": {
-   "date": "2026-12-30",
-   "raw": 172.23,
-   "display": "172.23",
-   "period": "30 Dec 2026",
+   "date": "2026-12-31",
+   "raw": 172.11,
+   "display": "172.11",
+   "period": "31 Dec 2026",
    "flash": false
   },
   "brent_usd": {
@@ -9599,27 +9599,6 @@
   }
  },
  "notes": [
-  {
-   "kind": "revision",
-   "id": "gas_eu",
-   "page": "financial.html",
-   "text": "European natural gas for Sep 2026 revised to 25.4 $/MMBtu, from 25.5 $/MMBtu.",
-   "at": "2026-11-01T02:50:46+00:00"
-  },
-  {
-   "kind": "revision",
-   "id": "us_cpi_index",
-   "page": "international.html",
-   "text": "CPI, United States for Sep 2026 revised to 3.7% y/y, from 3.7% y/y.",
-   "at": "2026-11-01T02:50:46+00:00"
-  },
-  {
-   "kind": "revision",
-   "id": "us_core_cpi_index",
-   "page": "international.html",
-   "text": "Core CPI, United States for Sep 2026 revised to 2.6% y/y, from 2.6% y/y.",
-   "at": "2026-11-01T02:50:46+00:00"
-  },
   {
    "kind": "revision",
    "id": "price_income_es",
@@ -23516,6 +23495,6 @@
    "at": "2026-12-30T23:03:20+00:00"
   }
  ],
- "updated_at": "2026-12-30T23:03:20+00:00",
+ "updated_at": "2026-12-31T17:13:32+00:00",
  "started_at": "2026-10-31T23:31:49+00:00"
 }
